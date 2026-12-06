@@ -24,6 +24,7 @@ eventi/primaed/            Edizione 2021
 about-us/index.html        Chi siamo, missione, attività, storia, visione e obiettivi, partner, dati di Factory+ ETS
 privacy/index.html         Informativa privacy
 mappa/                     Mappa interna dei luoghi di musica dal vivo (noindex, vedi sotto)
+artisti/                   Pagina interna con l'andamento settimanale degli artisti (noindex, vedi sotto)
 404.html                   Pagina "non trovata"
 
 assets/css/style.css       Tutto lo stile (colori, misure, animazioni CSS)
@@ -289,6 +290,27 @@ dell'ente (scelta dell'associazione: è uno strumento interno), solo un link all
   Content Security Policy e descritti nell'informativa privacy. Librerie: Leaflet 1.9.4 e
   Leaflet.markercluster 1.5.3 (licenza BSD/MIT, file `LICENSE-*` in `mappa/`). Confini: dati ISTAT
   rielaborati da openpolis/geojson-italy.
+
+## Pagina artisti (`/artisti/`)
+
+<https://factoryarea.it/artisti/> è uno strumento di lavoro interno, come la mappa: non è collegata
+da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca di non mostrarla
+(`noindex`). Non ha password: la vede chi conosce l'indirizzo.
+
+- Mostra per ogni artista gli ascoltatori mensili di Spotify, i follower di TikTok, le ultime
+  notizie e le prossime date. Toccando un artista si aprono la curva settimana per settimana e la
+  tabella delle variazioni.
+- I dati vengono dal foglio Google **"Artisti - monitoraggio settimanale"** (Drive, cartella
+  "Risorse utili"): scheda **Artisti** (un artista per riga, con i link ai profili) e scheda
+  **Storico** (una riga per artista e per settimana). Il foglio resta privato.
+- La pagina si genera con `python3 sorgente/artisti/genera_artisti.py` dai dati di
+  `sorgente/artisti/dati.json` (non con `genera.py`). Non carica nessun servizio esterno.
+- `python3 sorgente/artisti/genera_artisti.py --esempio` crea in `anteprima-artisti/` una versione
+  con uno storico inventato, per provare la grafica: quella cartella non va mai pubblicata
+  (è esclusa in `.gitignore`).
+- Ascoltatori Spotify scritti come sul profilo, arrotondati: "1,1M", "679K", "56,4K", "672".
+  Le variazioni partono dalla seconda settimana di rilevamento (il primo rilevamento è del
+  6 dicembre 2026).
 
 ## Sicurezza
 

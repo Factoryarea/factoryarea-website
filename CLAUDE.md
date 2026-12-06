@@ -37,6 +37,10 @@ GitHub Pages. La guida completa per le persone è in `README.md`: leggila prima 
   Content Security Policy propria. Sul sito non mostra le email dei locali (regola qui sopra).
   Per scelta dell'associazione (12/11/2026) non ha footer né i dati dell'ente: è uno strumento
   interno, non una pagina del sito; ha solo un link all'informativa privacy.
+- **Pagina interna `artisti/`** (factoryarea.it/artisti): strumento di lavoro come la mappa (`noindex`,
+  non collegata, fuori dalla sitemap: lasciala così). Si genera con
+  `python3 sorgente/artisti/genera_artisti.py` da `sorgente/artisti/dati.json`; non carica servizi
+  esterni. La cartella `anteprima-artisti/` (dati inventati) non va mai pubblicata.
 - **Content Security Policy**: è nel `<head>` di ogni pagina (funzione `head()` di `genera.py`).
   L'impronta dello script in testa (`INLINE_JS`) è calcolata da sola. Se si aggiunge una risorsa
   esterna va autorizzata nella regola giusta.
