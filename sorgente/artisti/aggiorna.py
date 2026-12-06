@@ -6,7 +6,7 @@ Google) e per ogni artista legge dai server di GitHub:
   - ascoltatori mensili Spotify (dalla pagina pubblica dell'artista, arrotondati come su Spotify);
   - follower TikTok (dalla pagina pubblica del profilo);
   - titoli di Google News degli ultimi 7 giorni che contengono il nome dell'artista;
-  - prossime date da Bandsintown.
+  - titoli di Google News degli ultimi 45 giorni su tour, concerti e date (indizi per le prossime date).
 Scrive tutto in sorgente/artisti/candidati.json. Se profili.json ha "registra": true aggiunge (o
 sostituisce, se la data c'è già) la settimana nello storico di dati.json, copia link, notizie e date
 e rigenera la pagina. Con "registra": false è solo una prova: dati.json e la pagina non cambiano.
@@ -49,10 +49,10 @@ def tiktok(url):
     f = re.search(r'"followerCount":(\d+)', get("https://www.tiktok.com/@" + u.group(1)))
     return int(f.group(1)) if f else None
 
-def notizie(nome):
-    q = urllib.parse.quote(f'"{nome}" when:7d')
+def notizie(nome, extra="", giorni=7):
+    q = urllib.parse.quote(f'"{nome}" {extra} when:{giorni}d'.replace("  ", " "))
     x = get(f"https://news.google.com/rss/search?q={q}&hl=it&gl=IT&ceid=IT:it")
-    out, limite = [], datetime.now(timezone.utc) - timedelta(days=8)
+    out, limite = [], datetime.now(timezone.utc) - timedelta(days=giorni + 1)
     for it in re.findall(r"<item>(.*?)</item>", x, re.S)[:12]:
         t = H.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1]))
         l = (re.search(r"<link>(.*?)</link>", it, re.S) or [None, ""])[1].strip()
@@ -63,15 +63,6 @@ def notizie(nome):
             out.append({"titolo": t[:180], "link": l, "data": dt.date().isoformat() if dt else ""})
     return out[:5]
 
-def concerti(nome):
-    try:
-        j = json.loads(get("https://rest.bandsintown.com/artists/" + urllib.parse.quote(nome) + "/events?app_id=factoryarea&date=upcoming"))
-    except Exception as e: return {"errore": str(e)[:80]}
-    if not isinstance(j, list): return {"errore": str(j)[:80]}
-    return [{"data": e.get("datetime", "")[:10], "luogo": (e.get("venue") or {}).get("name", ""),
-             "citta": (e.get("venue") or {}).get("city", ""), "paese": (e.get("venue") or {}).get("country", ""),
-             "link": e.get("url", "")} for e in j[:12]]
-
 cand = {"settimana": P["settimana"], "artisti": {}}
 for a in P["artisti"]:
     r = {}
@@ -80,10 +71,10 @@ for a in P["artisti"]:
         except Exception as e: r[k] = None; r[k + "_errore"] = str(e)[:80]
     try: r["notizie"] = notizie(a["nome"])
     except Exception as e: r["notizie"] = []; r["notizie_errore"] = str(e)[:80]
-    r["concerti"] = concerti(a["nome"])
+    try: r["tour"] = notizie(a["nome"], "(tour OR concerto OR concerti OR date OR live)", 45)
+    except Exception: r["tour"] = []
     cand["artisti"][a["nome"]] = r
-    print(a["nome"], r.get("spotify"), r.get("tiktok"), len(r["notizie"]),
-          len(r["concerti"]) if isinstance(r["concerti"], list) else r["concerti"], flush=True)
+    print(a["nome"], r.get("spotify"), r.get("tiktok"), len(r["notizie"]), len(r["tour"]), flush=True)
     time.sleep(1)
 (QUI / "candidati.json").write_text(json.dumps(cand, ensure_ascii=False, indent=1), encoding="utf-8")
 
