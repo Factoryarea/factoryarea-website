@@ -61,10 +61,6 @@ function disegna(){
 lista.addEventListener("click",function(e){ var b=e.target.closest(".riga>button"); if(!b) return; var r=b.parentNode, ap=!r.classList.contains("aperta");
   r.classList.toggle("aperta",ap); b.setAttribute("aria-expanded",ap); var d=r.querySelector(".dett"); if(ap&&!d.innerHTML) d.innerHTML=dettaglio(L[+r.dataset.i]); });
 q.addEventListener("input",disegna); ord.addEventListener("change",disegna);
-function top(k){ var c=L.map(function(a){return {a:a,v:varia(a,k)};}).filter(function(o){return o.v&&o.v.pc!=null;});
-  if(!c.length) return '<p class="vuoto">Le variazioni compaiono dal prossimo aggiornamento settimanale.</p>';
-  c.sort(function(x,y){return y.v.pc-x.v.pc;}); return "<ol>"+c.slice(0,5).map(function(o){return "<li><span>"+esc(o.a.nome)+"</span>"+badge(o.v)+"</li>";}).join("")+"</ol>"; }
-document.getElementById("top-sp").innerHTML=top("spotify"); document.getElementById("top-tt").innerHTML=top("tiktok");
 disegna();
 var mod=document.getElementById("richiesta-form");
 if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();

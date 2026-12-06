@@ -94,22 +94,23 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .testi p{white-space:pre-line}
 .mancante{color:var(--t50)}
 footer{margin-top:40px;color:var(--t70);font-size:13px}
-.richiesta{border:1px solid var(--linea);border-radius:14px;margin:0 0 22px}
-.richiesta>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:600;display:flex;justify-content:space-between;gap:10px}
+.richiesta{background:#fff;color:var(--blu);border-radius:16px;margin:28px 0 26px}
+.richiesta>summary{cursor:pointer;list-style:none;padding:18px 20px;font-size:18px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .richiesta>summary::-webkit-details-marker{display:none}
-.richiesta>summary::after{content:"+";font-weight:400;font-size:20px;line-height:1}
+.richiesta>summary::after{content:"+";font-weight:400;font-size:26px;line-height:1}
 .richiesta[open]>summary::after{content:"–"}
-.richiesta form{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;padding:0 16px 16px}
-.richiesta label{display:block;font-size:13px;color:var(--t70)}
+.richiesta>summary:focus-visible{outline:2px solid var(--blu);outline-offset:-4px;border-radius:16px}
+.richiesta form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;padding:0 20px 20px}
+.richiesta label{display:block;font-size:13px;color:rgba(0,36,255,.75)}
 .richiesta label.largo{grid-column:1/-1}
-.richiesta input{display:block;width:100%;margin-top:6px;font:inherit;font-size:15px;color:var(--bianco);background:transparent;border:1px solid var(--linea);border-radius:10px;padding:10px 12px;min-height:44px}
-.richiesta input::placeholder{color:var(--t50)}
-.richiesta input:focus-visible,.richiesta button:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.richiesta .obb{color:var(--bianco)}
-.richiesta button{font:inherit;font-weight:600;color:var(--blu);background:#fff;border:0;border-radius:999px;padding:11px 22px;cursor:pointer;justify-self:start}
+.richiesta input{display:block;width:100%;margin-top:6px;font:inherit;font-size:15px;color:var(--blu);background:#fff;border:1px solid rgba(0,36,255,.3);border-radius:10px;padding:10px 12px;min-height:44px}
+.richiesta input::placeholder{color:rgba(0,36,255,.4)}
+.richiesta input:focus-visible,.richiesta button:focus-visible{outline:2px solid var(--blu);outline-offset:2px}
+.richiesta .obb{color:var(--blu);font-weight:500}
+.richiesta button{font:inherit;font-weight:600;color:#fff;background:var(--blu);border:0;border-radius:999px;padding:12px 24px;cursor:pointer;justify-self:start}
 .richiesta button[disabled]{opacity:.6;cursor:default}
 .richiesta .esito{grid-column:1/-1;font-size:14px;min-height:1.4em}
-.richiesta .esito.ok{color:var(--su)} .richiesta .esito.no{color:var(--giu)}
+.richiesta .esito.ok{color:#0a7a3e} .richiesta .esito.no{color:#c0262d}
 @media (max-width:760px){.richiesta form{grid-template-columns:1fr}}
 @media (max-width:760px){.wrap{padding:20px 16px 48px}.riga>button{grid-template-columns:1fr 1fr 18px;gap:6px 12px}.nome{grid-column:1/3;grid-row:1}.prossime{display:none}.freccia{grid-row:1;grid-column:3}.grafici,.testi{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.freccia{transition:none}}
@@ -177,10 +178,6 @@ function disegna(){
 lista.addEventListener("click",function(e){ var b=e.target.closest(".riga>button"); if(!b) return; var r=b.parentNode, ap=!r.classList.contains("aperta");
   r.classList.toggle("aperta",ap); b.setAttribute("aria-expanded",ap); var d=r.querySelector(".dett"); if(ap&&!d.innerHTML) d.innerHTML=dettaglio(L[+r.dataset.i]); });
 q.addEventListener("input",disegna); ord.addEventListener("change",disegna);
-function top(k){ var c=L.map(function(a){return {a:a,v:varia(a,k)};}).filter(function(o){return o.v&&o.v.pc!=null;});
-  if(!c.length) return '<p class="vuoto">Le variazioni compaiono dal prossimo aggiornamento settimanale.</p>';
-  c.sort(function(x,y){return y.v.pc-x.v.pc;}); return "<ol>"+c.slice(0,5).map(function(o){return "<li><span>"+esc(o.a.nome)+"</span>"+badge(o.v)+"</li>";}).join("")+"</ol>"; }
-document.getElementById("top-sp").innerHTML=top("spotify"); document.getElementById("top-tt").innerHTML=top("tiktok");
 disegna();
 var mod=document.getElementById("richiesta-form");
 if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();
@@ -246,10 +243,6 @@ html = f"""<!DOCTYPE html>
   <h1>Artisti</h1>
   <p class="sotto">Andamento settimanale su Spotify e TikTok · aggiornato al {mese(dati['aggiornato'])} · tocca un artista per vedere la curva</p>
   {'<p class="esempio">ANTEPRIMA CON DATI DI ESEMPIO: curve, variazioni, notizie e date sono inventati per mostrare la grafica.</p>' if esempio else ''}
-  <section class="tiles" aria-label="Riepilogo della settimana">
-    <div class="tile"><h2>Crescita Spotify della settimana</h2><div id="top-sp"></div></div>
-    <div class="tile"><h2>Crescita TikTok della settimana</h2><div id="top-tt"></div></div>
-  </section>
 {MODULO}  <div class="barra">
     <input id="q" type="search" placeholder="Cerca un artista…" aria-label="Cerca un artista" autocomplete="off">
     <select id="ord" aria-label="Ordina per">
