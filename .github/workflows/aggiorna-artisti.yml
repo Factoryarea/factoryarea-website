@@ -1,0 +1,38 @@
+# Aggiornamento settimanale della pagina interna /artisti.
+# Parte quando l'attività settimanale di Claude salva sorgente/artisti/profili.json (ogni lunedì),
+# oppure a mano dalla scheda Actions. Legge Spotify, TikTok, Google News e Bandsintown, salva i
+# risultati e, se richiesto, aggiorna lo storico e la pagina. Vedi sorgente/artisti/aggiorna.py.
+name: Aggiorna artisti
+
+on:
+  push:
+    branches: [main]
+    paths: [sorgente/artisti/profili.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-artisti
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Leggi i dati e aggiorna
+        run: python3 sorgente/artisti/aggiorna.py
+      - name: Salva i risultati
+        run: |
+          git config user.name "factoryarea-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorgente/artisti/candidati.json sorgente/artisti/dati.json artisti/
+          git diff --cached --quiet && exit 0
+          git commit -m "Artisti: aggiornamento settimanale ($(date +%d/%m/%Y))"
+          git pull --rebase -q origin main
+          git push origin HEAD:main

@@ -5,6 +5,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Dopo l'aggiornamento settimanale degli artisti (i suoi salvataggi non fanno partire da soli questo flusso)
+  workflow_run:
+    workflows: [Aggiorna artisti]
+    types: [completed]
 
 permissions:
   contents: read
