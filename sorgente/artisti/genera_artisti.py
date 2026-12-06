@@ -22,7 +22,7 @@ dati = json.loads((QUI / "dati.json").read_text(encoding="utf-8"))
 
 # Indirizzo del collegamento Apps Script del foglio che salva le richieste di nuovi artisti
 # (scheda "Richieste"). Vuoto = modulo nascosto. Il codice dello script è in sorgente/artisti/richieste.gs.
-ENDPOINT_RICHIESTE = ""
+ENDPOINT_RICHIESTE = "https://script.google.com/macros/s/AKfycbzzmoZ8gCn9qgGTWagoj6Y3SCdR2gDlCRGJmcQtVUO074QRSCmDHUe4X88gbNYqsvgPeQ/exec"
 
 if esempio:  # storico inventato di 8 settimane, solo per vedere grafici e variazioni
     random.seed(7)
@@ -262,7 +262,7 @@ html = f"""<!DOCTYPE html>
     <span class="n" id="n"></span>
   </div>
   <div class="lista" id="lista"></div>
-  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/">Informativa privacy</a></footer>
+  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
 </main>
 <script src="{ver('dati.js')}"></script>
 <script src="{ver('artisti.js')}"></script>

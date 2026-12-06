@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0024ff">
@@ -22,6 +22,21 @@
     <div class="tile"><h2>Crescita Spotify della settimana</h2><div id="top-sp"></div></div>
     <div class="tile"><h2>Crescita TikTok della settimana</h2><div id="top-tt"></div></div>
   </section>
+  <details class="richiesta">
+    <summary>Richiedi un nuovo artista</summary>
+    <form id="richiesta-form" data-endpoint="https://script.google.com/macros/s/AKfycbzzmoZ8gCn9qgGTWagoj6Y3SCdR2gDlCRGJmcQtVUO074QRSCmDHUe4X88gbNYqsvgPeQ/exec" novalidate>
+      <label>Nome dell'artista <span class="obb">(obbligatorio, scritto correttamente)</span>
+        <input name="artista" required maxlength="80" autocomplete="off" placeholder="Es. Venerus"></label>
+      <label>Link al profilo Spotify <span class="obb">(obbligatorio)</span>
+        <input name="spotify" type="url" required inputmode="url" autocomplete="off" placeholder="https://open.spotify.com/artist/..."></label>
+      <label>Link al profilo TikTok (facoltativo)
+        <input name="tiktok" type="url" inputmode="url" autocomplete="off" placeholder="https://www.tiktok.com/@..."></label>
+      <label>Qual è il nome del guardiano del S. Giovanni? <span class="obb">(obbligatorio)</span>
+        <input name="risposta" required autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <button type="submit">Invia la richiesta</button>
+      <p class="esito" id="richiesta-esito" role="status" aria-live="polite"></p>
+    </form>
+  </details>
   <div class="barra">
     <input id="q" type="search" placeholder="Cerca un artista…" aria-label="Cerca un artista" autocomplete="off">
     <select id="ord" aria-label="Ordina per">
@@ -34,7 +49,7 @@
     <span class="n" id="n"></span>
   </div>
   <div class="lista" id="lista"></div>
-  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/">Informativa privacy</a></footer>
+  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
 </main>
 <script src="dati.js?v=7ff4dcaa22"></script>
 <script src="artisti.js?v=b49215b8e9"></script>

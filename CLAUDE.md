@@ -39,8 +39,10 @@ GitHub Pages. La guida completa per le persone è in `README.md`: leggila prima 
   interno, non una pagina del sito; ha solo un link all'informativa privacy.
 - **Pagina interna `artisti/`** (factoryarea.it/artisti): strumento di lavoro come la mappa (`noindex`,
   non collegata, fuori dalla sitemap: lasciala così). Si genera con
-  `python3 sorgente/artisti/genera_artisti.py` da `sorgente/artisti/dati.json`; non carica servizi
-  esterni. La cartella `anteprima-artisti/` (dati inventati) non va mai pubblicata.
+  `python3 sorgente/artisti/genera_artisti.py` da `sorgente/artisti/dati.json`. L'unico servizio
+  esterno è il modulo "Richiedi un nuovo artista", che invia a Google Apps Script (script dentro il
+  foglio, scheda Richieste): descritto nell'informativa privacy (`#artisti`), autorizzato nella sua
+  Content Security Policy. La cartella `anteprima-artisti/` (dati inventati) non va mai pubblicata.
 - **Content Security Policy**: è nel `<head>` di ogni pagina (funzione `head()` di `genera.py`).
   L'impronta dello script in testa (`INLINE_JS`) è calcolata da sola. Se si aggiunge una risorsa
   esterna va autorizzata nella regola giusta.
