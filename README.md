@@ -308,6 +308,20 @@ da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca d
 - `python3 sorgente/artisti/genera_artisti.py --esempio` crea in `anteprima-artisti/` una versione
   con uno storico inventato, per provare la grafica: quella cartella non va mai pubblicata
   (è esclusa in `.gitignore`).
+- **Aggiornamento settimanale**: ogni lunedì alle 7:40 l'attività programmata di Claude "Artisti -
+  aggiornamento settimanale" legge il foglio e scrive `sorgente/artisti/profili.json`. Il salvataggio
+  fa partire il flusso GitHub **"Aggiorna artisti"** (`.github/workflows/aggiorna-artisti.yml`, script
+  `sorgente/artisti/aggiorna.py`), che legge dai server di GitHub ascoltatori Spotify, follower TikTok
+  e titoli di Google News (notizie e indizi di tour) e salva tutto in `sorgente/artisti/candidati.json`
+  e nello storico di `dati.json`. Claude sceglie le notizie importanti e le date, aggiorna foglio e
+  Storico e fa un secondo salvataggio per i testi. Dopo ogni aggiornamento parte da solo "Pubblica il
+  sito". Instagram non è monitorato (blocca l'accesso); Bandsintown neppure.
+- **Richieste di nuovi artisti**: sulla pagina c'è (quando `ENDPOINT_RICHIESTE` in
+  `genera_artisti.py` è compilato) il modulo "Richiedi un nuovo artista": nome e link Spotify
+  obbligatori, TikTok facoltativo, più la risposta a una domanda di controllo. Le richieste vengono
+  salvate nella scheda **Richieste** del foglio da un piccolo script Apps Script dentro il foglio
+  (copia senza la risposta in `sorgente/artisti/richieste.gs`); il lunedì l'aggiornamento le legge,
+  aggiunge l'artista e compila la colonna Stato.
 - Ascoltatori Spotify scritti come sul profilo, arrotondati: "1,1M", "679K", "56,4K", "672".
   Le variazioni partono dalla seconda settimana di rilevamento (il primo rilevamento è del
   6 dicembre 2026).

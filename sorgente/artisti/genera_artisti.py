@@ -20,6 +20,10 @@ esempio = "--esempio" in sys.argv
 OUT = REPO / ("anteprima-artisti" if esempio else "artisti")   # l'anteprima non va mai salvata su GitHub
 dati = json.loads((QUI / "dati.json").read_text(encoding="utf-8"))
 
+# Indirizzo del collegamento Apps Script del foglio che salva le richieste di nuovi artisti
+# (scheda "Richieste"). Vuoto = modulo nascosto. Il codice dello script è in sorgente/artisti/richieste.gs.
+ENDPOINT_RICHIESTE = ""
+
 if esempio:  # storico inventato di 8 settimane, solo per vedere grafici e variazioni
     random.seed(7)
     fine = date.fromisoformat(dati["aggiornato"])
@@ -90,6 +94,23 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .testi p{white-space:pre-line}
 .mancante{color:var(--t50)}
 footer{margin-top:40px;color:var(--t70);font-size:13px}
+.richiesta{border:1px solid var(--linea);border-radius:14px;margin:0 0 22px}
+.richiesta>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:600;display:flex;justify-content:space-between;gap:10px}
+.richiesta>summary::-webkit-details-marker{display:none}
+.richiesta>summary::after{content:"+";font-weight:400;font-size:20px;line-height:1}
+.richiesta[open]>summary::after{content:"–"}
+.richiesta form{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;padding:0 16px 16px}
+.richiesta label{display:block;font-size:13px;color:var(--t70)}
+.richiesta label.largo{grid-column:1/-1}
+.richiesta input{display:block;width:100%;margin-top:6px;font:inherit;font-size:15px;color:var(--bianco);background:transparent;border:1px solid var(--linea);border-radius:10px;padding:10px 12px;min-height:44px}
+.richiesta input::placeholder{color:var(--t50)}
+.richiesta input:focus-visible,.richiesta button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.richiesta .obb{color:var(--bianco)}
+.richiesta button{font:inherit;font-weight:600;color:var(--blu);background:#fff;border:0;border-radius:999px;padding:11px 22px;cursor:pointer;justify-self:start}
+.richiesta button[disabled]{opacity:.6;cursor:default}
+.richiesta .esito{grid-column:1/-1;font-size:14px;min-height:1.4em}
+.richiesta .esito.ok{color:var(--su)} .richiesta .esito.no{color:var(--giu)}
+@media (max-width:760px){.richiesta form{grid-template-columns:1fr}}
 @media (max-width:760px){.wrap{padding:20px 16px 48px}.riga>button{grid-template-columns:1fr 1fr 18px;gap:6px 12px}.nome{grid-column:1/3;grid-row:1}.prossime{display:none}.freccia{grid-row:1;grid-column:3}.grafici,.testi{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.freccia{transition:none}}
 """
@@ -161,6 +182,20 @@ function top(k){ var c=L.map(function(a){return {a:a,v:varia(a,k)};}).filter(fun
   c.sort(function(x,y){return y.v.pc-x.v.pc;}); return "<ol>"+c.slice(0,5).map(function(o){return "<li><span>"+esc(o.a.nome)+"</span>"+badge(o.v)+"</li>";}).join("")+"</ol>"; }
 document.getElementById("top-sp").innerHTML=top("spotify"); document.getElementById("top-tt").innerHTML=top("tiktok");
 disegna();
+var mod=document.getElementById("richiesta-form");
+if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();
+  var es=document.getElementById("richiesta-esito"), bt=mod.querySelector("button");
+  var v=function(n){return mod.elements[n].value.trim();};
+  var sp=v("spotify"), tt=v("tiktok");
+  if(!/^https:\/\/open\.spotify\.com\/(intl-[a-z]{2}(-[a-z]{2})?\/)?artist\/[A-Za-z0-9]{22}/.test(sp)){ es.className="esito no"; es.textContent="Incolla il link del profilo Spotify dell'artista (open.spotify.com/artist/...)."; return; }
+  if(tt&&!/^https:\/\/(www\.)?tiktok\.com\/@[A-Za-z0-9._]{2,30}/.test(tt)){ es.className="esito no"; es.textContent="Il link TikTok deve essere quello di un profilo (tiktok.com/@nome)."; return; }
+  bt.disabled=true; es.className="esito"; es.textContent="Invio in corso…";
+  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,tiktok:tt,risposta:v("risposta")}),credentials:"omit"})
+    .then(function(r){return r.json();})
+    .then(function(j){ es.className="esito "+(j.ok?"ok":"no"); es.textContent=j.messaggio||(j.ok?"Richiesta ricevuta.":"Richiesta non salvata."); if(j.ok) mod.reset(); })
+    .catch(function(){ es.className="esito no"; es.textContent="Non sono riuscito a inviare la richiesta: controlla la connessione e riprova."; })
+    .then(function(){ bt.disabled=false; });
+}); }
 })();
 """
 
@@ -174,12 +209,29 @@ OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "dati.js").write_text("/* Dati degli artisti, aggiornati ogni settimana dal foglio Google. Generato: non modificare a mano. */\nwindow.ARTISTI = "
                              + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 ver = lambda f: f + "?v=" + hashlib.sha256((OUT / f).read_bytes()).hexdigest()[:10]
+MODULO = "" if not ENDPOINT_RICHIESTE else f"""  <details class="richiesta">
+    <summary>Richiedi un nuovo artista</summary>
+    <form id="richiesta-form" data-endpoint="{ENDPOINT_RICHIESTE}" novalidate>
+      <label>Nome dell'artista <span class="obb">(obbligatorio, scritto correttamente)</span>
+        <input name="artista" required maxlength="80" autocomplete="off" placeholder="Es. Venerus"></label>
+      <label>Link al profilo Spotify <span class="obb">(obbligatorio)</span>
+        <input name="spotify" type="url" required inputmode="url" autocomplete="off" placeholder="https://open.spotify.com/artist/..."></label>
+      <label>Link al profilo TikTok (facoltativo)
+        <input name="tiktok" type="url" inputmode="url" autocomplete="off" placeholder="https://www.tiktok.com/@..."></label>
+      <label>Qual è il nome del guardiano del S. Giovanni? <span class="obb">(obbligatorio)</span>
+        <input name="risposta" required autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <button type="submit">Invia la richiesta</button>
+      <p class="esito" id="richiesta-esito" role="status" aria-live="polite"></p>
+    </form>
+  </details>
+"""
+CONNECT = "'none'" if not ENDPOINT_RICHIESTE else "https://script.google.com https://script.googleusercontent.com"
 html = f"""<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src {CONNECT}; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0024ff">
@@ -198,7 +250,7 @@ html = f"""<!DOCTYPE html>
     <div class="tile"><h2>Crescita Spotify della settimana</h2><div id="top-sp"></div></div>
     <div class="tile"><h2>Crescita TikTok della settimana</h2><div id="top-tt"></div></div>
   </section>
-  <div class="barra">
+{MODULO}  <div class="barra">
     <input id="q" type="search" placeholder="Cerca un artista…" aria-label="Cerca un artista" autocomplete="off">
     <select id="ord" aria-label="Ordina per">
       <option value="spotify">Più ascoltati su Spotify</option>

@@ -66,4 +66,18 @@ function top(k){ var c=L.map(function(a){return {a:a,v:varia(a,k)};}).filter(fun
   c.sort(function(x,y){return y.v.pc-x.v.pc;}); return "<ol>"+c.slice(0,5).map(function(o){return "<li><span>"+esc(o.a.nome)+"</span>"+badge(o.v)+"</li>";}).join("")+"</ol>"; }
 document.getElementById("top-sp").innerHTML=top("spotify"); document.getElementById("top-tt").innerHTML=top("tiktok");
 disegna();
+var mod=document.getElementById("richiesta-form");
+if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();
+  var es=document.getElementById("richiesta-esito"), bt=mod.querySelector("button");
+  var v=function(n){return mod.elements[n].value.trim();};
+  var sp=v("spotify"), tt=v("tiktok");
+  if(!/^https:\/\/open\.spotify\.com\/(intl-[a-z]{2}(-[a-z]{2})?\/)?artist\/[A-Za-z0-9]{22}/.test(sp)){ es.className="esito no"; es.textContent="Incolla il link del profilo Spotify dell'artista (open.spotify.com/artist/...)."; return; }
+  if(tt&&!/^https:\/\/(www\.)?tiktok\.com\/@[A-Za-z0-9._]{2,30}/.test(tt)){ es.className="esito no"; es.textContent="Il link TikTok deve essere quello di un profilo (tiktok.com/@nome)."; return; }
+  bt.disabled=true; es.className="esito"; es.textContent="Invio in corso…";
+  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,tiktok:tt,risposta:v("risposta")}),credentials:"omit"})
+    .then(function(r){return r.json();})
+    .then(function(j){ es.className="esito "+(j.ok?"ok":"no"); es.textContent=j.messaggio||(j.ok?"Richiesta ricevuta.":"Richiesta non salvata."); if(j.ok) mod.reset(); })
+    .catch(function(){ es.className="esito no"; es.textContent="Non sono riuscito a inviare la richiesta: controlla la connessione e riprova."; })
+    .then(function(){ bt.disabled=false; });
+}); }
 })();
