@@ -304,7 +304,9 @@ da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca d
   "Risorse utili"): scheda **Artisti** (un artista per riga, con i link ai profili) e scheda
   **Storico** (una riga per artista e per settimana). Il foglio resta privato.
 - La pagina si genera con `python3 sorgente/artisti/genera_artisti.py` dai dati di
-  `sorgente/artisti/dati.json` (non con `genera.py`). Non carica nessun servizio esterno.
+  `sorgente/artisti/dati.json` (non con `genera.py`). L'unico servizio esterno è l'invio del
+  modulo delle richieste a Google Apps Script (`script.google.com`), autorizzato nella sua Content
+  Security Policy e descritto nell'informativa privacy (`#artisti`).
 - `python3 sorgente/artisti/genera_artisti.py --esempio` crea in `anteprima-artisti/` una versione
   con uno storico inventato, per provare la grafica: quella cartella non va mai pubblicata
   (è esclusa in `.gitignore`).
@@ -316,8 +318,8 @@ da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca d
   e nello storico di `dati.json`. Claude sceglie le notizie importanti e le date, aggiorna foglio e
   Storico e fa un secondo salvataggio per i testi. Dopo ogni aggiornamento parte da solo "Pubblica il
   sito". Instagram non è monitorato (blocca l'accesso); Bandsintown neppure.
-- **Richieste di nuovi artisti**: sulla pagina c'è (quando `ENDPOINT_RICHIESTE` in
-  `genera_artisti.py` è compilato) il modulo "Richiedi un nuovo artista": nome e link Spotify
+- **Richieste di nuovi artisti**: sulla pagina c'è (attivo dal 6/12/2026; l'indirizzo dello
+  script è `ENDPOINT_RICHIESTE` in `genera_artisti.py`, vuoto = modulo nascosto) il modulo "Richiedi un nuovo artista": nome e link Spotify
   obbligatori, TikTok facoltativo, più la risposta a una domanda di controllo. Le richieste vengono
   salvate nella scheda **Richieste** del foglio da un piccolo script Apps Script dentro il foglio
   (copia senza la risposta in `sorgente/artisti/richieste.gs`); il lunedì l'aggiornamento le legge,
