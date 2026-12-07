@@ -1,5 +1,5 @@
 {
- "settimana": "2026-12-06",
+ "settimana": "2026-12-07",
  "artisti": {
   "Ariete": {
    "spotify": 1000000,
@@ -23,28 +23,50 @@
     {
      "titolo": "Oroscopo Ariete del mese di Dicembre 2026 - www.amica.it",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOTmFoSVBKeDBpMDdmcmtzR1dXcHNvNEM5X3Q1dF83QkFLSktnQWgtSlBPWS1uWG5BSk1BSXp0U2VmUm9OS3FMYnJmNm44UXdaZUFCbUN1TUpadXVpZkxv?oc=5",
-     "data": "2026-12-05"
+     "data": "2026-12-07"
     },
     {
      "titolo": "Oroscopo di Oggi Ariete: le previsioni del giorno - Virgilio",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWLTcySGNLaExscTZKbVgxcHd0dzNHeGU4M3RLS2lsZDZPWVEyNFVKemdzaXhRVXRDcVhBVE1uekNWWXhiSGVDRlc5dEpULXdkVktkX2UxWEo?oc=5",
-     "data": "2026-12-06"
+     "data": "2026-12-07"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Ariete, la possibile scaletta del concerto a Milano - Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2lmdWZJcGNsOVgxTkhmS2FBWVVGSGhQYUpXRFFKNFo4Mk80RnpGdmlsVlBzUUFoN2xqdHRuT2RjbmJuNURwVFpUNmpRQ1BMdEh3T0hValJCcVNYMXVibGlrVWROb24zTWlfdG9iUHRCUV9Kb09zVU12QlkyQ25haFN6dW44ZzQ?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Ariete arriva a Milano: la scaletta del concerto - Il Giorno",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzVqZld4cHpiQkFzTXRLU19YOV8yVm80XzlSVTkzaEdGWmdkbmpRVFNxNEpLbVJHd3hkd3ljc3dKbFlIWHlVRktEWFNFYmd5OGIydWZSNy1aZmtHTDExN3lfYXRiVjhmLUwxNlprYy1NZVFVLWlaR1BPQV9id3dDQUduQU51d2Rael9sQjBzNTVQUQ?oc=5",
+     "data": "2026-11-09"
+    },
+    {
+     "titolo": "ARIETE: le foto del concerto all’Alcatraz di Milano - Rockon.it",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFVqZm0tUEJPRm83QlF6WUtxd3A0c21EQkpqV3dGeGhGSjl3V1lMcVhvdUJjeVc5YkJZMmxCck1tXzdCQTB5NEJGRTl2ZVZ6WERRZGhfYUJjQjJqbW45XzRnZHJwN0lKRGItcjlYWC10bEFiRmZPaXpBbkJrSVl1by1pd1JuVmZaaGhvZWF4cDXSAZYBQVVfeXFMTWFfV3l4UGI5Z0U5U2hnanlSaEtWLUVGUFFiX1pZTE9mZDlEaWJWeEllWk4zQVZ2MzRvMHJyUTZNUEc0VUc1OENvd3MxSHFQdGl2TTNyV0hpSlZIM2pJdXBIQmk0Y1BEeFF3cDBDOF9zd1JhUTc2RmRHc3dEZ1U5MjdndEtoeVU4RVFDNjg4OGtCUW1BS1pR?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Ariete in concerto a Venaria Reale: al Teatro della Concordia arriva il Club Tour 2026 - Guida Torino",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tZGVZQ1JLeDQzUW0xYjFWR2tfTXVpVkRVT0puaDE2ajZJN0JhTlR3QjAxbzBlakE4RHhVUWtGUjYwQXVOREVNTkE3M09vUVVVZjhraVNVVGNxVWpTeU5zZGhPQ2VkNkhvTzBCMWFMSE1nTjNTSUMtUURSUQ?oc=5",
+     "data": "2026-11-02"
+    },
+    {
+     "titolo": "ARIETE: una nuova maturità, senza perdere la propria identità Recensione concerto e scaletta live Milano - Musica Dal Palco",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3pwWmZwSGNYVmZhRVIwRFg1LVcwaGowdzVRUUNua0dwYW1wMmpSX09lZnBBbzVyN1J4NEV1MkpWcmlkRlhtM21LUmE2bnlDVEVQMF84elVseGRiYXhmLXZSdXBKMEtHZFY0LW9ibWU3dGNWWEtUWVpHLXZqZmM5aHhBREN2bGZscWZ3bGZfajc2UWRubWR2RlR3NHUtYzVM?oc=5",
+     "data": "2026-11-19"
+    }
+   ]
   },
   "Bellofigo": {
-   "spotify": 289500,
+   "spotify": 291800,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "California": {
-   "spotify": 41600,
+   "spotify": 45100,
    "tiktok": null,
    "notizie": [
     {
@@ -53,33 +75,57 @@
      "data": "2026-12-01"
     },
     {
-     "titolo": "California, terremoto di magnitudo 5 nel sud dello Stato - Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmFCQ3BGTnhXbF9scWRHTW03UlFEY0RvZDNpY0hxVXI3NFNBUTZOWTViY0VINDNxNGJWRnFISzdxaGE4MU56N3Q0VW9pdUdsempTazdBN3BncUE2SVdrZjRzcnZjbms1c3IwWl9TdTBOZG43RDR0SlR1YVV5R0dhRDdEODFvd1RIT1FQZWZGN0V0OWlLWnZHWmsyREI?oc=5",
-     "data": "2026-11-30"
-    },
-    {
      "titolo": "Tempesta in California, inondazioni per le forti piogge: un morto e una persona dispersa - Sky TG24",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94cExNUk9SRklIbHBZTzJ6YlR6R2dZLW12Y1ZCLXpncmNnZlJ3eUxsS1hSZ19LOV9xYUZCYVpKZXVueWNhNE5oM0JXSi1mY1lMbkNSWWJyT1FVbk9sWnJ0REFyN1ZMNlpRbFVIazFoY2xpeDJJS1pF?oc=5",
      "data": "2026-12-02"
     },
     {
-     "titolo": "Il primo camper Volkswagen elettrico: l'ID. California Cruise - Motor1.com Italia",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PZGJNRElVenRhTUZqN25ud0hvTU5qTFpQZlBTOUd4WDVHUTU5dzZmTFVXbml5ellFVzJBNUR0bXpxMExrRDEtU3JFQi1wM2pSTUZfY2pOTF95RDdGY0paZTUydWdnbUJKalJsemF2d3hZVHI3Wk13NmdsbTFsdw?oc=5",
-     "data": "2026-12-05"
+     "titolo": "California, terremoto di magnitudo 5 nel sud dello Stato - Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmFCQ3BGTnhXbF9scWRHTW03UlFEY0RvZDNpY0hxVXI3NFNBUTZOWTViY0VINDNxNGJWRnFISzdxaGE4MU56N3Q0VW9pdUdsempTazdBN3BncUE2SVdrZjRzcnZjbms1c3IwWl9TdTBOZG43RDR0SlR1YVV5R0dhRDdEODFvd1RIT1FQZWZGN0V0OWlLWnZHWmsyREI?oc=5",
+     "data": "2026-11-30"
     },
     {
      "titolo": "L'aeroporto di Orange County, in California, non sarà più intitolato all'attore John Wayne per i commenti razzisti che fece in passato - Il Post",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12bnIxRWJ0bGVZN2pCT2ZzbW5hRXp6cU1ObXJNWTB6by1qVFo2dl9tcE1UMjlLY1F5VEpWVzFqUFZqM0FmT3FqQWxiQ0ljUDRGUjk1TkxrNnFqZlVFU3Utb25GTy1VZGFNaER6OVN6ZnBsYkU?oc=5",
      "data": "2026-12-02"
+    },
+    {
+     "titolo": "California torna con il singolo “Rivoluzione francese” - Askanews",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMzAwWXFkVllVTE5XLXFLd1FieDdFVnNFUmNUQ21WeGx1M19GRDNTdVlNa05qdDVvSThqTks5RDFmTExRa2Vmc19yTlpKTUFLaFBlMkpvcElVdW9VdlpmcVd0c1ZlQ243MVFZRG5HVFRpYlFVMU5GNTBKeE90ZmdPSmRKQ2xGTkRxNUVIRA?oc=5",
+     "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "California, esce oggi il suo nuovo singolo: “Rivoluzione Francese”. Ad aprile il concerto a Roma - Radio Globo - Solo le Migliori",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQUdyckVTanptT08tQUphZXp6eG5mMVZNNHg2QzVmVGs5T3BjRmE5cVk0WXd0enBvcVg1eGVBLUV6RUlLMkxCQjlzSWRxaGhacjJZSlY4OWdFRXdWMmlVMk45N29PSnVZMHFZTWxwODcySlZiVDVmRW5odklhYXlMYkFOWmxqNVMwWGhnT1hhVC16MWxZNXJQYnNGVzRSTE54cktNdUxrUktaeFBLYU1Obm0yOWtfcFJwTWFRWQ?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Dopo i Coma_Cose, California arriva in concerto a Milano con il suo nuovo percorso da solista - Milano Pocket",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhUkpNcC1JQkhZNjQzRU5ydXFFTjJrY25iMlFFRkptS19YWERkQl9VaXIzOHV5S3JuYW1YM1hwRDlXVkR3LXhfYi1LeHhHNlNXUkRLQlBLdTJyQkVLdEdrRnpacmxvOFF5YkxzQ3R0VDNjWWc?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "CALIFORNIA: Francesca Mesiano inaugura il percorso solista con due concerti nel 2027 - Longliverocknroll.it",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWF3U0gxTkFZTUpHMURuZ1pRQUxUVUtFVWNONXAtZ01DTTdwcVNjSEFEWm1TR0p0Q09laUE5YWxUV1I5VHhGUlVmeGVlTm92V2MtV05wc3h0QlJsZlg0dEVrM0dUVWNZUFkwRmV3N0xySmQ5R2RIekhkMEtXbmRyYUUwTUYzdEdfV0FFakpQOHRLVXVJRWZVNXhsd2RpdVQtVzI1LXZpS0QzMXhtMDFwTmwxNXRwM2lL?oc=5",
+     "data": "2026-11-30"
+    },
+    {
+     "titolo": "È morto Mike Love dei Beach Boys: cantò \"Surfin' USA\" e \"California Girls\" - RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2o0Y01qQ01BeG1zUWVUY29SaU95cE5GWEJpbWw1WUNDa0hfbGQyaDdfSHg1eW9QSmNzNXZVaVN6MG83X1JKQ2Z5R2I3UlpCd0lVeGhFalZCREY0TmNjby1aa05wYXU5dHFDeVdkLVo5X3d4TmpGbmVNWXRPTExLdUxYR0RMVHBiMjhfSzVDN21URVZ1c2JHRDdZbGxHTXFSS2NvbkdLZW9sSDZNd3BHNjNwTlktX0poUWRkQnFHTW1ZRWtQVURNNUtfUHZyTW1JUTNvZWwxT3RiSU9yckZQRF9qNXPSAeoBQVVfeXFMUHctcTVETlNNdC0zTHhLbnhXUXVaWkpVU0lBWS01UEtkN1gtaTVZVzRDay1yb1FoOWRwTFFiZUQ0Uy1CaE9fdThISXlLQkxUcldmRzJBcXl1Yi14UzdHRTJaajdVRUdIblFIZHJESXJ0SnZfM2RJeWZvQ0RUN0lZc0I4bVVUTTlRZnVKaFJhN3VHVENFaVp6VmdiTUItUTNiTzF2RjFkX0ttUzd1ZjI2V0k0UUZIWk12RWEwMWlNZmkzUEYxZ0ZQZWRaMk5SeFBtUmgtYUxTVzVveTFOT2tCd3BBdUJlbE44MnhB?oc=5",
+     "data": "2026-11-29"
+    },
+    {
+     "titolo": "California torna con il singolo \"Rivoluzione francese\" - Studio90 Italia",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmVlWnk2dnBWa3BjZ21zdjM0YnNoSUxaYzNtd240ZWJCVENpQW5BXzNtVnVJakhXbFBFNmNTZDRhajUxbVFQdVNfOTNPbVl2VU5DRzFKdnl5SVlFdmFEeF9zdERNV1FTUGJ2TlhVMHNtREhQb0ctNkVYVTZyNFB5QktyNXpyQmczQTZRS3ppdUg0dw?oc=5",
+     "data": "2026-12-04"
+    }
+   ]
   },
   "Centomilacarie": {
-   "spotify": 679100,
-   "tiktok": 35300,
+   "spotify": 696700,
+   "tiktok": 35400,
    "notizie": [
     {
      "titolo": "MACE, centomilacarie e Gianna Nannini, testo e significato di Splendida follia che esce oggi - Sky TG24",
@@ -107,12 +153,21 @@
      "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "\"Splendida follia\": Mace unisce centomilacarie e Gianna Nannini - Radio Italia",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhpcGhiTUpSTVpZUUYwcWVnQ3ItZmRiS3dzSDVLYk9GazNOa2RBSmFranphVDdYWDNfRmlRVnMtLWx1ZE9QcFZuenViSnlEZXRyWElGOF9nY2tiUjIyeXJrZ0FaUk5JcGdmaVRQNVBoTGF3TlJoMV9XYlVEdzlSSTk4RXhkSWNnTmFTenZGWDM4TjNqTGFsNGNTSWhydUxkYXRr?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Splendida follia – MACE feat. Gianna Nannini e centomilacarie: testo e significato - Canzoni Web",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUtzUDlfdlVpSTBQT3JhZHpOTW92RjBOQ1BzdGhpZTJMQlNDTXVMVDNla2pDdGRhUG95M25xQXJwZGZGYjJ0N216S0QxN21CQVRzOFFOeE5na3pjemNLTEFBR2ZtX1JocGlEbk9CUXFxU0lzajBOVmZjZ1BxRkdJOUV5RnNteU4wZFhBR2xn?oc=5",
+     "data": "2026-12-04"
+    }
+   ]
   },
   "Colapesce": {
-   "spotify": 696800,
+   "spotify": 705400,
    "tiktok": 31400,
    "notizie": [
     {
@@ -131,22 +186,46 @@
      "data": "2026-12-02"
     },
     {
+     "titolo": "PTN da applausi, Colapesce e Nada in forma. Shiva da dimenticare, Scanu persino peggio - Le recensioni - Open",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXZrM2lSZ3k2Z28wenpnVk1vUm5mWU5DUFMtQm5mYWdyUTA4YVczcWRTb2hwZTBRb1VmNVNZTjNaeHluUjY4NmZTNEhkUHlGS0VyNWZxTlJsdjVfSXFGWG9IZi1FbjZ2QTU3eHJIdF9zMVExaFItY2Yzd2dWMEZucG52VTNHY1hqVVk3TTVXZ1JQaEVXVXlIME9PVQ?oc=5",
+     "data": "2026-12-06"
+    },
+    {
      "titolo": "Colapesce, fuori il nuovo album strumentale intitolato \"Musica per alberghi\" - Recensiamo Musica",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0d1MmlBX1JERGFYd1d3LWdEbUpHOHBTcVlGYldZUWVLSWQzU1RFcnotVVNqT1R3TkJLQWludGF3eDNFQmxKNUV2YkRGcXd1UDZOMU1YR3JhOXU1V1gxUzJoVmg1bFRYMlEzbVZHS2R1WnpfTERkajcyMkZqcUVIa3g5dWNKczV6ZW5aTU1ZNm5EZnB4ei1BZHBxeTYyOVd1bjhURUFn?oc=5",
      "data": "2026-12-05"
+    }
+   ],
+   "tour": [
+    {
+     "titolo": "Colapesce Dimartino in concerto acustico a Bruxelles - ANSA",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQlVxT1RNOVlEQlZpZk9ib1JWU0w5Y0tOYTI5NXVfeTB2NDQtUzI5em52bGE5V0EzQUhhN2o2RW9rMEtScVFiNHNESkl4SDlyU2RFODYxZmdXYXQ4eF9fS3RVSWRDVk5BY2FHbGJsOHR2WUNHSXducGxEQVVEMDVuSUN4dk5fZmNTaHdIaFphRHVHdG52NGRwQXBNYmM4V0dHbnhfUVBTczdfRm5DTzh4cXk3WC1vS1dEMnB6b2t2MlRtWDZXc3lObncyMjNyaG1OSnVnYUpUSzVnOG8xZ1RSdE5NbUUtNmFjUDR1NFhpSzN6c3pTa2plY2M0NWhWVjBQbGdkYnlB0gGLAkFVX3lxTE1Oak9KdGdkWGpKcldYTEUzNWJ0X2ZlQ0tHRVdIemJBQ2RGZkRRVDA2WjlnNnd5MWZGcldPcWh4bXRwMUl1ZUZNMGFURGFiak9hbzRMOTY1cnhkRkRQeHVpUE1jdXdJOGszVS1TSFBfQUViZG9acmtOSTFpYW5mQWMyNXVFaDBJSlJBNEktME4tRGdrZTR4WFVwSHktRGcxUjF6Mk14Mm15dWxlb29Rbm1tMFdPNm1RbGlxWDlEYlE3dURwdUQzNExNY0ZaNndYYTdvTTN0bThGVWREOUtScGFRS1gtV01tNUxnWnQtUHNWaGRBeW44Q2FXU2g2QTUzd0QwOEJzTzROM0dkZw?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Colapesce. “Musica per alberghi”, un album strumentale nel segno di Eno e Cluster - sentireascoltare",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhWVjhYV09rOVlVc3RTNE5pUzdKcjR3UThxUDdDakZFcnFhRWkwd2J6SDlCWng3amFjZW5takI1M2REd3owaFRQSVB4Q1RKekRyMTNlMjlDR0xFdVpwQVBYcnhLb3ZxRjhSelpjMUNyODBCNmJQTjVQV2VnV3hZcERmNDJhazhnRlZfX2l5REp4QkxTbkxKa2dvRWVMUzRFV3ZnOEpWUVFHbXQtY1pnQ1VUYTJVdVU?oc=5",
+     "data": "2026-11-27"
     },
     {
      "titolo": "Musica per alberghi, da Brian Eno a Colapesce - Segnali Sonori",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16cTUycVRlQkltOERDRHE5SktMSEZIa3BkSkUzQkFibUVYVGc5U2VaVmxvSHc3Y2YybDNKMVNSaXZXUDdUb1VSci1jZkN1NVFlclRfeWg3cjZiYWZ5SWYwUlFZRWVHcW1DYm5Ob2ZkVXVwVXlpeWVJdXZ0OU5KS2M?oc=5",
      "data": "2026-12-02"
+    },
+    {
+     "titolo": "Colapesce: “Fuga da Sanremo? Basta pop, ora mi faccio ispirare dalle camere degli hotel” - la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdllSWjFZYzBEWkU2dEh6Y056WlcwekhSdEVpRkxScU9BR25FSUFPYmZ4OWk4LUh4MmZPZ2RLNXprdE9GWnIzNXEwS0lpenhteDEwRmJ6SFBBOEFCTDZzTDJEZHhUWDgzYVB3MFpzNnZkTzk4eHhhblhpbDBOVjJZOTFjS1dYd2c5a2JwX2RjMkNPNlZEYmhYZVhQekJvN0psUnhKdk5NTlVjLVozTXpXQWYtTFNGWUszVFZ5ekpBTjE?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "Incontro con gli attori al Nuovo, Triestino come Colapesce: quando l'imprevisto è occasione - L'Arena",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOUU3ZGJyMkxQWHlGYzR6bmVhcnZyRnBFNzh6QUlmRm1FUjFNaXhySFE3Mks4YkhLU1lpY21MeDhYRTR0bThKckxzbTlZeXlmbll1cDRPbjZuc2FJRllLWFZySndXd2lxYTZ5XzZqeC1EVlVfbGw3OGR6Sm1MTVU1Rm5oeXFrQUpnYVpiUjVSSkhNaU1aX2tjY0F3M3BpSzM0d1EtZW9mTUdRbXlqckNvTlJxQWpTakJxTUU0YUxoelN6b09YdkREcW5QdXFJRkIzXzd5cHQ2aDlJSWloVDJZWDhqQkVsVVdHUWfSAe8BQVVfeXFMTURfUHZxS2NaWFc3SC0tNWR6OGQydlBicnMzd25Hd3dIZm1UYnJVS0ZzbVY3cElUT3Jad3hlREFzSDN5VHI1SUJscHRieE5GUmpXUXlOS1NwWDZ5b1dfSDE1VXdHckk5bnAycUMwbmpBaUpxZkhZT0EySEtIbUd6cGxNRHE2VkpwelhkNmVabzNWRHJlSl9SRlpYWUd3X3pidWR1c1dZaktyWXZ2VjJmQ1h3M1FXYUNKdE1Cb01WSEtVdW40bEo5REhEeVZ1aVY0b09ibjcxaTI3cnNCd21xSXJlZFdyZjRucWV1cU02VFk?oc=5",
+     "data": "2026-11-06"
     }
-   ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   ]
   },
   "Dimartino": {
-   "spotify": 352800,
+   "spotify": 353500,
    "tiktok": 17200,
    "notizie": [
     {
@@ -175,13 +254,37 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Colapesce Dimartino in concerto acustico a Bruxelles - ANSA",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQlVxT1RNOVlEQlZpZk9ib1JWU0w5Y0tOYTI5NXVfeTB2NDQtUzI5em52bGE5V0EzQUhhN2o2RW9rMEtScVFiNHNESkl4SDlyU2RFODYxZmdXYXQ4eF9fS3RVSWRDVk5BY2FHbGJsOHR2WUNHSXducGxEQVVEMDVuSUN4dk5fZmNTaHdIaFphRHVHdG52NGRwQXBNYmM4V0dHbnhfUVBTczdfRm5DTzh4cXk3WC1vS1dEMnB6b2t2MlRtWDZXc3lObncyMjNyaG1OSnVnYUpUSzVnOG8xZ1RSdE5NbUUtNmFjUDR1NFhpSzN6c3pTa2plY2M0NWhWVjBQbGdkYnlB0gGLAkFVX3lxTE1Oak9KdGdkWGpKcldYTEUzNWJ0X2ZlQ0tHRVdIemJBQ2RGZkRRVDA2WjlnNnd5MWZGcldPcWh4bXRwMUl1ZUZNMGFURGFiak9hbzRMOTY1cnhkRkRQeHVpUE1jdXdJOGszVS1TSFBfQUViZG9acmtOSTFpYW5mQWMyNXVFaDBJSlJBNEktME4tRGdrZTR4WFVwSHktRGcxUjF6Mk14Mm15dWxlb29Rbm1tMFdPNm1RbGlxWDlEYlE3dURwdUQzNExNY0ZaNndYYTdvTTN0bThGVWREOUtScGFRS1gtV01tNUxnWnQtUHNWaGRBeW44Q2FXU2g2QTUzd0QwOEJzTzROM0dkZw?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "OPEN SOUND FESTIVAL 2026 con Alva Noto, Dimartino, Altea e tanti altri - Mescalina.it",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlFXOUlzVFdfUTZUUFlOeVFsUE9teUo2R3RyOXJock12bzRmWW5KR1lkRW9JVUVJbGIxMW1Qc1AwWlBQX2hSZmFpcm1RZG4ySmFraGFzQW4zcm95d3kxRmpfbGpnYXVKNEVXRUc2dlhWbDlqMHZ1RXZnSjRWbWRScFRCQTJNNjZ2NWhteFVwX19GQ1lqZEpLdElCSm8zeDk4OU5HdjBod3o?oc=5",
+     "data": "2026-11-30"
+    },
+    {
+     "titolo": "Dai luoghi alla musica, Dimartino si racconta: «Siamo la società dell’usa e getta ma c’è ancora spazio per le emozioni» - La Nuova Sardegna",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcFo5NVprVUxRV0pPZ1ZiYy1KS1ZRa2pmZVUwUUxta01Sb3E0eklqWG9uU1IzcTQ4NElGTXR1R3ZBZFp6cDFZWGREZk9WUmtLZFRXTU16dVk5b3g5d2JlM2pXVlNwem00TlBPWFFjbmQ3WmVWeG8xdlRibW5qVFlhMDl2N1FYZmFyQldjeWY1NGpLeEtYS3dBeGI3LUV2clVWaFNieXRSQ3B6Vi1IcERvbkFpV0N2Mmx3di1DN2NMSnVGOVU2Z1V5X2huSFl3VkEyanpZVnFOWTRDbWZIN21acElYZ29ueVRBUy1zd25GUnlJbHdEb2hkMjJSQlJBQnBOc21EdDhOcXFZT0RWVEJWbGYtRXA1UQ?oc=5",
+     "data": "2026-11-14"
+    },
+    {
+     "titolo": "Dimartino chiude il Carbonia Film Festival. “Balcanica” di Nicola Sorcinelli vince il Premio del pubblico - L'Unione Sarda",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd1N2V190ai1nZEtPU3dMREgwazB5T3F3MlJ5d2J4YmhGaVZDUWRrYi1sSWxuS3hFQXY3RzdEWm1pX1FmQW1XczctZzQyY1BEVGZsZkhpWkEta1ZhcVMzYXNDNEZKbVU1akxKX0NwQnM0TEhLb0ZPcHJsNm00elFDMlpZRDNRN3RJSXU5SnNCY3hoaTNZQmpmNGRQZ2VaWWhySWFXTE10MWxsZ3BDMTNoTDRzamE0eUY4QklDVEEyRFRIM01FeXRlZFBpWWlXbS1OOEpRNVBBRVBFUnBPQm4xZGVpd9IB6wFBVV95cUxNM2JzUlRRaF9aNlZKUi1zaE90LTJTb3NtUGVpSGRMaGxIbndpOV9pclRWRG5GaDRJZE5RTk9jU1k2TDlPMGx5TldWRzZsSWVJdUxKZW1fdkJnZk1oeEhrNHExbkpXa2o2OHIwc2xKWWJGSFpCdzVYN1FKcFBFNk56U0lVeWdMWFk4QjQ1czJkNTJwYjFfZzZjZjNmOGJhS0tYNlJmS1djNldMUDU0MVp4dXMzVmFkZ2QtcmpPUDAwSkRhdUxqazN1VzYxNUNyVEwzNkpzTWZvV05KQVlmMXN5aHQ0V3B4LS00ZkRB?oc=5",
+     "data": "2026-11-16"
+    },
+    {
+     "titolo": "Colapesce e Dimartino: \"Venite a vederci sbagliare\" - 9Colonne",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3owanp1cnBQX0g4UkVxUlZpUk1GdUhpUTFDWUYzdGVvVloydWlaRm4tcWt2SFQ5SXd4MlVERTJlX2JvdTRtZS1iNmZQemZzY0o2MVZVcEhlV2dkc2RtcE5xRzc4MHRfdngyOXNaRDgwZTRfVDFBQ3JobFVNb2NJOHhNc3lzQQ?oc=5",
+     "data": "2026-12-05"
+    }
+   ]
   },
   "Diss Gacha": {
-   "spotify": 806800,
-   "tiktok": 626800,
+   "spotify": 810900,
+   "tiktok": 626900,
    "notizie": [
     {
      "titolo": "Torino di notte, martedì 1° dicembre: Diss Gacha, jazz alle OGR e ritmi latini al ONE - Torino Top News",
@@ -189,20 +292,33 @@
      "data": "2026-11-30"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Torino di notte, martedì 1° dicembre: Diss Gacha, jazz alle OGR e ritmi latini al ONE - Torino Top News",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2ptWWtlU2hKYXZ3RGotUzk3MFR2YkROeFBkQmZjeWhob3Y4WmlwRHlZYzVPRV9oN3VGZDFyYzBDemR6NHJseFdyTFdjY2xaeEpWTWQzQUY3NGJNZC1GUnhQak9Gd3d2d1dTQUJxOGtxSkNiSndGYmVXSy1MRlEycHFWdnJxYlNMM0tFS2pNcnNxVUQ0MGZOU0R3R0IyMGxhdnRVRUNDc2Vxdm9C?oc=5",
+     "data": "2026-11-30"
+    },
+    {
+     "titolo": "Il sound è alternativo con Santamarea e Diss Gacha - La Stampa",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlo2UW40ck9FbjVad1JwOTZGcF8yNjBTbGRFUFdwSUFoeUxnc24tYmQ0eGxFVFZ2dnFqRWtLTEt5WGhDeklEcUNweGFsZmtPRUp1dlJGZ2llWTJOb1pudFNfbUZvY0hNeW9OTzVMY0VoMkthV1VTOXE5TG1meWVpOHBVMTBNcnZJU3ZrR1E2eGp6dVZIY2RDd1FCcV83RTVVUDJJSmp0a0tKdHJrX3JoUVF3?oc=5",
+     "data": "2026-11-27"
+    }
+   ]
   },
   "Drast": {
-   "spotify": 357100,
+   "spotify": 357000,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Drast s.martino: testo e significato - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5WURWQXg1UkZpcnBWV3pWQTZFSTJycjlzOS1mVm1iUFF5V0c3emwxcGVzdUNOM0RIVUNiaklpTndWVl9JQjRVUmdoY0ZJamdKc19FNkZGSkJBY0x5MEVaM3ZHUVgySDlyRkNESTdVd3RxcnVWQkNRYVhlRFhZZw?oc=5",
+     "data": "2026-11-13"
+    }
+   ]
   },
   "Ele A": {
-   "spotify": 632900,
+   "spotify": 638300,
    "tiktok": null,
    "notizie": [
     {
@@ -211,21 +327,50 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Ele A torna giovedì con “26+4”, quattro nuovi brani che si aggiungono all’EP uscito a giugno - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbDdVRWNIU2RVcHFDSnFiaGhlQ3plZVJlRVdNV1RHZ202Snk4Nm01ZUVkLWJhdFRnRGV0b1FXdEx1ZFRrQ3c0QTNZQldsTVJFaDZoc05HdHk4REY3Sl92dktnZWt5SzNrR2xLRUFwV3pXbHRSbU93Y3ZBYzhneXNTeDNVNnhOSHZjWTBCMmFpbzNtQkJtVElwem9WNzczUHpIOW5aRXZ0dldUaWVNLW1PdDIxSFQ2ODh4b2VkWVdJSnY?oc=5",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "Silk Road (Night Skinny feat. 18K, 22Simba, Achille Lauro, Alkhazar, Artie 5ive, Capo Plaza, Ele A, Ernia, Frah Quintale, Geolier, Glocky, Guè, Jake La Furia, Khodi, Kid Yugi, Latr",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3dOR21CMUFaN1lWcWJ3cEdlV1hHeXNuMVAtLWMxTXBhckF0bGNnSWVlYkNaMjl1NHl0bUdRdWJLeWpFanEycENYQm5jUzZEWWR2NENLLWVHclFsdUkwZWw3VXNjXzd1SFpaZ0FjdXFaY2dpRkxSWE9SMlI2aUR4NTFxalI1M1IxeG9LaUlRcE9CV3NwZ3dBY3VUOUZiQ3VfeVBXNHlwaWwyLUdx?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "ELE A amplia “26” con il nuovo EP “26+4”: quattro brani inediti - Newsic.it",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVSXzJpRzNQNVV4NTNwSXVFSm13enotVmZjRnBSTDBZMG9tcW5vcE5nLXE1TjZ1RHRNZlJOTUdSX2xqUnNTTHZjVHRaYWt5Tm1wa3FWVERmTHJ0NE9zNHk4YlZfalRuN3dacjQxMzh3SjhDdFdtbk9hZjFJNGFJOUJTVlVYZ2s?oc=5",
+     "data": "2026-11-23"
+    }
+   ]
   },
   "Faccianuvola": {
-   "spotify": 285200,
+   "spotify": 285400,
    "tiktok": null,
-   "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "notizie": [
+    {
+     "titolo": "Faccianuvola, uno dei più apprezzati musicisti italiani emergenti, vive in un paesino di montagna semi disabitato: \"Io e i miei amici odiavamo questi posti, ora non più\" - il Dolom",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0traE9zM3ZvOXc4VHUwYUcweDNzWmdYQ3dBdXBnWWJwQzkzZ0RxQ2tCLUplR1dvVEF6eVRlaEh0SGxMM2V0aUVPMy1oREtPenNBRXFScFY1dE4tRUxLeDRVTzUyaHZXU29La2lnbFRQXzFPTDNOc20zTDEwU3JtSXNEWUw4TVl4TmZDVjJ6dVpBZTBfc0k1UjdwcmZtVFIwc0dROGs4UFBVamU2c1B4eGN1MVZZY2VjVzBN?oc=5",
+     "data": "2026-12-06"
+    }
+   ],
+   "tour": [
+    {
+     "titolo": "Faccianuvola, uno dei più apprezzati musicisti italiani emergenti, vive in un paesino di montagna semi disabitato: \"Io e i miei amici odiavamo questi posti, ora non più\" - il Dolom",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0traE9zM3ZvOXc4VHUwYUcweDNzWmdYQ3dBdXBnWWJwQzkzZ0RxQ2tCLUplR1dvVEF6eVRlaEh0SGxMM2V0aUVPMy1oREtPenNBRXFScFY1dE4tRUxLeDRVTzUyaHZXU29La2lnbFRQXzFPTDNOc20zTDEwU3JtSXNEWUw4TVl4TmZDVjJ6dVpBZTBfc0k1UjdwcmZtVFIwc0dROGs4UFBVamU2c1B4eGN1MVZZY2VjVzBN?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Faccianuvola, Settembre, Primogenito, Mazzariello e Anna and Vulkan in concerto allo Sbagliato - Mentelocale.it",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXgtcjBnQWJrMW94aTZPS0tfcjluYmZwU3ZDYmhzMWthLWdJeE9JbTU5Wjg5Z2VBN2ZaZko1QXMzNTZQWk9raUh6anFwVnhPdG5BcEhsMG5ZclNsNG1QYmJRU1d6RjltMHN2RU5KMDhDekxudVliSU9DOXBRZDVvbTNPNW9jSWdZVTJPYTdSSkFnWVh6clMzeVlPVnAzTE9HYzhpMXNHUGRZWHc?oc=5",
+     "data": "2026-11-04"
+    }
+   ]
   },
   "Fast Animals and Slow Kids": {
-   "spotify": 251500,
-   "tiktok": 9260,
+   "spotify": 249600,
+   "tiktok": 9259,
    "notizie": [
     {
      "titolo": "Sanremo 2027, Fast Animals and Slow Kids: “Noi siamo pronti” - Recensiamo Musica",
@@ -238,26 +383,54 @@
      "data": "2026-12-01"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Fast Animals and Slow Kids live Milano - Rock Nation",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnM0Z5Zl82U1Q5bkszdlBZVjRuMEtkQ2RjOEItcENrdEU4S3NKX042amxCbFlVWEI2YTJCZnZ5eUc2dXlnc1ktVGhQQ29lelRiT2wzbFVaMHV0QnExRzZHQmg5SVN1dHF1djNLOXJFZEFzNUw5VzNVTXRjaWY?oc=5",
+     "data": "2026-10-25"
+    },
+    {
+     "titolo": "Fast Animals and Slow Kids: cosa rimane dopo un “Inverno Nucleare” - Radio Italia",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjV1NDUyLVJCdklWZmNWV2NhMDZid2FZX0cyYllhQmVvNnZYd2dMaWFneXMwWUg2X29CZnRPV1RXeG14Znk3YXZBcVVvcE56NjRsNmpUYnpyUGk4S1pObm5xNTVGbW5adFJIenU5M0lOUTZfUkxHWFd6SmJybFNWdjR2RkNOd05qN2FHRWhZZTFGNENvdC1DUG1jTDJwUndJVVMtMkVHUQ?oc=5",
+     "data": "2026-10-30"
+    },
+    {
+     "titolo": "Fast Animals and Slow Kids: fuori Inverno nucleare - MusicalNews",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUVHUWNvQzFaRW4zMjdqMWZBVWlfdnI3aXg4ZWNLaHNES25uNnlqVWQteE1jcElpeUxNb1lvV3h3bnlzc2hiWnA1eGlCUlhyaUdfcFJ4TG9RT25VOWhkWVZYckxiSnZ2SlU1cjhVTUczcld1Z2Y1cUR1Q2o5bjVkNnNQdC1weXp1OGgyaFVMRER1VlnSAZgBQVVfeXFMTzh3WHJJbDhtSElwOTZjYUdYRXctdWdON1RCY0hpVURzNUMxTzF3TTVvOU1XaGVzOXgteHlKQUJGaDh5eG9XNV9mb20xSUxWTEZ6OFlVZ21DampsR0luYXNxVnR2dkhWckM5Mk5SVkNWS216Znd3enF0amR0eU95MUVZQzZzOVA1QjFBSDBoMVVIeG11RGRUTVU?oc=5",
+     "data": "2026-11-01"
+    },
+    {
+     "titolo": "Fast Animals And Slow Kids: la versione live di “Inverno Nucleare” - SpazioRock",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEVBbXFvWlYtN3Q3dndLdWctWVVLV01hTEJRaFRrSmNvdUhub2wyZGZXVEN0SEdrLUZ4VWpHTnhqYXRhQVcxOG1PNnlpTTBvaTYwazlKblh2RTNmSktqUnJNVUZmaXpVdGNYcFcyWXd0ZG91ZVBXbU9GWXNZQVRSUUVoeHJZU3hNMkMtSVk2TThrTVZs?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Fast Animals and Slow Kids: ascolta il nuovo singolo “Inverno Nucleare” e scopri le date del tour nei club 2027 - Rockon.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTGNuUDVVcFgtMkRUNE9QVnlmQzQ4MVpLbFBfbF9OUzM3QVRRLVJtTGlXeW12ZlV5YVI1RWFoMFVEWlB4d0NFcUN5aUhpVElYYUVmVVpqV2lZTnlrWnJQNDMwZ3ZZWkdNN05lRW55SHN1cV9SSWN5MUtWX2tvOVRYT0Rfb3VMNndOY0EyZ1d3bEZ4SWFiOXExbFNtZzlNSDhPZklrckUzelJSeWRzMEdzVWhaNWZEZzRJVjV1MTBZeWlUbWpJcDlUSFRDUjJYaU85N2fSAdcBQVVfeXFMUGFySzRieTVXMTZWYlg2N3BULUlPSkpKNE45RVYwUzYzREdudTBzSXh2eWJuRWhsaTJHbldNX0tET3M2UXlobFF0QVNwbG81WGdyYW1FUW1UcXR3NHVXWUJCeklkVkJWNXNZVHMyN1luZVRtOEVYNXVtcnRjODlaR1NCQkZiVFJTZ216eGVuaW1jeW4xNlJkUkhKZENmeHNkOE5leHVNVEVmM3NGX0kzcFlBNVVyZFNfUHE5QVViNG5Ndnctd3JMZnFhcHdzOEFOLURFU3E1RGM?oc=5",
+     "data": "2026-10-30"
+    }
+   ]
   },
   "Giorgio Poi": {
-   "spotify": 969800,
+   "spotify": 969300,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Pazza Idea 2026, quattro giorni di \"Geografie umane\": sul palco Formigli, Botteri e Giorgio Poi. Il programma dal 19 al 22 novembre - CagliariToday",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQzNldjZ6VXJBYVJzWjM4eEl4UlJoTzVTLUF0Yl9mT3hmVzBIbW1ZQ21CcjZqU2gteUFnZFFuYlFHakdGUmZQR3NONHZZRThtWUE3U2VWTWUwQUlNcHJQNUt3a2k2MndsNDk5MVpnWFM5YjJoTjRRV01UVEpvLWdqS3ZoaW9zcW1GVWlaNHFZUVJSV2lNZ0g4TUJSbk1yWmI3bXIxcVlB?oc=5",
+     "data": "2026-11-06"
+    }
+   ]
   },
   "Giuse The Lizia": {
-   "spotify": 333200,
+   "spotify": 328900,
    "tiktok": null,
    "notizie": [
     {
-     "titolo": "Giuse The Lizia, “Poveri noi\" è il nuovo singolo tratto da \"MDMA\" - Recensiamo Musica",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0g3NGdaZnpHSHIxc0Vkb1VXeW0zdXhjTjVRSzZESmY1Y2NUT2g1U3h6aW8zSE9UM0cwbU1HOXNTN0JSZllZVmg3NWIxNHRpQmZWTzFaZzFtVV9NYTRycmdVeml2Y056c0VJVldFd0dhd0VNQVdaa282WFJOQTI2QUpOUVZXaDdIVEppWms0NWFPTzlY?oc=5",
-     "data": "2026-12-02"
+     "titolo": "Giuse The Lizia al Fabrique - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHRncmF1NDVsRWZRaHJDdXlheTNWWGl3dHVxdlpTSEZJNFlGQThNaHlQbzJaOVQ3bmhsRUFxRHhocHBSVTFFVTdRRnoyOHFTaHgyZU5zM1JCdG54V1NOTzA1ZWs4dVdLZTdzTlJpWUxVd0NVMjRDZFFKa1VDRl9ITVFweXczNFJsYVEtbFM0aklmYkVS?oc=5",
+     "data": "2026-12-06"
     },
     {
      "titolo": "Pozzuoli | Giuse The Lizia - il Tacco di Bacco",
@@ -275,49 +448,91 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "Scaletta Giuse The Lizia a Roma-Largo Venue, 1 dicembre 2026 - Radiomusik",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEVkZzltdUNST2lLTDlYSUJ1SHdRVmREcjViM1ZkWkxTZ1FQdWpOcnVLNEVIX3BlVm94X0ViVGdxMmVtMHg0RUhEN2Q5M3RlaFZKemlNc25qamNCeW9fNXU0Y1ZoOUw3S2l5dlVhX2dLOGE5UDlYNE5RakZzTU5hT0FvOEY5YUxoRXZaRUtUQQ?oc=5",
-     "data": "2026-12-01"
+     "titolo": "Giuse The Lizia, MDMA (Mica Dobbiamo Morire Adesso): tracklist e significato delle canzoni - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yb0FLb0F2WlJET3l3YTQwYnJpeG9FS0dCMGxqUmY3MWVjOW54eUZaa2NvSWlFZ1Fsb3M3ZmMtanNoM0FLUHlxdEppdXhTOVM2LTQ3b0ctMkR5bzAtRXpYenEzYUo5MWhoRDROU2MwV3BMRG9BY2c?oc=5",
+     "data": "2026-11-30"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Giuse The Lizia, vivere ogni giorno come se fosse il primo - Le Rane",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3drbTZYWkJkSUk2c0NxSzBFQTBjTzluNHdUUmJQMXQ5UUFjT3VJUXMzUXR4dVJqMTBvMmhXVFdubjRHc2JWZEtvVGVQS24walZfVi01RUUwZVZuUEhxMXItSGI4bTdQYkQyaVppWm5BdVU3alZyNFBnTFlfTlRmRl9nYmhmbUJTSTVlOWZsc1laODQ?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "Giuse The Lizia al Fabrique - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHRncmF1NDVsRWZRaHJDdXlheTNWWGl3dHVxdlpTSEZJNFlGQThNaHlQbzJaOVQ3bmhsRUFxRHhocHBSVTFFVTdRRnoyOHFTaHgyZU5zM1JCdG54V1NOTzA1ZWs4dVdLZTdzTlJpWUxVd0NVMjRDZFFKa1VDRl9ITVFweXczNFJsYVEtbFM0aklmYkVS?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Roma | Giuse The Lizia – MDMA Tour - il Tacco di Bacco",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40YkZMVEpoNk5FaG44X0dFWTBaUnlBYnJJQ2ttdmJZRG9ESjMwZTN0N3NqWDAtdFNXUm5qSFJHelhRUHVyOFY4VEJhRFNPamw2bXNYSTFsc3A0MU1JU3FB?oc=5",
+     "data": "2026-12-01"
+    },
+    {
+     "titolo": "Giuse The Lizia, fuori ovunque l’album “MDMA (Mica Dobbiamo Morire Adesso)” - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDJyNWpMRXhJbjAxd3BYTU91cC1MTTRvUUVZcUNEWWx3aFFLdEtTZVIwSzRlSjdmakZ6c0NCdVVXSkJUZ2ZvdVlZZC1hd2xqdXhFRDZoOXI5RnFXS2M4UmZhRlF0MkcyN0RHUnFPVS1QM2htUnQ3YUNPWkpBdHpPQXBjR1JzU1l1TDNMMjhYT0ZRVW4zeHhuSHhITUI2VEtVSEc0OEZrR2M?oc=5",
+     "data": "2026-10-30"
+    },
+    {
+     "titolo": "Giuse The Lizia in concerto: Mdma Tour - Mentelocale.it",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNUxpZ1FpRnRudnFlcF9UWlB6YVdsZHpxYlY1NW5lc3haaGE2bFBnMk92NjdtMEsxSm5Sel9JSEdEdHdaaTA2M2gtb0haOVZOd0NwVTlnUnpFVF9DR1hDc3pOc2I3cmpWQUhPRDhXZEF3WE43cml2aVJvV0tfVFE3Z0lneHNwZw?oc=5",
+     "data": "2026-11-02"
+    }
+   ]
   },
   "Joan Thiele": {
-   "spotify": 575800,
+   "spotify": 584600,
    "tiktok": 32700,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Joan Thiele a Convivio 2026 ci invita nella sua casa di mantelli, giochi e caos: «Faccio musica su quello che non possiamo vedere - Vogue Italia",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZS3lmcG9QYUs1TzVUX1Z4S2hRMmF2Nzl4cGxQWVc4NDk3YU1odXBoMEhYZTQzalQ4WEtvd2R6YU9TT2FvX2EzdXlpaFZxTzY1bXctREktY04xcC0xdFdkUGRsOVJpMWpuQTFNdmVjdkVlSTg?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Milano Music Week 2026, dieci anni di musica: da Zerocalcare a Max Pezzali, da Gianna Nannini a Joan Thiele - Fashion Times",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcFlXLWE5UUpoUmdWWTNXZDF3NnZtaEROOTZjZ3RLVGg3TVQ2RkNzMkRDMUxEZDlLVnRtaFcxckp6TWpzUVdSUlctMlhBc1RnTlBkQUFwX2NNYnZ0VGxvRkp6c0pSaVB1elp5RURaTUlqdVZhX2RtSXlKQTVFVmZlR3cyVFptSk52VzNTd2d4b2U2NUpyVWtKdTlKZU5VZGpYNC1zWERvM3p3QU1sZjdQLTIwODFWQXNwaTk2S3MxYXdHMjlBMG9BVWZWZmlLUlRUY3Q2OXJ5SnI?oc=5",
+     "data": "2026-11-11"
+    },
+    {
+     "titolo": "Joan Thiele è il volto delle nuove Pelotas di Camper: «Mi affascina chi fa bene quello che fa» - Vogue Italia",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT09ZLU5FaTZhbk5CMW9URTBfQ3kwWUV0WTVzVElUdENjVzA0QjVmck5tM0lGM3pUeGhOaXpGTVVfekpkSDR6LUhWVXZEOE9wdm1vRG1CYU9GRHdueVc0QUF2ZnpZZXR1TmFBSUxYRG9KTHZSbFRJYlNFSlV5OW0ySzFQdXNUb25vOWZLSlF2Wi1lTFY4N0E?oc=5",
+     "data": "2026-11-03"
+    }
+   ]
   },
   "Ketama126": {
-   "spotify": 633800,
+   "spotify": 636000,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Bebbo & Friends (Ugo Borghetti feat. Franco126, Ketama126, Pretty Solero, Asp126, Gianni Bismark, Massimo Pericolo, Tredici Pietro, Gionni Gioielli, Zep Dembo, Branca, Simo GG, Mes",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYno0WjZYMjU3SXpLWGF3dUstajBobTQyWmJvcUZsUHpidVF6X0FMVHN5VEVDV0NXcXpmR3Y2LURxX2lSWU00Ym8yZm5meXlQSE9zVUFzVVJVbDN3eXdDSmcyaHl3ekNsNDl4ekpldlpodmhSNEVaVGdaX1RRWW1wMVRodGhaWmcxYVlGTUJQV2Y4TlprMlB1VWhUcWk0Z19Pbk80dDJoMHN0Y09jNGxZc1BwOXowUQ?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Don Joe: con lui sul palco dell'Alcatraz nche Nerone, Ensi, Low-Red, Nerissima Serpe, Ketama126 e Pink Take - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcjBVdTMyalZFdzNxUVhSY21pekZwVmk0cEFIdGlfanYzY2xKd0pHR2dRMk5VNTk4UGVCLWZUMFppaGdMaWJuc3o4MlZzUFZ6eGxkR3pZMnIzcVBrQmdsOHphNXRwUEFibDMyUGo0VXhvRFJLRGlqaHVOOGRQQ004ZzktbVRyM1hzT2lMcG1ld0ZlRWtnM1RwZzRZb0E2QUlHOXo5bzNyWjZwOXE0bTJ2eGl1TEpRNHVvU002ZTh6NUJIcTc1R1EtRlR4VjhfaHJua1VZ?oc=5",
+     "data": "2026-11-03"
+    },
+    {
+     "titolo": "È nata la figlia di Ketama126 : l'annuncio (a sorpresa) di Side Baby e la reazione ironica del rapper - Webboh",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbWhvSG5INFUxcnQwdlpuUU5xbWx5VkFGNGxIZXlIcGQtNy1PRnN6Z2pubHVuaFhCZjl2QUtsMlBiU2pKdzlQSnRkREdTQnBUT3BUcGdoR0lpVVNzWlk4OGRlMl9GQVdCS0p3NFpsYVhscFl4dE5Rd1JLYXo?oc=5",
+     "data": "2026-11-19"
+    }
+   ]
   },
   "La Niña": {
-   "spotify": 197600,
+   "spotify": 199700,
    "tiktok": 96500,
    "notizie": [
     {
-     "titolo": "Dal super El Niño a una forte La Niña: la svolta nel Pacifico che preoccupa l’agricoltura argentina e il mondo - Ilmeteo.net",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdTQ1cjh6Rm5Xa0tBYkhTaUUwMl83bU1WVEpPZy1ub0w2NU5YLTB1cFNHRTA4ZXVmS1BRaXUxOFdodlNuejFqUW40Q0ZzNmlEVkhqREFiUXlha2Rrdmo0VEFsUjVwWURWT0hjYUFMN2JKRENfRFUtcWo3ZkNMYUhtTVM4el9pRUhzSHVuS2xRVlhDaDlSNDRNcGtMc051NURhNDd0dzNTM1YwRWRablZNYXNqOEVJakdCTFZScDBMa1ByVllINC1WSVhqODJMOWtRMUEtMHdBaFNyYVNfM1BqcE9xTW9vZW5DLXpmQ09FcGsyWHFN?oc=5",
-     "data": "2026-12-02"
-    },
-    {
-     "titolo": "Musica, La Niña: \"Pubblico messicano come i napoletani, nel sottosuolo siamo tutti uguali\" - Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdWJ4TWtyaTd2ckNVV1hodUJQNUFIT3FxZGsyTGpTYmhfWTZFbVk1Z2FGdWk1ZWJVOU1rYlhyRF90LU54LU9iVlJCUjRkNHAzT01jQ3dxWXFTTUNPUlgyQS12QW5LYlVmTGZ1T0dmOFlhY1hLSmVjMzFJVkVheFQ4RXpFQm9QbjQxVzB2Z0FkZTFrX3JJMXdlRHEzTEh4QkwxZk0xVmRKbHk3cjlHbmwxZkVfQnpiMHF2NzVzQWhoanNIcEljdC02VEdR?oc=5",
-     "data": "2026-12-04"
-    },
-    {
-     "titolo": "LA NIÑA e Alfredo Maddaluno riscoprono un antico canto di Natale: “Quanno Nascette Ninno” - All Music Italia",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUtqSWRKRi0tOVE1SF9zQzA1UXVrZnRIT2NGYjJCUkYwS0IzcHpyRlRTMl9oWnZPWVBRWWlxemt5aWRCN2ZwZ0QzRDhSbHVoWHRoeS1iZzVfWmVweUtiY25aWXNIUTVkOFVXemNLcFlQb1dZejZCUkdSOGtIcTA3QVZTX2JyNlN5LW8yNXdxYWU?oc=5",
-     "data": "2026-12-05"
+     "titolo": "LA NIÑA e Alfredo Maddaluno: esce \"Quanno Nascette Ninno\" - Radio Web Italia",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2k5UFd3ZE1uTDJOcDFidmN2VFpFMWZPUW1xQWJIZnlIZEw4VlVGVzlBTGhFWlgzS0dfMlhUMm55WGVqTDJScEtWUUN0QzNseEV4Q1gyb1l5eldEZHpBcUpuRmp1RlVLM3FtYmkweW9aNW9mb0xEX0toVUhpS25TZUpvYUtTemxDUXBCckp3?oc=5",
+     "data": "2026-12-03"
     },
     {
      "titolo": "La Niña rilegge Quanno nascette Ninno: il canto natalizio napoletano incontra le sonorità contemporanee - NapoliToday",
@@ -325,25 +540,63 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "LA NIÑA e Alfredo Maddaluno: esce \"Quanno Nascette Ninno\" - Radio Web Italia",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2k5UFd3ZE1uTDJOcDFidmN2VFpFMWZPUW1xQWJIZnlIZEw4VlVGVzlBTGhFWlgzS0dfMlhUMm55WGVqTDJScEtWUUN0QzNseEV4Q1gyb1l5eldEZHpBcUpuRmp1RlVLM3FtYmkweW9aNW9mb0xEX0toVUhpS25TZUpvYUtTemxDUXBCckp3?oc=5",
-     "data": "2026-12-03"
+     "titolo": "Musica, La Niña: \"Pubblico messicano come i napoletani, nel sottosuolo siamo tutti uguali\" - - Quotidiano La Voce",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDZQbzVNWXJfSW1rM0U3bGliVDJvTFRaN0lrV2Z2ajI1azdXd0VhdVVYYU56WWxUS0Z2RTlOdWJjSFpCanVjYXM1UzZ6MGU0anlYQU0xWEhPSlBFeXc3S0ltcTFIOWtOQVZpN0t6MGlEX2VVNWltMXdVTURhZVhXWkNfMlF1X2plRjZ5OGE0N2lFRE42UkZkczIwYS12UDhZUGN3b3ZqcGQ4cTFPTVd0cV9meVJqWXRwRV9TdjBYZGlYS0hBWVo0QWNWN0xEZ9IBzgFBVV95cUxNUDZQbzVNWXJfSW1rM0U3bGliVDJvTFRaN0lrV2Z2ajI1azdXd0VhdVVYYU56WWxUS0Z2RTlOdWJjSFpCanVjYXM1UzZ6MGU0anlYQU0xWEhPSlBFeXc3S0ltcTFIOWtOQVZpN0t6MGlEX2VVNWltMXdVTURhZVhXWkNfMlF1X2plRjZ5OGE0N2lFRE42UkZkczIwYS12UDhZUGN3b3ZqcGQ4cTFPTVd0cV9meVJqWXRwRV9TdjBYZGlYS0hBWVo0QWNWN0xEZw?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "La Niña conquista il Messico: “Nel sottosuolo siamo tutti uguali, le differenze sono solo in superficie” - laprovinciacv.it",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbTl3V2dfMldsZ0dYOElTOTJLdXYyR0NVdXRLUnNLcXJxUlQ4Wk5ZUGdCeENDWUpmb1Y0R3ZfV05UTEJST2JFV240aUlzM0QtdE5xS3RsX2JUZHZHNWtwNDA1c2dkbXlyN3BGZ0NfSUN4Y1FncmY3dU1UbFBFZHRQTHlGUHF5YzdKN2UwUTdfOWhnWUM0Sk5tWXlBNkg4VnZVa2FTRjlCRUhkRnVjemVsMVFjQ0l2elZ1WWxObkxpQU1XTkJYbHdPOUg4WThtN0l4U3QwSUUxNVpVWkdaZ1dIR2tzdEM2LWxVSHozb1JQUGZYUGJvZ0hUQVdJQWw?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Dal super El Niño a una forte La Niña: la svolta nel Pacifico che preoccupa l’agricoltura argentina e il mondo - Ilmeteo.net",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdTQ1cjh6Rm5Xa0tBYkhTaUUwMl83bU1WVEpPZy1ub0w2NU5YLTB1cFNHRTA4ZXVmS1BRaXUxOFdodlNuejFqUW40Q0ZzNmlEVkhqREFiUXlha2Rrdmo0VEFsUjVwWURWT0hjYUFMN2JKRENfRFUtcWo3ZkNMYUhtTVM4el9pRUhzSHVuS2xRVlhDaDlSNDRNcGtMc051NURhNDd0dzNTM1YwRWRablZNYXNqOEVJakdCTFZScDBMa1ByVllINC1WSVhqODJMOWtRMUEtMHdBaFNyYVNfM1BqcE9xTW9vZW5DLXpmQ09FcGsyWHFN?oc=5",
+     "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "La Niña, 99 Posse, Fabrizio Bosso e tanti altri: a Napoli 18 appuntamenti musicali da 5 a 8 euro - Napoli da Vivere",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTVJnT2h3YloyUnZvaFFFaVJXbXFxU3ZSNXloY0JReU1ybXQ4alpUZ2x3TmFKQzRYUzdyUVJtb2dDMEI1bjVhRlh5djQ5QWx1eEd2UldfakZaaS11M192Z0tHVnUyT1JSY0dVcUtCRnpZU3NuNUJmalE2SkRFejNnVi1PUmU5Z080RU9DY1JwNkU1d1ZVTmFoTU84YjFTNTlOMS0yaWhZeElPcDJJSzRRNHV6MnR1dnJrcXZ5UkY1Yml0aVktay1Rdk50aEtJNmljNThQaVRzVkRGUQ?oc=5",
+     "data": "2026-11-18"
+    },
+    {
+     "titolo": "La Niña, 99 Posse e l'omaggio a Pino Daniele: Napoli prepara quattro mesi di musica - NapoliToday",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PLVBYeTFnWFNXMkI0dFBDWW1CUHJFd2puNmdYSTlNa3NrSDBUSU1lTjRrN3JpcmZZVWZ4aVZ4ekJMaUxJbjZzdURkUE9wRGg0YWNMX1dCTVJLRHgtTDJGTGY0MVV6WHYwcTF2bjFaNm5oWmN0YnM2S2YzWQ?oc=5",
+     "data": "2026-10-24"
+    },
+    {
+     "titolo": "LA NIÑA e Alfredo Maddaluno firmano la colonna sonora di \"Il fuoco che ti porti dentro\" - Radio Web Italia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaW9CN1FCUGVoNW8xcHBINjlQd0IzSnhTZ3o5b1F4Um1YeW5uMWdlTUtMdFh2WlYyNE5kNFhpd1lkcE9rclhXajFYTjBFcFRIcm5rNFlBSzByU21tZ041Q3dfc01MTzM5bjkzcG9Fbl8yQ3JzR2NUeDBYQzA4cGpHQjhpaFRVdWt3a1VnYzRMV1RTeTN4ckNLb2MzM3JYWUR6YWhNUVl1ckljc0JsdzE5dnhEME1vaUU?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Da Baricco a La Niña, svelato il programma del maxi Capodanno di Rimini - ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3FjN1NFREhpMm9mbmRZTjJlaVg5VGtoZnRUS1h6eDNkUnhGZ3NwZ1czdk8zR3FNNWFxdThZaVBxa2lyOXJCTmNCY1VxRGpydjFmSnB4TW9HZThfR0xpb1VrY3ZyVmhBSEhqRHlncXdhdVk2OXVLcHdLbExyd3puNk0wX1JNSDEzU04xQXh5NHV5Ti1rM0JjWEdTdHFfTV9sLVlaOWdoQ1FoZHFzS2RQYl9QLWRyNUhaUEloVmNhYjVGUW5ocXBkZWtIbXZ6dVRYb00wM0hlclNGNlBNeHNaMWIzbEJlMnhmczlreGR1UGxHZFhFOFBJS9IB_gFBVV95cUxNV1VjbzBrTEZ3VzJoWFVKdGxjQ1lyZG9iQWlTVEh3akZZcWdLbE5zeV8yY2oyckpfU3V0Q1lMcTgtOTBPZzJfalFQd2Y0dHg5Wm51WHc1TmdvNGRKU0dHWW41Qy1XOFg0bllsY21memI0bTVuWFA1Rk16Mlc5eEhzb21mUHcyMjItMjFoREJ1MnNzM2RjYWJkUDZWQ3ZCdE5yZGhrbGliV29DOG80OFlNekl1SEZCMHgyaWFob0pxRWlNZkx4RVNuaE53Y2JUWWpMVVdpMjYwa0FXM2JVcjNWQ3dINFNlQ3YtZkNQREN0MElmZHZFdWZGM1R1SW51Zw?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "RIMINI: Da Baricco a La Niña, svelato il programma del maxi Capodanno - Teleromagna",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcEJpVzVQa3BwLWp4MG5DcFk0X0VJUXFSZTNYaFlFRjdCV1VISjhkMkRndDZmTFNGRTI3T2VSUGpycW5ZQWFmYmd0bjJpbi11WkxDc0NQa2l1Z0hDb2FvNFY5ZVBvQ1dtNFd4dnZlc2tHUzZXbGR0Y3k4MDhDSnY0UkR0c2VmUkZpd3J5N3FQbkthMUMyWUxWX3RRZG5CT3JkMHQxQUVGem16NUFrbkNlWGRxRQ?oc=5",
+     "data": "2026-11-19"
+    }
+   ]
   },
   "Marco Castello": {
-   "spotify": 543900,
+   "spotify": 551700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Claudio Covato feat. Marco Castello, “Siamo gli alberi”: metafora dell’esistenza, del desiderio di trovare una nuova condizione e una diversa dignità - Ottiche Parallele magazine",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOT3lEZXJVcEE0SmUyUHliT3FxcU1hQ0lwNm9sOTBXRmppakZXdi1ZeXhLLUh4Mm9SVXp2cFk1TVVtRThneVB3M1pVZno3dG9hVnFfTDRnSy1yX05ocHdyUnJINVVmS2lLclVoQTdadW1UZFNWTjZQM0JEbnAxZXBsTU94UzdPTDFuOVpoWFpsRkp2NEFQVTJRYWxkekJMTE42MVFjdlpzNzVxX0lzRFZCWjBIRkZxdkNvRUVqeS1IeTRRZVJBamJIMEVld0dwR1Z2TUhXbVdESFlYbTFaWUJPVzI1NEtvYlBKajh6bnpTUm0wUmJGbXNKaXp2QjAtdGJpU2RKVDhJbVNpZWEzdF9UXzZYa1dyWnJnRlNj?oc=5",
+     "data": "2026-10-23"
+    }
+   ]
   },
   "Napoli Centrale": {
-   "spotify": 21500,
+   "spotify": 21600,
    "tiktok": null,
    "notizie": [
     {
@@ -352,46 +605,46 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "Migliori stazioni ferroviarie, Napoli Centrale al quarto posto - Gazzetta di Napoli",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFByUHZnNGdIbnpUdEVVMzI4X3FIN2VqMGpGYXFCZV9TMGF2djBDa29PeHJVbEFlMWhYa3J0LTYtZGtxODR6c2FmYjRRQ01hTXJNbUNyUVBBZVB6NWdIaGNtbXBsQ3hiNE1DQ25HNDh6aGZ4ZHlVQW5zZE9XZk1LUXhKdmdwUk5wUEdBa3otVzBja08yQkVoN3lrTExBNml2dXNUSDQzTkpQNDJ0VGNIWlJUTjdDNGxMRkpCM0NGV1BxTWszcDRF?oc=5",
-     "data": "2026-12-01"
-    },
-    {
      "titolo": "Quasi 100mila passeggeri al giorno e 60 attività commerciali: Napoli Centrale tra le migliori stazioni d'Italia - NapoliToday",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVTEydnVLeE9hOHh1azd3TmhpZUV3eFUtZXNVem8tVDJac1RvM1Y2VXRfdVVLRUtNVXVaNERzOHRVbVo5cWUzU2M0NU5wOW5pN1hrS2ZoRElLYVRKTEVEV0w0V1FiMW9rSndlT1V0aDRvWTMtcl9rMUtVRzhIRW1KNmlDbmQybjhhRmx2b1FhR1FHdw?oc=5",
      "data": "2026-12-04"
     },
     {
-     "titolo": "Napoli Centrale tra le stazioni migliori d’Italia, batte Venezia e Roma Termini: la classifica - Vesuvio Live",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZU16Y2JfajRLUzJhSldGOXZ6N0dZTXlSd3VrSzRlTTNMRkRXTWlhWldxSWRmTU04bkpZampibmhiVlhaaDQ1b0lQVXhlejQ3T0xXOGpkbTRvYkIwbURodzFKVjN3TmpsYlM2ZVFoM0Z4d1ZjdFNKWWJVQzlyb28wNjRwTW9IRjYzdWVpcWJfa3QxekVibGFtZUhjZ3VBcTJ6MElv?oc=5",
-     "data": "2026-12-01"
+     "titolo": "Napoli Centrale, deve scontare 2 mesi di carcere: arrestato 37enne dalla Polizia - Punto! - Il web magazine",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTnBMdUlIeVA2SWpndXlJWk8wdE0xRHNKdklnellWZGt3VUhxWWtWaXRhUGJETmUtRjduTHdETENDRW11Y3N0OEtDMkxZdDBGV1RaV3B6R3ZramtzZEhVTnhaZFJaY1dHeUo5VTE5UGpYdlIwRTNyZEotNFYwQm9hc000RWVyam91MUtBVXhtNWRkVG8?oc=5",
+     "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Da Napoli Centrale parte un treno che, in circa 15 minuti, porta i viaggiatori indietro nel tempo - Terre di Campania",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFdERm8tQUlYNTA2amRMZklDUzFkZndHa2VFYXRzT2dhN3FOclFodkkyb2M0TlNLT0l0M2luUjJLZlJ5aGpxdUEwdHZaTU9SVk5rWmlIb0JsUXF2VHl5bS0tMUlnZHQ5dUZWRXlMSXNiQnd5RGJmWW1CS0dBdzN0NHRENkJwUnB0NFdjd3lhdS1WWjlrVjdfd1M1ZHMyOGxZQ0xoWDR6dzY5VGR5WkhIUFJzREF5Nno4SlFLU0Z4Uy1XYm1jMGc?oc=5",
+     "data": "2026-11-04"
+    }
+   ]
   },
   "Naska": {
-   "spotify": 228200,
-   "tiktok": 119000,
-   "notizie": [
+   "spotify": 226900,
+   "tiktok": 118900,
+   "notizie": [],
+   "tour": [
     {
-     "titolo": "L'ANALISI DEL SABATO DI ABU DHABI - NASKA54 - Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2VHI4Mjd6Mk4yaWF6UzFveDBOU2hpLXM5UWNLanJJeU5MZVk5V2dGbWk4RjFLNmRZMEww?oc=5",
-     "data": "2026-12-05"
+     "titolo": "DA MONTE SAN GIUSTO A SANREMO, NASKA PUNTA ALL’ARISTON: QUOTA 2,04 PER ENTRARE NEL CAST DI DE MARTINO - Civitanovalive -",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNHotekYxallzbjBnZzQwSzFySmNhNnM1V3BadVhQR0ZpUEZyNFlhdjRhSTd2SkY5TkYyLU9kcGtsTUFLakxicGd1c2ZVZ1I1YzVzMkVqZjBDVkd3WUxweTVONDhqMEM0ZWdIZzZkN3lTN3ZobWFoeHQtM0RtLTJVZmUwZE8yUDJjNmJJYUJERUZKUDFQaHlPaXQ0akl5UEFSaGlRbVJjUjJhVHJEZmx5MC1vNHBSZ3NYalFld2R2Rlp6Nl8wZXdYbm94TnAxUHJMMHAxMGd3?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Naska gioca a Nascondino e ritrova il suo bambino interiore - Cromosomi",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTFZdTlHbHJfbU4tbkFjWjUxNGc3RjBsbU5WS0I3VFpqTnVVd2RHOVlYVXY5dl9mMmJGZ1JVV1RjeWdfSHhYS21LUVpLM1hnNGE2ZFhYcFhRWk5sZnpEcm4tTTVtQ1RqZnlSSGg2d3FTN2FQVnVOQXlaX0M1ZExwRjhCYlIxM3VheHB0ODNpZUN5TGI4RjR4S2szRzkwMzVXb1I2VQ?oc=5",
+     "data": "2026-10-26"
     }
-   ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   ]
   },
   "Pop X": {
-   "spotify": 56400,
+   "spotify": 56700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Promessa": {
    "spotify": 1200000,
@@ -418,17 +671,41 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "La Promessa, cosa succede nella puntata del 2 dicembre: anticipazioni - Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTlFEZjZ0aUlCNnBaSnFBM3VDUTZQWlJtN0JieGhySnZWVjQyOVVVbHZobUdPU2FrM0hSNlhXYlgyT2hNbEc0XzRXSGloV0xhbTEtS19JbkxTenRRWGVMcXJ0QUhja2tfZzV0OUFLVDBPMWhVVXFob0hzc2wtX2RmLVhfM3J0bHV0SHc3aUdwRnFOc1JRRE84VlBtZV92R1FOODVEVXlEVXJTRFJadUhBbE96NjNiR0pFV0JqUGhvVXdUaV84MnNHX0ZjZTdGOW16T0doNTdzbGp5OG9PckhZQkNRWETSAagBQVVfeXFMUHFoMTZva05HUFFrRk5QX0lsdzhXR1FxbUpnV0dDRWpmTFZvRGozUmlBb0h0cHdpMWxLZ0o1cF9Sem1lZXZKWW9ReFBMZnNfU2pzSnhJNkt3Z3l1ckV5MV85LUlsc24xbWNyX3JCWjB2UFA3RVE4eGo0SF9vZ0ZLcTQ3UkRDTWxtWFpfZ25sclFLaWdrdDNwQjR1bkkxUDNraXhYeW1nNjFZ?oc=5",
-     "data": "2026-12-01"
+     "titolo": "“La Promessa”, le trame dal 7 al 13 dicembre 2026 - TV Sorrisi e Canzoni",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVXctNUpFYjFvb0x5UWVuSVVla01VR2xjY0VPYkZvU19sSDVYdUxRS1BoamZXdTM4MEM1bS1VOGxpTEwyT2tSWmEyOTVRb3UzaDJxWlllWnhRckE3Wk0wNFlZOTJXTHhyZWlpZkRvdXVZYVZxdVJHWkJZN2I1UmJfMERPb3NQZw?oc=5",
+     "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Russell Crowe mantiene la promessa: concerto gratuito a Tropea - Tropeaedintorni.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjRhZDkyc194cUh2X09scU5DQk1NalM1TnU4aTU2b3c0MXZOUFRTVk4xVkptWjBrSWhMb1NzUE44MHc1Ui1uVFpkRlE5c1FQQlRVN2FiWEcwSTRITEpick1HM1dlZEdyN2h1WjBSdVZOdFdKb3BqczQzNTFHNThLMnQtTDg5YWljdXdlVjZweldXTUJrNDVuR3NUcDJqLXpjMm54SGpRUWZCZw?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Il Piemonte punta al ritorno del Tour de France nel 2028: la promessa di Prudhomme a Cirio - La Stampa",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0cyMUJlaHNJeWtCaHFoVkZVSGl1OWQ2Tmhwb3dkRFRxVXlJTkQzTzFfcE84NWpPbzlxdllDNDk1Wm52WWxtZ3hSU2Zra0MzTUM4QVd6WjR6V1RYWjQ5VGp4ZlhzLWgwRDQ1bWc5dnpodXlRVG9meDRkYVJBMHJTZWdLd1h2WVVzaGpXcnlRWEt5RE9tSTZsZGo0andQdlhQaU5zLXVTSnRVZHBrd2JPZTFiT3dNUHVXTEhz?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Promessa si prende Milano con un nuovo concerto al Fabrique: info e biglietti (9 Novembre 2026) - Milano Pocket",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKNEJWb2FUcDJ0R2pvc285VjVGT2hxdldPNE44TDVVVmJwYnRhcHdKcGpxbUVrb3pUYU5mdnlhUmxPMDYwVUIwNGZqR3dxUWhHZmFWWThkazJKZXc3ZjlEajRXSVFZenlIb1FJRnduNUczdUl0bzlqTW8wR3c?oc=5",
+     "data": "2026-11-09"
+    },
+    {
+     "titolo": "Russell Crowe mantiene la promessa fatta a Nino Macrì: il Gladiatore in concerto a Tropea il 16 giugno, unica tappa del tour nel Sud Italia · ilvibonese.it - Il Vibonese",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTlhqNGdBaU05XzEyVURpVGtWZTZQV0QweXJmNm1xY3ZHNkNleG00TTdyamtpZGFyWmo1aFhteVpHbGV4clB1eUJlczgwc0hyaGtCQUJxR2w3cjNjWDFRcTZRQ2RVQm0xdHBsOXBkNXliQlFFVHVnNkRvdGdIbks4bVJPbTh3SllFdWdHcG01a0lrVXpqdEs3UUdKRl82NDdXRUNoM2t0ZUIxNmRXUG5zbVM5a2VlRkM1bUxKM0o4eGVhRmFSQ3ZVMGlxeExiX0lHY0tUeEZFY3hJR3lHTlRmbEstVmdOcUpsMktvUTRnRFBoRnptcGo0S21PRXJpcEVNRHJlSEZtS2hFR2JMOXcyd1FQODHSAZQCQVVfeXFMTk5YajRnQWlNOV8xMlVEaVRrVmU2UFdEMHlyZjZtcWN2RzZDZXhtNE03cmpraWRhclpqNWhYbXlaR2xleHJQdXlCZXM4MHNIcmhrQkFCcUdsN3IzY1gxUXE2UUNkVUJtMXRwbDlwZDV5YkJRRVR1ZzZEb3RnSG5LOG1ST204d0pZRXVnR3BtNWtJa1V6anRLN1FHSkZfNjQ3V0VDaDNrdGVCMTZkV1Buc21TOWtlZUZDNW1MSjNKOHhlYUZhUkN2VTBpcXhMYl9JR2NLVHhGRWN4SUd5R05UZmxLLVZnTnFKbDJLb1E0Z0RQaEZ6bXBqNEttT0VyaXBFTURyZUhGbUtoRUdiTDl3MndRUDgx?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Sla, De Girolamo: “Che la ricerca sia una Promessa mantenuta” - Touchpoint News",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamlqcUNWdVFnSVlUMnNzMTBHaDk0bzYwNTdFY1JYeV9HWUx6WGhWSjFxek1DUF9QVXRac0JlS2xjWFVDQVNlUmxCS2o2bDhIZW9kb3FqRHdSX3lOWHhvTmxxaFpmMU9qdjc5eG1GTWhzRGpyYS1pODQ5ZGpSNV9YS3ZkOURxSjNJOHg0VlE4clp0bHVBY0E1YlVHM2NXUQ?oc=5",
+     "data": "2026-11-19"
+    }
+   ]
   },
   "Rareș": {
-   "spotify": 477100,
+   "spotify": 477000,
    "tiktok": null,
    "notizie": [
     {
@@ -437,34 +714,86 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Rareș ha annunciato le date del club tour 2027 - Le Rane",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jUkVBV1plYS1NVWp1M19NTUxmTGdQS2V3YWZUeDdCQzlBWnY0dlAzTTZGb2MyUklFai1IVWpiYXN1eWl0LUNoNFduTV9qbEliVWdDekYxV1gyRnpZT2R3WHcxUWcwRG5tTmZydzFXZXctZ2IyNll4Tld3?oc=5",
+     "data": "2026-11-24"
+    },
+    {
+     "titolo": "LARGO VENUE: il calendario di dicembre e le anticipazioni del 2027 del club di Roma, con Gazebo Penguins e C’Mon Tigre, Rareș e altri - Longliverocknroll.it",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcGZYcTVWOFBmemV6M2JvdWRwYVVZUHFEZUVERmk4bEJ2c053VnFmOHZ1Z2N4NFdobXYyd1ZNdms0dk9zSHV0TXlxR05uc1pOUndoQXhGenVzNkVyYVFEMm1sSk14UWMzRXNNZXRYQW95MEkxLUVEQ2todk9USmpXd2FIWVgtTXIycEoxZkZDSmRsRGRKc19pc21XSFpJNFpEY0lGaXZtdTJtc2pxbDBDb0hEdm5fUEpWY19fZUZoLWVuNTJST2lIWTRRYU1fUmtnTVVqYkFpNFR0amxTbEFocDhMbUFtbkZ2TWVWZ2VGTlFTOWpSVEE?oc=5",
+     "data": "2026-12-02"
+    }
+   ]
   },
   "Tamango": {
-   "spotify": 117200,
+   "spotify": 117500,
    "tiktok": null,
    "notizie": [
+    {
+     "titolo": "Tamango 2026, foto Tamango - TorinoToday",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rb3hrV2x4YVBMd3dfWVRsTjRxVVRxNngzREY3Z1RkNWxHaHAtc29VUTdDeGRrejl1ajIwTEVxZWgyX05fYXZ6RHlOSGJYc0FBUmQ5MTJzRlFJNkl4VFJLenUzSk0tRVJ3amQ0dVA0ODRaU2hL?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Le rampallonate e l'incontro con Stefano De Martino: chi sono i Tamango, “figli della provincia\" di Torino attesi a Sanremo - TorinoToday",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HSFltWGNYTTdXc0dEd2JBN1J1aWtjUGgtbE1BTGs4XzNmZERzVGdBaXI3SG1ndmdxQmhPNE9FNEFFVzVsOUdySTlqM1pVM29lZjVHLUt1aXI2dGlxZVVuQ1hDYV8wcm4yYkI4bUU4TFM?oc=5",
+     "data": "2026-12-06"
+    },
     {
      "titolo": "ESCLUSIVA MONDOTV24 – Sanremo 2027, i Tamango in gara tra i Big - MondoTV24",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zc212MERtVWRpLVFDQU92WllWd08wS0wyRmFBb2kwc3ZYWXB5ejRsTlhSNGJ5Z0EwMXBCSjlHaG9EZFhCVVRnWTRpRDFBeU5aSGh5Q2dsMERtOVJVR2VuV0dOS052NG15cVRUclhodWVkRkR4?oc=5",
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Le rampallonate e l'incontro con Stefano De Martino: chi sono i Tamango, “figli della provincia\" di Torino attesi a Sanremo - TorinoToday",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HSFltWGNYTTdXc0dEd2JBN1J1aWtjUGgtbE1BTGs4XzNmZERzVGdBaXI3SG1ndmdxQmhPNE9FNEFFVzVsOUdySTlqM1pVM29lZjVHLUt1aXI2dGlxZVVuQ1hDYV8wcm4yYkI4bUU4TFM?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Festival di Sanremo 2027, tre nomi piemontesi in corsa: dai torinesi Tamango al \"cebano\" Fred De Palma - Unione Monregalese",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdmFrUzFERzFraDVNLTh3cE5vT0ViVGpGNlBtaHJINkZqUXZFRzZSMnltRWRIUWlHaUcwUjFXOVlZSmJaYkZmY0lDVlh2UXhLVDlVNnFLMU9sSk03bHhjaWh6MXFEeXBwZjFkeGtQREYzcmhpejlXRElJQTlRUUJvRXhZSWQ1SHhNRTJ6ZnhjblB6bXpVcFNqUVVIT3ozRUMxRENtT3c4eWNFNVdCbTNNdjhhX2o2aVFTZm1LQjd6amp4WHc5LWEzOWUyTXdwTDdFby1VZFFfQ3JQNkpqX3d1ZFMtTjJSN2Qxd3JCVTBn?oc=5",
+     "data": "2026-11-21"
+    },
+    {
+     "titolo": "Tamango 2026, foto Tamango - TorinoToday",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rb3hrV2x4YVBMd3dfWVRsTjRxVVRxNngzREY3Z1RkNWxHaHAtc29VUTdDeGRrejl1ajIwTEVxZWgyX05fYXZ6RHlOSGJYc0FBUmQ5MTJzRlFJNkl4VFJLenUzSk0tRVJ3amQ0dVA0ODRaU2hL?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Gossip, Sanremo 2027 i Jalisse tornano al Festival dopo 30 anni e 29 esclusioni: Loredana Bertè, Annalisa e Tamango nel toto-Big - Cavalierenews",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNG9Gb0EzVGt0QjNTVDZlSnpxSjYxeDgtdzYxMnJ4ZGsxZEFQZmI0a1JQQW5Nemh4NHJYU3hNLUlZWXR6NUpEY3BrWHBIWG9iYzItSzk2RUdxNV96ZXpXV252d3dVUXQ0Rnl2MmRzblQxTjc3dDZrc2NRSmJHUUx4VVNBMmJ1S2ZrOFFzX3ZYQXRIMkc1aW5wV2NlS2dCUEVxLURyZVJuaFZoV0NXTlNwWHZHeWZjVnhzZzUtNF9GOElhOFpDX29mdkt0OEtTOXY2Wk9QTTJLMHRCRl9tR2hseVJQcklkdw?oc=5",
+     "data": "2026-11-18"
+    },
+    {
+     "titolo": "Sanremo 2027, i torinesi Tamango davanti a Mengoni - La Gazzetta Torinese",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQjE0TU43M1FYT1JNQ0JOTW5RbkFOOC15T28tTWlBOC1NeXBEZUJpSVF6SmVLTEhJMVVqRUZGTkxrcUlWNmYtZVBKU1c0S25LdldFaG9SYkZ0UzNDcW9hcGpuY3l0UldNX19VcmN4R2lqOVNRYi1qS1g1WnJXLWpxWXR4VkpvVTjSAYwBQVVfeXFMUEVJc00zNWdzUXoyVWpJTmpBVXR0c3R3Zl9zSXBteHRCcHJrTDhvTFRkc2YycTY5SGJuVjZwLTRPRGZvVjhZUzREdUtTeXR0c1YzemJkTG44UzE4T2w1OVYzUERWblhGWnIxWS1BR1dOU29idjB3eElhODBvNUtpcE91NU92eVJNeGFBWXE?oc=5",
+     "data": "2026-11-09"
+    }
+   ]
   },
   "Tauro Boys": {
    "spotify": 44000,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Cari Tauro Boys, come si sopravvive alla fine? - Rolling Stone Italia",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTdGZUZjU0J2a0haMWtzZlYxUllaUVQwckp6T2J5WmNwNHBZUFpTbTJGQ1pMaHlyQXZXVWJzaDNnc2s0ckNqNVl4RmtvWTFta1Y4ZS1faGlaNFVyTjl1bGkzQzFrSGlzOWZQWTBsTkh3ZFZFcjEtOE5ERXhac3l6bnA1YjQ5V2hiME45eXBwbDc1WFRTN0pMaXZITDJpVU85TWRESzZfMERlUTY0dFZyUDI1eGs?oc=5",
+     "data": "2026-10-30"
+    },
+    {
+     "titolo": "Tauro Boys concerti 2027: date e biglietti - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjY2TnQzTVIyZm1WanYydGNnSHk3TWZSOHVHdmhfQW1HNnZqUWtOYnhGZ014b0Y5SDJhUDVNS21waTV1YzFUaV8wZUFqRGtJbWllRDVyU3BpWHhrMnVKbDJhRnZFdVVNRlBlNWRaeFJwRkp4VFR0OEZIWE1RMGdLN28xbHhlQQ?oc=5",
+     "data": "2026-11-14"
+    }
+   ]
   },
   "Tredici Pietro": {
-   "spotify": 818400,
+   "spotify": 821300,
    "tiktok": null,
    "notizie": [
     {
@@ -473,19 +802,43 @@
      "data": "2026-12-05"
     },
     {
-     "titolo": "Tredici Pietro: «Cerchiamo di essere rispettosi e aprirci al prossimo» - Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORlhjbFhRVnhNU2VGcEdPZVpJcVd2SjNxUC1nUUU1eXRzbTJJSWNfaUdWcG5EVnhSMXc3eUN6d05DNVF6eTZaeUhnT2xnaWROQXpfc0xJY2l5NmtZMGpKU3dJMzdSMUJMT2tpUFh1YWJBb1lwQm4xd3hHMjUyUzVKZFgzSTBvbFR1d0dBMkdOVDlualBweFprYktBSzFoNWhVSjV4S0ctUmhCNFVHNVdQNzZjaUx6Y3k5WkU1ZHpmS1dmWVRfMEUwTjVWV1NRUzFieUNfM05ya1FYOVh5TzlCNTVLdkRxZ0duajlVWUpUYVp0QW11YnpF?oc=5",
-     "data": "2026-12-04"
-    },
-    {
      "titolo": "Sanremo 2027, Tredici Pietro smentisce una partecipazione consecutiva: “Non ci sono” - Recensiamo Musica",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmtXQjNFNE9BVTVjcFB4bjJncDJpci1YVk4wekZPcW55LTRzbUZuZUNGaE1RRWlLdF9KQ2xrYVdkZUcxUkVSeUIyVF9YNFpHMUJvOGs3VHJaYjRaTnNVSk1MMjVzRG40WEh4MTlKQlVOX0FIOTc0eDdNWlZYcG02Rk44TDlaQVV1XzJIYkJ3dzZXSUxiYnNYNVNnMTNPdkRBVW82Vk13dHNBN1BrYk1B?oc=5",
      "data": "2026-12-03"
+    },
+    {
+     "titolo": "Tredici Pietro: «Cerchiamo di essere rispettosi e aprirci al prossimo» - Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORlhjbFhRVnhNU2VGcEdPZVpJcVd2SjNxUC1nUUU1eXRzbTJJSWNfaUdWcG5EVnhSMXc3eUN6d05DNVF6eTZaeUhnT2xnaWROQXpfc0xJY2l5NmtZMGpKU3dJMzdSMUJMT2tpUFh1YWJBb1lwQm4xd3hHMjUyUzVKZFgzSTBvbFR1d0dBMkdOVDlualBweFprYktBSzFoNWhVSjV4S0ctUmhCNFVHNVdQNzZjaUx6Y3k5WkU1ZHpmS1dmWVRfMEUwTjVWV1NRUzFieUNfM05ya1FYOVh5TzlCNTVLdkRxZ0duajlVWUpUYVp0QW11YnpF?oc=5",
+     "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "“Jameson Distilled Sounds” con Tredici Pietro - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHBZemhzUGRWX1poNE0yZTkyOHF4SkhmMUFTR2lEQnBXWUZQS2ozVUdoVi1oZThmWXhsaWJrMklZU0ZwME1Jb0o4M1ltMGlTa0VSZjFZT1YtVVYwMHQzdzF2UmViLXdUZWtEMDN1YjByUnBYdXBhaURUTktMTWtnc2s4OVVldWRJaVE?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Tredici Pietro live a Milano con Lil Busso e Sedd - Lacasadelrap.com",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzJ0S09YaGNnY0RkdE9UZHRwOHVJZWJwdFoxVzUwM19kcWNyREJaajJUc0ZSLXhTemdsLVFyX29XYWw5cVVuUXBfRkZMVGUtdTN3MlYyOHFQYTZzSGpiWl9KOWFuR2dZQTFHZUdvb2ZRdVo5R29zVlc0TmRCSGxyMndZZnhXT050YnRfM056X3RJVENS?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "Tredici Pietro, il rap è sport: \"Cantavo correndo 15 chilometri\". E tra Sinner e Alcaraz sceglie... - La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTZVeldWdURqUHoyOXRYQTB1Q0laaWRTdUFCQW9QZHNlMEVGYnRhcTRnWDFjOWFmbmhnU3NQTnFVREpoOFladVh3UWFHT0dQeTBvLS1iUjF2YVNkdndNaDF1Z19kbl8yaWNzc2NOVHZia0VXTG9La2Nzd3p0VmFvd2s2M21seHpVNll3VVNkZHhydVl0S2JNMUJyUFFnTEtWcXBXQ0gyRzQ0LVpUY0E4WE04MkE5bjFw0gG-AUFVX3lxTFBHRE1xSnI3SURlLWxua3I5U2w2R3dPOFhBVUFrbTMzMVdUUjY4dEVEelJFb2FacnhQQ2NKcXNqRzhiR3Q4Q0tBZWZoTU5QZXdhR3l4OW1FYmhrZ0M2c1hqLWJOeVgwdDJnRmhPaFFNOG04V1hFZHVMTDNHLXNQS3M3RTZBWHIzMFpaTlBXSXBrQWhTa2R4OVcyc2JlTlcxcVdLLVgxYWZTN291UVpFMjJ3bUpGY1NmQ0Znc0dDR2c?oc=5",
+     "data": "2026-11-27"
+    },
+    {
+     "titolo": "Jameson Distilled Sounds, a Milano con Tredici Pietro il primo appuntamento della terza edizione - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUXo5X2lCMVNoMllZaGg3NUlPZ0IzakJucXZ2b0VncmtVU0ZTY0QwMTgxOUszVFhfM1JvX3d3MGppeEtSZ25XWVBLNFR1cjhGM2JteU1ya1A2R0YxOGQwM2hlMDM2dmNsZnp3Um9lM1BRNGVTT09hdVRiWmVBVXRfWmZPM0M5X3UyeUxDNnlpWldEVjZ3dkU0TmNWbnc0S1RwU25mbjJkTG16OS10bHFKRFppdGtZb0RqNkdJVW5GYUJoZ1laX1lkX2RJVQ?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "Tredici Pietro è identico al papà Gianni Morandi nel nuovo film su Lucio Dalla, le immagini (video) - Cosmopolitan",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0lITVNibTgzSUZDZFVCZUNLdjVYLVJoYlN4LWtXZzNJSWRzTlJaUGlyajR2SjN6TTZ3d3I0ekdGeFFJVG9NaGRQZjkzZUFYdlBueU1xNEpvMERaTTJTLVlyQ1Y3c0RoWVUwU0pWNF80b2tQNGZmcFpqNGxtZ0w5dU9rc2QxUDZqOHNTMzZIY1dCVUU5enFhM3hYZVRVaGZtbi1jdTBQbVpGNUNYclZoQTRUcnBlZUtpOTlB?oc=5",
+     "data": "2026-12-05"
+    }
+   ]
   },
   "Venerus": {
    "spotify": 1100000,
@@ -497,20 +850,58 @@
      "data": "2026-12-03"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Novanta minuti di musica, parole e improvvisazione: Venerus porta in città il suo progetto speciale - RiminiToday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGhpLTFhX2VtQW15LUZCUjM1WFNpQUIwdFB4SWI4R1QzMkdaWFVEVkdyZ09JOEhkbTBDVTBIZUZOME14LVdCOEFsSFprOVZsa2lGM0hWQmNCZU1MTXZvSERFbTZRNzdSUkpMMFpqUWVFQjBvRlJGWHdSQlhSSHAzZUxWLWdEM0NIeWhTUWJuSzJCWGNBSFZLUVFSZ2FnRk1SdTduUm9VaVFFZ0tSUXQzOXpyOU91NWl3WlpmcGFR?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Venerus è sempre alla ricerca di qualcosa - Rockit",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bXY0UTVzemNvOWU3M2c0c0J1a2h1ZkR0WXFaZkN1NjZzdW83S1hMRlNLMHlwby1mZ3FGeFVUZU00ZFY3VjJSMDIzcFNHeWhTMHUzcnB0ZHYtVktwcF9yXzNiX215Zng4RU0ya3hwLUd0QQ?oc=5",
+     "data": "2026-11-12"
+    },
+    {
+     "titolo": "Tutti sui Palchi belli: Venerus e Gianmaria si esibiscono con i giovani artisti - la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWZwQVFVcnl0SW5YRzE2d2Q5SktiV1VmZ2gzMW9PMG5kT0prd1JIYjB5bG11X1YxNFhEdGhBMWhFZGhSakcyUUthZDNqWXpOQ0szRDZoNlB4OG5wdVI1WndEbXVGbVkzdTRxRXkxZk1Ua1k2UFF5U081NkdkSi1OM2xiWmJsRmt3NFpLbmV4Njl3U3UyRW11QThpdEZ4akVZZ0syajdlOFZZdGFreElScFo3RQ?oc=5",
+     "data": "2026-11-28"
+    },
+    {
+     "titolo": "Venerus porta il suo DJ set al MAGMA di Tolentino - inITALY",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0Q3VjdvdTlBZ0o0UWZtUWRWNTRJbmhZWWhxYUEzRndsdWR3allfd0QtUm16ZXBJRm45M0FOcW5fV0VYRTlnSTNXUnA5SFppSE84TTBURU1SdnN3MklpTS1COGNTblFnTGNyalJocVFzNjUzUS1tN1BtdjJHOXVmRXN5MnpubGRiNUFpMHpzT0VDSEFJ?oc=5",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "Corteo in piazza Leonardo da Vinci, Venerus e Cosmo ospiti della serata - Il Giorno",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3VaUDNNcllFNGNSYmlzSi02Y2NtcTNzX1ZvRkpBNUdwNTREQ2NydG9BbUhpcHlwRXp1S21ESk5wSWpKZTh6cmQ3b0dNSlRobGpaTFhTOXlFeFRUMmR6U1gyZmFpN0tMZ3MxMVo1ZHgybHhWME5iamt2UjBKZUo3aXpOWVhVZUZPU0xZanJOSUsybXp4bmtfY3ByWTh4OXZYRGlHbEsxVzZLdHV4Y0JqYkp6QlpZdVQtbVE?oc=5",
+     "data": "2026-11-20"
+    }
+   ]
   },
   "Camoufly": {
-   "spotify": 446000,
+   "spotify": 449200,
    "tiktok": 48000,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Camoufly ai Magazzini Generali: un DJ set fuori dagli schemi, tra divertimento e sperimentazione - Cromosomi",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQck9JWUF3WXJnY2M2a0x4Y3Azb0ctTEpMV2dmV3haeGZZeUJmWE9CNU9ULUh5TnZLVGVVQXFZWi1oOV84Nm9XSm15Qi1ST3liU1ZxMWtYVTVDQjN4RmdKNmlEOExUQnUzMEtqVzlaTFl0VF9PNEN6c0RkeEtuVnhZSFN5WWlseDN0b0dDYjNVZFA0UjZjZi1oTkhCR3dSeERQWXlsX2dJSVlCZUJGc1FHdTVJZ2o4aGc0T21qclpoNE8zTFgxeGpMOGVyZ2ttUS1sM3FF?oc=5",
+     "data": "2026-11-14"
+    },
+    {
+     "titolo": "Camoufly ai Magazzini Generali - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRW5ONGViSlRDNFU3TGtBUHYycWh4b0NDVTdwMWVtMFdSdVdhdXc1MlZ5SGJqOVhhTENDaDRJdDJQSF9BSThMMXBFQmNIOFN6NnN6bEt6aEdUbEpWcGk5M0ZQZF85QWRfbXIyclMxbDlGdzdDQXNVSw?oc=5",
+     "data": "2026-11-05"
+    },
+    {
+     "titolo": "camoufly arriva ai Magazzini Generali - Dj Mag Italia",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11U3c5a2ZmTnJsVl9HcDY4QkxrbTBuWjhnRlppcGhWbDBsbHlFSEFDbEpHNm5rLXBTS25QTTUxUUJRb0x0VTI3QkFmdThOQktHNl9tWVVNS0xnd2ZfNS05UzNuOF84YnhIUnlmN2xVU3JUOEhf?oc=5",
+     "data": "2026-11-12"
+    }
+   ]
   },
   "Dardust": {
-   "spotify": 626300,
+   "spotify": 632500,
    "tiktok": 35100,
    "notizie": [
     {
@@ -519,9 +910,9 @@
      "data": "2026-12-02"
     },
     {
-     "titolo": "Il Concerto di Natale di Dardust per l’Opera San Francesco per i Poveri - vivimilano.corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjM4elVqX2Fhck55cEJKbmZMZkpOR2l2WkJBalR2ODVQRi1rMV83NmVfQnFwXzlzZjZpZ1o1V0htRFZuaVpTNXRMeTFobXZQMWppOW5IcGtJSE1pSU9XaHhYSUhwLXBkQnowQXBXeWR5Si1oSnNtN2hzc0N1VVhNTlRxcERXazdzYlI2Tk03UVh6NmFqY1djUmlMNmhhSU04cU95UWlPNnh5clZQQ3VPb2Z0YWRPdG5hY3JndXFoRFhmZw?oc=5",
-     "data": "2026-12-01"
+     "titolo": "Dardust al Conservatorio per Opera San Francesco - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYW5Dc2F4bGVTS0NueDNuUXBPVDlNczNXR04zQ2ZGd0U2NVRmc0pzWXM2WXRnMURUZXBUdkd4LTRMWFd6ejRMQ3ZTREtYVUJLZTNXWS15TXlWRkNIUFFMMV9OZkgzaVZqLVdMRHhmdHNjSDQ3Tkw2NHBlb1BFQjlIY1NPdWtxYjRHai1EZVg3VDd3ZEdpUTltMU55WlRXWlhkMnExTQ?oc=5",
+     "data": "2026-12-06"
     },
     {
      "titolo": "Concerto di Natale di Opera San Francesco: Dardust protagonista al Conservatorio di Milano - Il Giorno",
@@ -529,30 +920,47 @@
      "data": "2026-12-05"
     },
     {
-     "titolo": "Dardust al Conservatorio per Opera San Francesco - vivimilano.corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYW5Dc2F4bGVTS0NueDNuUXBPVDlNczNXR04zQ2ZGd0U2NVRmc0pzWXM2WXRnMURUZXBUdkd4LTRMWFd6ejRMQ3ZTREtYVUJLZTNXWS15TXlWRkNIUFFMMV9OZkgzaVZqLVdMRHhmdHNjSDQ3Tkw2NHBlb1BFQjlIY1NPdWtxYjRHai1EZVg3VDd3ZEdpUTltMU55WlRXWlhkMnExTQ?oc=5",
-     "data": "2026-12-06"
-    },
-    {
      "titolo": "Concerto di Natale di Opera San Francesco | Dardust protagonista al Conservatorio di Milano - Zazoom Social News",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUzNOT0lDUHF4ZVR2WnoyUFotSS0xWXNWeWd6MS1TRUpXRzhDWlZWUWJTV2Z3ODNJZVI4a2dQSlNwMkVMVTlZdnJ5ajlfTVF0eWVFdk1lMUVwaGJnS2ZQOVBnOGs1UDI5eDdxNHliSkp5VUtkQ3kwMmczZnVfY0VVemlncUpFeVd0dmppNko4dGh3dC1nRS14ZDc2bTl1cHBsdGRwdDRfSVhrNUhsRzNoS0JYRk43Y0JrNTJmNXA3ZzJkRzA0RUZRNzhod1M?oc=5",
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Dardust al Concerto di Natale di Opera San Francesco per i Poveri - art a part of cult(ure)",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzdxVFB6eHFURm1zVVdpOVNkZU9hRG5XRDRfaTZtRE5lZUtLS09LQ0wxQmFiS05RSXE5bW92bHBZUUFlVDktUUE4cEJpeE4tMVJ5NTJOT1BSaTNVUG5CMTVVQ29WMlRqNC1yS1ZOZ21ORVRFb1hJQmRLemdFMzhqXzgtZWdrRFkyUjlPOVZKMGtHZEdsSWl0WFBoNkZTbWFjSVhFUDJOR25NYWNGeERwbQ?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "Dardust per il Concerto di Natale di Opera San Francesco per i Poveri - Chiesa di Milano",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0dnR0NsSkJQR25OU0V4UjFLY1ZSS2owTDU2UlZTREM4NzBOWmxOalQ4QndPMXFob1JEQUJBQ0EyR3Blc0NBSGxCSFFUQTB5SXFZVlVHbEN6YUVvMGZOeC1CcDFkcnZaN0EtcDY2LUdDbnVGWmE1UmtWUy03ZC1xZkVyZnpiY285UndnQXo1UThvc2x3VDZDZmJDMUlUa240T1l4WXFOYmpqZw?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Dardust al Conservatorio per Opera San Francesco - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYW5Dc2F4bGVTS0NueDNuUXBPVDlNczNXR04zQ2ZGd0U2NVRmc0pzWXM2WXRnMURUZXBUdkd4LTRMWFd6ejRMQ3ZTREtYVUJLZTNXWS15TXlWRkNIUFFMMV9OZkgzaVZqLVdMRHhmdHNjSDQ3Tkw2NHBlb1BFQjlIY1NPdWtxYjRHai1EZVg3VDd3ZEdpUTltMU55WlRXWlhkMnExTQ?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Concerto di Natale di Opera San Francesco: Dardust protagonista al Conservatorio di Milano - Il Giorno",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalgwU1hBQlJPRmIzU2M3R3dhNU1OR1ZGZkV3V1JCdHhTZHFySmdBYmZaaUtXQ3BjcmFYbFZiX05sUWl4aHJUQkdUMkJsSEtRb3ZPclZjQ0k1SFQ5NFFrdUN0cXpZek9qV0VYa2lHbnRrVllGeW5NQkUxT1prVFM2N2NqbnR2QWY1dWlJX2s3VmdRWnc0R1VRZg?oc=5",
+     "data": "2026-12-05"
+    },
+    {
+     "titolo": "Dardust suona Dardust, concerto con la Filarmonica Orchestrale Regionale delle Marche - Mentelocale",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jT0lqRDBkc21yQTFrMGZacVlvQkl6SHNvaDhKMDRrNUEtZkNuOVdjWlIxNmVPZ3JnRnRaV0Zza3A5eXBHNVlKVU1PdTVtWkliX19ERHdtRFhoTEU3Z19zYXZ5LWw1ZTgyQ3VOMUs1NjNzaXQ4?oc=5",
+     "data": "2026-11-27"
+    }
+   ]
   },
   "Golden Years": {
-   "spotify": 373400,
+   "spotify": 374600,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Ok Giorgio": {
-   "spotify": 430800,
+   "spotify": 432000,
    "tiktok": null,
    "notizie": [
     {
@@ -571,12 +979,26 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Capodanno 2027, a Napoli Marco Mengoni, Angelina Mango, Sayf e ok Giorgio - Videoinformazioni",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEZFWWVSem8yZnE2ckVjajdGTmU0UG41M0ZpZXF6NkFIT2pvdjRIZUR3dzRnQ056NDZ3dVBVNVplcmlmdVZGUFg5VHc5ZTNtUkM5X3kwdGZhbTVEdVpoRWtwNnZ1RmlQeldDdzU5R2hkTmpBbnllMEFJZ25INl9Wb2ZTQmpGc3VLUU9hRXYzUUM4cndoTDBUcUoyVkktZHh4RDcw?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "Concerto di Capodanno 2027 a Napoli, show con Mengoni, Angelina Mango, Sayf e Ok Giorgio al Plebiscito - Fanpage",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGRFdUMwMzBoOUp2T09ta2t2X2FOWDQ4ZHg4VXRPeWkyLVFWSkdPVkkxNS1xeDRvaWotU1hndklhVTJGT0ROMGZhVl91Y0RtMXFuNGtqSkZ3ckpOVVUzQVBVek9rVVhlT3RGRU56QnB6UnVzV05obzMtbnM1RjJqQ2xDSEdZU0xDOVBLSkRDM1d1bXlRTDNval9rV0hvNzd5VktnU0NINnd5d25FYzVucFlPb21DaEkxRTF6Wm8wM3JZRlpNTkVzeVNR?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "Concerto di Capodanno 2027 a Napoli show con Mengoni Angelina Mango Sayf e Ok Giorgio al Plebiscito - Zazoom Social News",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaWlhUDF2clhzU2FaWGZ4NDdncTJtdmh4eFdQRFRwTlFQUHd5MDhkR1BWR0Zrcms0Y0dURjFfd1hUcjZ5bWZXbkZIeHFqZ3VkYWRQRDNjNFZrVzFaMXVockNObUxoWEpoU0k1OWk5ZWYyaUpYUGFTTWN4MTgwVl8zN1hfYTE5QW1ZV2pzTXRJQ0tGN1owOFo4a0RuUk9GaUZpZFRURXFFcDBydl92QV9PczV1UndqcVFlUW5ZMjFmd25vaExlVk1xb19SakVMbmpUeDZpakludjNkZw?oc=5",
+     "data": "2026-12-02"
+    }
+   ]
   },
   "PARISI": {
-   "spotify": 407400,
+   "spotify": 411600,
    "tiktok": null,
    "notizie": [
     {
@@ -585,9 +1007,9 @@
      "data": "2026-12-02"
     },
     {
-     "titolo": "Heather Parisi 'vota' Vannacci: \"Sì alla remigrazione, via chi è illegale senza sceneggiate napoletane\" - Adnkronos",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXdjdDlOWnRVWUtSVzBnRTdwRXdlMkhieVU4ZC0zUjUtbF9VOGlPMVQwZ3RGdnoyb3I5RGktQW1iWTVVcTZ1YUFlR0VzTk1WZm0zbF90ZVV2N1Joajc2X0xvRmdkUWpxbF9IaDViMDR3QmFDYk8teFRnY2pDWExGSEtJWmRBYm9ueGdIdDUybkw3cUVkLUhxcVMtM2F1ZlQ3TzlhRw?oc=5",
-     "data": "2026-12-02"
+     "titolo": "Heather Parisi e la violenza sessuale e psicologica subìta in Italia a 19 anni, \"m'ha aiutata una giornalista\" - Virgilio",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE5zV2tKaUMwX3loZ2lWVXNYV3FLbkpsamprODNuQmxRREtkR1E2QXd3amZlSHlnZVM3aTBRRjFqbFlCQWFXcTdZQ09iclNoOV9fSlQtQVpOVlB3dVBocHhubVJtZmZmeG9ma05hYXIzZnpEY1NYUlBEZHVPRjV0cTY2VWtPZnd1Qk93OE1HQlVoZGp6VFNlRDRuTERRcEVNLWhYaDlab0Foam5vV0JXaWw3NFd5TWQwMjh0aUg3UXowSlhTd2dQaXRRQzNYS0c4M1pTMGZFYkVMcmlVcDhxcdIB5gFBVV95cUxQdHY4QzFDOExIdDFkaldMQVlMa3Azbm1CTlBpemFWOVBsNFpVdDNOR0VtQU5rOEgtLWhxTUxldnY5akQxUHlRRXdJTjR4N3pIUjdzUjhIZEVnQVN2Xy1GQ3RMSmVZT0NyY042S29nYTJfN0Vaay1xalk3MjU0bl9SUGZHeDNfZzRXbUJ1N3V4UEg2al9ubHNfLVg2dTljZnZQX1pWNVhjaFdnZUpXX19LYWFvR2g3VU9BM0F0NzdEemlZMENydnFDT2I5ejJsR1ZGbnJBMm95OXNwZ0dFT0wtalpleUFHZw?oc=5",
+     "data": "2026-12-03"
     },
     {
      "titolo": "Heather Parisi: \"I miei figli non vanno a scuola, io e mio marito facciamo homeschooling. Non ci piaceva il mondo del pensiero unico\" - Tecnica della Scuola",
@@ -595,26 +1017,45 @@
      "data": "2026-12-03"
     },
     {
-     "titolo": "Heather Parisi e la violenza sessuale e psicologica subìta in Italia a 19 anni, \"m'ha aiutata una giornalista\" - Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE5zV2tKaUMwX3loZ2lWVXNYV3FLbkpsamprODNuQmxRREtkR1E2QXd3amZlSHlnZVM3aTBRRjFqbFlCQWFXcTdZQ09iclNoOV9fSlQtQVpOVlB3dVBocHhubVJtZmZmeG9ma05hYXIzZnpEY1NYUlBEZHVPRjV0cTY2VWtPZnd1Qk93OE1HQlVoZGp6VFNlRDRuTERRcEVNLWhYaDlab0Foam5vV0JXaWw3NFd5TWQwMjh0aUg3UXowSlhTd2dQaXRRQzNYS0c4M1pTMGZFYkVMcmlVcDhxcdIB5gFBVV95cUxQdHY4QzFDOExIdDFkaldMQVlMa3Azbm1CTlBpemFWOVBsNFpVdDNOR0VtQU5rOEgtLWhxTUxldnY5akQxUHlRRXdJTjR4N3pIUjdzUjhIZEVnQVN2Xy1GQ3RMSmVZT0NyY042S29nYTJfN0Vaay1xalk3MjU0bl9SUGZHeDNfZzRXbUJ1N3V4UEg2al9ubHNfLVg2dTljZnZQX1pWNVhjaFdnZUpXX19LYWFvR2g3VU9BM0F0NzdEemlZMENydnFDT2I5ejJsR1ZGbnJBMm95OXNwZ0dFT0wtalpleUFHZw?oc=5",
-     "data": "2026-12-03"
-    },
-    {
      "titolo": "Max Parisi: “Provo gioia, ma ci vuole prudenza. Ero in fin di vita, ora trasmetto di nuovo” - La Stampa",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVVKUzBaSHFySkpiZXh6RlVPekZDYmRTTnpwYUJIT2sxaWFnX1pPWTJjVjVYNnQtQ2Znc3cxaVcxcjBXQzdzT2I5d0ttTjJIZTc2ZHAydkdLeV9SQUZIaW5ha1JuaHRZU0VEWVRJWlJLQWdwdGRablFiVTQzTWlPenNxYVNhcTN3cnFPWldlNHVJSVktVmZ2amNuWF9iWldpQzF6QWM0ckxoZVVOcUFKd1FmUl9YZWV6b0pNdmF5TGs3bG5XWXc?oc=5",
      "data": "2026-12-04"
+    },
+    {
+     "titolo": "Heather Parisi ha scelto di non mandare a scuola i suoi figli: \"Studiano a casa con noi\" - Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JenB0a0htV0s3ejhCVWtQNHlZZjFKcF8zcmNaejdSVTVGTm9wbk5vYzdjM0ZOZHVoVklLZkR1YU9EYXN1d3dwZENpRTZRSWZiNTZXYVN0S3ZRV3FZbjZsaGxvSVlhNjdPMmtzUVI3RVRKeGJOYno1Zw?oc=5",
+     "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Incursioni armate e violenze al concerto di Gigi D'Alessio: arrestati 7 affiliati al clan Parisi-Palermiti - BariToday",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzdBZjFfbk1fNVk5WUJDTjBtREVWMjRnTU9uek9zZGNKak9QYlBiNGpHMm1JZ2ZfN0dSaU91LThpMTBnaEJPWVF1WkRvRDF5eWdweGFyb05rbXY4TmpiNTdPSnQ2VVg2aW92Q0F5SzBrVzRicGZYazNvQk04UVUzVGlmTWdYRGpLQ1dfVVpsY2tYQ0NiSWMtRnhSd0xZUQ?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Luca Tommassini, l'amore per Heather Parisi: \"È stata una delle donne più importanti della mia vita\" - ELLE",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3NIM0xORlNWMFdDcUd0R2pOSmtUZldsWVVfVkhfelpDVzlvNE9Rako1d0hKWGxiZGlyc1p4WUliMEctQlJsQkhZeThwSl9zNXNlUFN5YUVVaWhzSXFkcDBhOHJ6RDB3dmxGRnhlVEZKel9IYm5YRnRfX0N5d203OU45c095al9GbUwxYW9kOXZmOVRLbG9qSlZlZjhSNUNU?oc=5",
+     "data": "2026-11-09"
+    },
+    {
+     "titolo": "Bari, sette arresti nel clan Parisi-Palermiti - Quotidiano di Bari",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcmI1WEZ3YlBRQjFCQ0JFVWFiclR0Tk9hV1ZSX2k4dFVCOHhYNVp0alo1aWR0RVZzeGl5dFBOVjYwUURtUU1pNUEwSzJ3LWx3Y2pkU3NiQnVZQkx5WndLTXZ2Njg1c3VoMEZZd1Z0dWpqSXF1ODRlMmluVTRaSFpKVlRtZ05uSlpuU0VPcnRzNGYtY2VSZHJiU3ZxRDkxdXNDbUVkN29LTjNQYi1ZcHJkTkZfcmZtdHRLNXB1clRBOTNhUVJWZnVHbjc2N2ZjaTI5OHRPVlJrVQ?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "‘Notti sacre’: ultimo appuntamento. Nella basilica del Rosario le musiche di don Parisi - Portalecce",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSHlMeTNZYkJsbjV5OTVqZ2hfM0dlaWYtemNPQngwY3NUb1JLcXcyeExDa0h2TktFdGlvMWFxaUJkOW9Nb1d4V2tKZlc1RXlrelp6TkhsallCcW1WTWUtMmU0YVpvd2p0YlpQWWNWSFlHVmhRNmp3YTlONWo4cmQ3dGdkeEtaMGJkeFBqTWZtY2VCcFlzUi1FM2Q2Q1JJSkhCY2JQNkttT0ozclZ3OTFRZEJ3cGR5LXR0WE9KVVRDemxEQ3FLT0FPbFNlSnB6MmN0X1NxbXhUa1Q5NV9NOG02VlFlQ2pWX09uVk1yT3ZGelFNUkhmcGNsWlN2Q2o2MkNyUTdQNXNtYWtRekg4V043OThGMEh4aG5QZDRZbk9zYUVLTW8?oc=5",
+     "data": "2026-10-25"
+    }
+   ]
   },
   "Mace": {
-   "spotify": 2600000,
-   "tiktok": 34700,
+   "spotify": 2700000,
+   "tiktok": 34800,
    "notizie": [
     {
-     "titolo": "La grande jam session di MACE - SentireAscoltare",
+     "titolo": "La grande jam session di MACE - sentireascoltare",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVjFucG44a2tJbGU2NHdKSDFZN3laUFRHdXViSnZBNE5hWW5GUS14dURqaFZaQy01dFBlQUgtdTNwaFlFeVBlOFhnOTZzcGNBdzNMdDgzYmtsbU9RSjZOVmU1T29QY2c?oc=5",
      "data": "2026-12-02"
     },
@@ -639,28 +1080,48 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Mace in concerto allo Sbagliato - Mentelocale.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GRlJTc2NlQWNhLUF3b0VLTndYeHpCZElRM0VPbHh0T2NwbUZua1ZPLXdETU85ZGRGWU0tWkpVU3J4Tkhkam40ampxWTVZSjgtRkhzMmlkRnVocFdCS3c?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Mace, il nuovo album è \"Shanga\" - Rockol",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUTTZITWtxM2MtakVFYUY5UGcxRDJSV2Q3anNkbFBpM293bUNoTmxzNkdtOE5CbHpoZUxHY2NlS2UyYnh2Y25iWVVIY0NDWGRTb1U3ck1neTJmYkpNckpBVWY1TEtkNm5hVnhQLXRvY9IBd0FVX3lxTFAySzFiYmJYd3VILTF1bkIzVTdfT1ZENDNVcmlpemU4eHpQVEZHcExjaHM1ajZreVBVUlp0a1FUUzFUOEV0ZFR2UDA1X2hNX1RUUWFTRFB6dWo1RkNodXg2WlhDa0VGY1ZkMEZMRGp4dmNQWDk2OE9z?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Hit parade, Sfera Ebbasta al top. Tra le new entry Vasco, Peter Gabriel e Mace - Corriere delle Alpi",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcnlweGNBOHU3aGt3SGFNTk95Q19HeGZOWUN1dl9rV0hDUVUwaFZEOEQwRllxQ01nVi1JRGZ6cGRGQVVOc1MyUlVVOUF4dUdZS3VVRW52UWRGd1lMN0Y2VWJGaXlBaHFwaWR3cHlCWnJJWGZNY2dfWWdfdXhNbWRFUmRQaV9RazJJZktLUWMtVzBfSU9GMXhaaTB0QlNXNnU5TTdkanN3V3dmNnUySEd0bzJCWVVsenV1aVNj?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Hit parade, Sfera Ebbasta al top. Tra le new entry Vasco, Peter Gabriel e Mace - ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWElXbnpxTVBhTy1BUDdmamktLXdweTNEY19KZG4xRXd6TUlNUjZjclAtWEoxQ0NwbWFZOTdral82a2xYbnFQVldvN3diT2IxVXVTV0xZX19YT2sya1dlRVhLVXFkWWk2Z3oxQUdTajlQU0hXajllN0hDa1I1aXg3M3BIQVVBb3dHQmx3XzNPWXFXVVMtWXVBdExDM1VHRTFHTF9lcjh2VjRWamRkRzFQV0haaElCVW5KVHVWSjF5QWZGdUZfRUZUbTR6WXZPTWE2MVJXbUw5YUg3UDhfZUtBTXlkQmtURkNzX01N?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "New Hit di RTL 102.5: da questa settimana in rotazione radiofonica “Rivoluzione Francese” di California, “My Moon My Man” di Finneas, “Splendida Follia ཚེ” di Mace feat. centomila ",
+     "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQcEg3N05ud2pYOW5raUJkUTNrVFJxYnZBU0ZibDluZHJ2RkU4dGlzUlRac0tnbzhWVUxGUEFtTGd3bkRzdE5TNmVUc0RfWlJXaGVPVURpZm51VUEtMVJLNDBhT2xndWFFMVRkdGV5WUcwdURUWGxhdG5TZGF5dFgyT2FHU0hvYjlybXhhUFdKOThORXc5NXR0b0hOSmdkemZScXlIZ3pYNmVvX25BVU15ckg4VWswQWhkcVNoekNVRmljVjJvTXVlaGw5LU4ySm54allvd19sRmFoeU5DNEtGRU02aEU0clBFQk9LWDVuSEtxb1loOEF4WGszV194elQ1cjc3UXlaWEVYdnEweVVyZC02YzVibzZibWxXNG53R3I3OURZRy1WclpCMldGZkxjdTNxR0dhY0h2dW1MOFNiVnMtcEVCbWVCZDJqX1F1a1hpOW5KZ0kyYllIekxwa0pnUG9xaDYyWl9lM3p5SUowNENDZkdEa0VxcHfSAYQDQVVfeXFMTll0dmZQck0tTHdiNmFaY1VfeFZwYzdiX09tSjlFZVgwU3E2NnFWNUZKd0xLb3NBcE1CZ0hGdEx3V0kxcVBVQ3NRc0I3cTNOSmo5ZUxNSDdrdGR1Z3djcUZPWU1LNUwwbFJmYnN5M2d3bmFISC1kZ2N1M19WeXo1T0J6aS1KQVBYcFNSQjhEeGMyR3ZoelhtOHhPZWRqRzJSSEEwOFZDT0c2a2htWGVjQU9qZ1pyZmEwOENIUEVjMEUzRVVNb1AtRVp1LWh4YUZyUmMyM0FQckctMkR0c3R4YkdJMk1obDFxVWxibnpfNkdUOC1nbnlFS0lwY3FCVHdCN1AzU1JDcXR4QmFySV9hUllNTEJtU3VSMDNZMmp4QnFuM3lKZnJ6bU55TGx6YmtrYi1VTlp6ZTl2QlhOckxXaU5mUmNkRkJqYnFybllxY2ZzeEdzRmQxam9jQkJ0aXZ3c1NyRTI4ZEs0VndhLS16X29hNnlLbHpua1p5N1BJb3lIc1F4NQ?oc=5",
+     "data": "2026-12-04"
+    }
+   ]
   },
   "Acanto": {
-   "spotify": 672,
+   "spotify": 684,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Anna and the Vulkan": {
-   "spotify": 5300,
+   "spotify": 5600,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Anna Castiglia": {
-   "spotify": 75900,
+   "spotify": 76000,
    "tiktok": 30200,
    "notizie": [
     {
@@ -689,20 +1150,42 @@
      "data": "2026-11-30"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "ANNA CASTIGLIA: le foto e la scaletta del concerto all’Hiroshima Mon Amour di Torino - Rockon.it",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYVVwSGJUMTIzRHhpZHZIazVUZS1HM1JIRmJ2TkVxY1N4WmZBNWhuSmZuNTRHbmlpaUNibmxtNXN1R19uWmtQUS0xZDFYemtnc2J0cUJvSzA1d3kyNjVxTWhzeG8zUXVVdE1ZeGxWQzRlOUlQYnJIWTJvUWZkT0t6UmJVSHZ3YnplY3pPTmFwUWU3UDFtc05FX1drdktQZnhFUHI5dnZfMVZlcnlOVmJRT0dWNndBdFUxX2I5edIBwgFBVV95cUxNcnppdmx1aFoxZVBLeVNUdUVra01sVDJ4S0g1b1NjaUY0dnBIMFMyZlVwTVR2ZzVEcDhXNHN5Zm8zUGpEYlBKQ01tYVJBdVNnWkRwUkZMRTM0c2pYZlY2NmNoX3N1Q1VFbVBDc0lYRVVURThIOW8xTzMzN0liSm1Yc2pycXhpVTBTZVJjNmljU2NEMHFLQ3pRUkh6aFQyVGk0b29UemRsLVptZGtCUjlCU1l5Ml8zLWdhS3F4bEZuSVNXQQ?oc=5",
+     "data": "2026-11-05"
+    },
+    {
+     "titolo": "Anna Castiglia live Firenze - Rock Nation",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcXBYY3p5R3UzV1I4MzN4Ym5IN2JsT0tLc2pPdEdheE02N2w2MUJLNlZ2c0lJQS1VQUFqSTF6V2phbC1NNjZRT1p6MWdPc1RaUVRpcW1pZk5meUwycnc2LUJzT2VYdWNRWkpn?oc=5",
+     "data": "2026-11-26"
+    },
+    {
+     "titolo": "Anna Castiglia: tour da sold out - MusicalNews",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWElzSXBORTUxQk1tR2FUT3Q0bEN5QUlLb3A0bEN2OFdsSkxTUFBqZEtiYmxpTFVVclQtODMxalpTa053LVQtb3hZck1QYzliZ05jbmVLNWJzelowZVQ4TXhuMEZSeFc2cHpGMkRZMFl4VzNKU1hhUE00UdIBgAFBVV95cUxOOElmREt3LU5JdnJ0UmI4WXZSX1VoUl9VN01TUEhIYVFSbENESEtBR2pOaVRXa3o4elNnc2ZBSTZGTHB6UTlpcFFrVjQwOHRhTXRaSGplcmIzX0o0VDhPZkxBNk1iM3VIMGZsWDluZ1pXWE5jRmEzVzdncFVLUi1UNw?oc=5",
+     "data": "2026-11-15"
+    },
+    {
+     "titolo": "Anna Castiglia: parte da Torino il tour invernale nei club \"La paura in tasca 2026\" - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WUm1fTDlTVHdRdGlrX2l3clV2XzROa0tZa0o0bnBmUVB0ejdhaGllOUpfVTRLODJ1ZFNFdGJLNXZEWTZkTHNHeXh2d2Exc0JoR1lDVVgzYlRheFN5bDVVdjBKZ0w0M0VqNnZJZ0JRUmdwWGJNcmFJ?oc=5",
+     "data": "2026-10-26"
+    },
+    {
+     "titolo": "Anna Castiglia: sold out e nuove date del tour - Radio Web Italia",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORkNiMXFGcmlOUEdaVVZ4OWJsQ0dkMDlkX0RGMERYVVlnRFR5RmswTUZ5cy1zQko1NjZjWlpySURQNFRLenU0ZWFkcXc5bTJJeFFuaVRQUEtPakl1OFJua005MGFKWWFid3JjWTIzbFE5YlRMaWZtQUEySWVnbVVFT0tn?oc=5",
+     "data": "2026-11-12"
+    }
+   ]
   },
   "Bassolino": {
    "spotify": 18700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Colombre": {
-   "spotify": 117800,
+   "spotify": 118000,
    "tiktok": 6309,
    "notizie": [
     {
@@ -711,20 +1194,16 @@
      "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Galeffi": {
-   "spotify": 152300,
+   "spotify": 153800,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Gioia Lucia": {
-   "spotify": 48600,
+   "spotify": 48900,
    "tiktok": null,
    "notizie": [
     {
@@ -748,28 +1227,50 @@
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Gioia Lucia: il nuovo singolo è Un’altra storia - Mescalina.it",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOazhRNXFxWTVMbF9aMTF6MHlPRjJMUDhCYlRlcGFSSmsyLU1fQzh4Q2NlOVY0WVFGVzNsUU9BYU5uWktRT1p4bzBEY2xISmplcm9oZTQ5UTZVNjNDSW1GaVpjM1Y0VmtSUEt0WWlqbjE2ZTBHTjVldkRzYTk4QzRNbFJTZldFXzg?oc=5",
+     "data": "2026-11-30"
+    },
+    {
+     "titolo": "Up Next Italia: Antonia, Birthh, Gioia Lucia e Yaraki al centro del programma di Apple Music - TV Sorrisi e Canzoni",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1RtSEZWQ19zWHV6enUyTjJmX243aWtsVHdrQjlWUHhJRGNSX1VLTFJfdkVSM2oxY1pQRTlRSVd1NWZDSmZJaTQ4QkltRmtlRmtid3J0RFpZX3RvejJfY3dFdHU3dkVkYXR6SzVZeHo5R01PS1VER2VudU5oSGhXYjl2dEEtRjZfeXhCRjlPTUxnSm1qMkp0cW4xMmp1QnhQTVFRMnVCMG5yS2RZcjIta0JlSDBnSHBLdXM4dk5DUWd5SGVD?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Ticky B, TRISTE STORIA ITALIANA 2 uscirà l’11 dicembre con Gioia Lucia e un bonus in vinile - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ONlFvV3ZtS3kxVktRM191OFE1TTRGYmRtenZrS25haGRGeFJMWUFEeE1SYzdKd3dadElPVzdhVkxkcEJBQmJReWFiYlRiMmU5NTIyTzlJczlWSGN0dWVuMGxjb240RUNySXYyX0ZZdWlrRFJuZ1pCRXRUVGw?oc=5",
+     "data": "2026-12-05"
+    }
+   ]
   },
   "Iako": {
-   "spotify": 551600,
+   "spotify": 544700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "“Satellite ◑” è il bel trip di MACE con Gemitaiz, Venerus, Promessa, iako e Izi - Cromosomi",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNEpIcmx2dEtYbktWa3VHN0R2cUV1VDNaTTNXcS1KWmpnU0dXZmRlZmJiaWEwa2kyT0xsSEhKd2JnelZFN2hya3doTHJDczZFbGxMQVoxVUxWUHdLeGNlVjZmSTdGVGRQOEhCUlhSWVJYMVYzNW9ZaFAwM3V5dU9tWnItZHA1c09RckI4N21nUEFwakhWRHphSmxORDBnd3ZXQWt4djhNU3ZwczRMREpsQU9ibEdza3RlU2FkakRpeVpHWE0?oc=5",
+     "data": "2026-11-11"
+    }
+   ]
   },
   "Irossa": {
-   "spotify": 31600,
+   "spotify": 31700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Irossa - Cultura Bologna",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBISnIyX0l6QVlTanRDcWttWEoxQ3RKbzdNc1dQTXRpMlUtaUxFeHM5WVZZU1hGR2ZLN211VTJNMGxaMnBHZ3E0UXEyUUpVQU5iUkVackctMA?oc=5",
+     "data": "2026-11-07"
+    }
+   ]
   },
   "Johnny Marsiglia": {
-   "spotify": 121500,
+   "spotify": 122100,
    "tiktok": null,
    "notizie": [
     {
@@ -778,22 +1279,49 @@
      "data": "2026-12-06"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Johnny Marsiglia arriva al Cinema Vekkio: una notte dedicata alla cultura hip hop - Cuneodice.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTWw4QVJYTE4wR0E1NUxBSHRHaVdJTzltTk9NMC1NYVNQQWNuRUlmNzJiVlFPY294Z0hqbmpEYzRNVnMwSXF3ZTBCMjRiQWlKSHBFX1FQX3poVVBCTmxkUmhtMnZIZGJCeS0xa2VGd3lhMFQ5RWtqUEdxVjlvMnpiX29zYWs2STZrRUVqaWZBQ2NGWFFLYW5ud212cTMyTUltOE5VdjVrSThjZHRsdnR1VDJ4dGVXUGZjVWtCMlpoSS1vSXR5aG8taWlPSVRYTnhCU1E?oc=5",
+     "data": "2026-11-12"
+    },
+    {
+     "titolo": "Johnny Marsiglia al Cinema Vekkio - La Fedeltà",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXM5NkU1MC1XalV5Tk5nN2c1ZUZFTU41VlA4QUtjOWZfanhVWTdBdFJCdUh6Z3ZmYTBXQWxpSGdHaFZ2ZVFZMDFsRlhueFRLcWhFYUVwMkRPQVVYWllrNmxad3FSR0xna3h1WFNORnNKQlVUR1labFRJNi1XVVY3UUpwSk5FOWhRSWNRVg?oc=5",
+     "data": "2026-11-15"
+    },
+    {
+     "titolo": "Wake N Bake (Davide Shorty & Koralle feat. Johnny Marsiglia) è il nuovo singolo e anticipa l'album “Circolo Virtuoso” - Lacasadelrap.com",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN1pFVHlTZE9WdzZpMWZKWndCN2NJbE5saGxmV0FNUE1vSlRrZmZLNkF0T1JuMEI3T1I2N3hMV0tlNEdlNEpLYUctSjVWS2g5UExKTzVmbnRlbmd3US01UUhoRF9VVmhIcFFXcTg3TGhRMTFKNXFsbzNlcU9yZ0g0NkxDcEJiQ3VHVDFzVmxzdkFnM3VWZ1pNNWprbzliVDRWMDEzeWpnTVFSLUVvaHhOYWowaTBSdjdNWGFPcFRFQlVzdi1IR2Z6V3BNMUJIa1FRQUJ0TC1oSkhUM0xfQ1pVUXZkRGo?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Davide Shorty e Koralle in concerto ai Candelai: sul palco come ospite anche Johnny Marsiglia - PalermoToday",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSDIxNUUyR3BDUjVRbjB5ekZmUGtieV9sUFZtdEdjcURVT201a3N3OEQxcEp0ZW8weFNGRDQ1bk5xWnpXQjhCeWREWk8zZ2FfQ3N5d1B4dDg2emVLdDAxWDdjNDJJYkF0aTZtT21aRTZWVXNmWkZlQXVqdzB5Qkh1SjRDdC15bm9XRnA4V2ZSLUF5U1hYX0E?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Gli anni a piazzale Ungheria e i nuovi rapper: Johnny Marsiglia ci racconta la sua Palermo - Balarm.it",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWVGWjhIQmU4bzNnVXZ5R3kybEFpSWF2aEllOGtwcF81bnNHYTgwZHNBNFRmeXZQc1Q0UDV1UjdwejhNNUc5R1hMd2ktcnJFekFHbGVLNjdkOUNkUkxtREFhdWZVWW1ZMzFTbjZXdWxuOTRvVmcxajhOVVNHMXNzcnpSTHJRVE5sbmlrcjdocWp3cWtSTGR0a1kwaHZTOWNqN1Z0d3ZMMjBOWWVIWTYxSENYMG9zTGJIaTI5N3h6cGE?oc=5",
+     "data": "2026-12-06"
+    }
+   ]
   },
   "Jolly Mare": {
-   "spotify": 29400,
+   "spotify": 29300,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Lil Kvneki": {
-   "spotify": 202800,
+   "spotify": 204200,
    "tiktok": null,
    "notizie": [
+    {
+     "titolo": "Lil Kvneki – Tropico del Cancro - MusicalNews",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85MzZZVE1hQWhqbFlpdll1ZjNTSGhRZkZVZGpLYkpsX1N1azl4YnVNZjZNczRGbThEUFNOLVQ1S0JCN2dob0VYaTJvVlJqYUtrcVE2bTkxWHJDXzF5SS16VWY1OHItS3d0OTB1ci1lOVcxU2h4TC11S9IBfkFVX3lxTE5qRWdwMjRiWmM4LXlqUFdWVFhNemQ1aTJGOEpwWm9IMkI5YjNHNlc4Ulk3elVuV29yRTV3OU5zdnF4SnAzVXdwTUJzNXBRU2NqZnRrU1FNcDJNaUN5cTFCZGdKTDdQamhXQ3FINGFaQm9PWFFocWQtOE44MWJ4UQ?oc=5",
+     "data": "2026-12-07"
+    },
     {
      "titolo": "LIL KVNEKI: esce oggi \"Tropico del Cancro\", il nuovo album per NUDA | MEI - Meeting Degli Indipendenti - MEI - Meeting Degli Indipendenti",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFZiZlIwYmdtamFUNFZFemlTNm9ZUGM3N1RxT1BPYy1hN1FOcnpWQVdxaHVkS1NLVG96WFVOVHRUcjBUS2ViRUpMdkUtV19RTkZnaDBUQjc2cTR4Ry1rTVltQm5BUDFLcFI3bDNhOUxmZEcyMUEyb1RFRE1VY3VWS2hVQVZCdWZ3LUFOZHVhT0VQcGdPRkg0?oc=5",
@@ -804,6 +1332,18 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVNLbGw0Vk5nQkhMUVJUSnJJeGw2UzNxbWZPTzJnX004Rlk5STY0RWdwV2tCWExOWl9iUUZ3VW5aV1pNWHJkTTR5NjBXUTJjNHNlenVnWl9TNWZoQTZZeXk0dmZsb2hELXY3LWNfU3VSU0xHWW8tdXlGUnVJUV9zYmgyZ0hHYU42VGkzY2doYUc0VWV3RVRoTUNWYnRwdGFpYkF5RlBfVTA?oc=5",
      "data": "2026-12-05"
     },
+    {
+     "titolo": "Lil Kvneki, Sottosostanza: testo e significato - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMktSUXFuYVB3NDZYYkR6ejkwWjZNNk1FMDloMUZ3U00zenhNUTFvSzh6eFBSWGNTUTc0STdIa2l1di02eThJbUt2MTJQTVBSUzY2aVg5aGhheWpVQUtzdnRFYk1Fam1wS240NEpycE5ibVpBcTNlc2xqaXZobzNvaUVWVG92Z25SOUE?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Lil Kvneki, Tropico del Cancro è il nuovo album tra Roma e Parigi - Spettacolo.eu",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01eFFJSVUyT2x4cXB2eTE3V0lGWjBrNjg2RUhsT1I2eHJBTk14a2ZxSk1HN2lTaWdpMTVWbjE0RHVualFQUTd3cHlFZmxjRGhqb2RZX19BTlFWSWN2Z3c4cUc1MnBtT1I0ZGdocEFnOUtQeUs3M0JjblNheU4?oc=5",
+     "data": "2026-12-05"
+    }
+   ],
+   "tour": [
     {
      "titolo": "Lil Kvneki, Sbagliamo da professionisti: testo e significato - All Music Italia",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFlYcVRhYlVpNFdZN3REWjJqUGwyVjVqbVhxbVFyUTdFZERsUjh3U2dRWk1Sb29ES1ZlSWNjQlN5V090QnhibnNUUnRQVWVUMTAxZE1RNFAzNUJTWU9TQ2pRMlkwVWF4UUFVNUNNV0xNZlRVOXZWV3BHNkRTb3V6dXFQYUFmZS12WVNaMVlWV3h6U2dNanN2MUV2aUs?oc=5",
@@ -818,36 +1358,49 @@
      "titolo": "Lil Kvneki, Sottosostanza: testo e significato - All Music Italia",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMktSUXFuYVB3NDZYYkR6ejkwWjZNNk1FMDloMUZ3U00zenhNUTFvSzh6eFBSWGNTUTc0STdIa2l1di02eThJbUt2MTJQTVBSUzY2aVg5aGhheWpVQUtzdnRFYk1Fam1wS240NEpycE5ibVpBcTNlc2xqaXZobzNvaUVWVG92Z25SOUE?oc=5",
      "data": "2026-12-03"
+    },
+    {
+     "titolo": "Lil Kvneki, La mia ricostruzione del mocambo: il testo - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEJ0TnlFdkc3d3RnNV9TcjJYcDlVNVpsMkV0YXRiY1ZqZ01IVTNvR2ZrVUFlMGJhQ0dsQkNHb01BR3dwOHpBdzF5WEtYbXA1SVNhMjBfS0JhLUtfanpyaVAyaXAzTW92MjlKWXl3RnAwZ1FwYXpSVmhiMnVzM1JFMFdPNU9WZTdqbVdvcUx5endkNTRlRnF6dHV3?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Lil Kvneki, Malinconia: testo e significato - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVVXWlFZd1Z6UlJNbTFjdjRXQk5kMG9RQXhVdXl4RVl4OGN4SEk2RWFwbUdLV0FHREYwYzEzTUwwandta0ZKajNnT1RiZmpUS09rbXVrdTNuYWJldEhmc29pRF94WWVUQ3ZtSDhoNzM4eVdYa3ozVGxUdy1VNzI1X25FRlB5Zw?oc=5",
+     "data": "2026-12-03"
     }
-   ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   ]
   },
   "Lumiero": {
-   "spotify": 29500,
-   "tiktok": null,
-   "notizie": [
-    {
-     "titolo": "Sanremo 77: 15 nomi su cui convergono tre fonti, da Lumiero a Centomilacarie - Biccy",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QakJNczBVa0lFTU42YmtsZXVWVW83TjNmdXp6cGVoZHg2S1VDVjYtSjRLX0s2XzNFZkk5WGhEQ2llbFY0X0lSbGpoR0ExOTY0d2R3VHdkWVItQnVUbkd2b3ZNMWFWSzRwQ0Yycg?oc=5",
-     "data": "2026-11-29"
-    }
-   ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
-  },
-  "Mariantonietta": {
-   "spotify": 95900,
+   "spotify": 30000,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Lumiero: \"Non viviamo più in un mondo in cui è così semplice sognare il futuro\" - Radio Popolare",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PNlgxTTNQNjVGMFRHdlFIQTVHUk1CWXdrX0R1SGJlT3plNUVEeUlESjBjQTVQTWpPTm9OclJjTkQ5Y1JScmZwdzBhNUF4b2k5a3pfSnRKSkR5TDRqSUF4X19BXzdrYzRNUnpaR1FRQVktcUozdnBJZFNraXY?oc=5",
+     "data": "2026-11-17"
+    },
+    {
+     "titolo": "Sanremo 2027, Lumiero: “Sarebbe un sogno a occhi aperti” - Recensiamo Musica",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTVmNDNBMkxLZXJFdU9zVVZxMjJxUnZpMEV2ZnFyVkNweWEyRE82a3RuOWNWTWN0eE1RanJmZ2dpWXo3enIzRElKeFIxUE9QQjdrcTAwWHVUMFNHc1RMQzlFZWpMa01Rc0ZITXdyeXUyV3RILUcyczIzeS1GbWIwZ3VRakVQRkM0Tnc?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Lumiero: «Ho girato il videoclip nel mio ufficio, un mese dopo mi sono licenziato». La svolta, i fan famosi e il sogno Sanremo - Leggo.it",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkcxN0RjZ05fOXZsNmEwZm4xMEFqejZFVWhJbi16NUhzSHp3SUtqbUV2VTdOT216aWF2X1VURXRkLTkwVDBQRFdIWmxsMUVLSEFPVzJUbXB0QWE4UlFEcHpKVldVdUFnVGYtZ0prODFZR1RjM3g1LUY5YVM0MHdGYXI3anJobWxQLWdpdFVvNWJpQWJTNG1XajN4T3lxaVhFSDJ6TU5BNkIwZVd6eTRhbVpoa0lyX0pwOVhNWHlSZVdEMmQxN2VkS0h0bTZraFM0N2pFYUQtZU42RGtW0gHMAUFVX3lxTFBFQVF2Z29rbk0xbkdoVW9hLVFFYmtrNDEtdzhmSWxqeUJQazhkWkt4VXE3T3BiWmVQek8wU05mdVVpelF1dDlYZlktNlFhOEh2NHZwcDNJYXdfOU43OGJta2V4ZGV5ak9ha1lCckNFelRmeFpEZUJMUHkxUXBNbm5yajNvdHFYbk1jQkJVQWRNUzJwdXJZZWtqZDhJNWRxeWFKamdLU0U3cEp2eE5FY1RVTUxMbldQUnY0ZmhTNVhldTdfcXp5WkdfRFRkbw?oc=5",
+     "data": "2026-10-29"
+    }
+   ]
+  },
+  "Mariantonietta": {
+   "spotify": 96100,
+   "tiktok": null,
+   "notizie": [],
+   "tour": []
   },
   "Nada": {
-   "spotify": 834400,
+   "spotify": 835100,
    "tiktok": null,
    "notizie": [
     {
@@ -856,9 +1409,9 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "NADA, nuovo singolo UN VIAGGIO NUOVO celebra la capacità di reinventarsi - Fattitaliani.it",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYnFjcEhhM1dKejNOMzNNMTdLUEdMZ1Z1Z0FXUjJ3N0JXU0pneU8zQUhaYm9tV1ZnRUh2QzFDQ3FLZ1VsSkpYaUoxZUtINFVYMHV4VldtaDF4bUVJTFlha2VwSFNPTDdjYXpCTDlLX0dMeDBPQXpJNTY3b3NEZnV2SFZR?oc=5",
-     "data": "2026-12-05"
+     "titolo": "PTN da applausi, Colapesce e Nada in forma. Shiva da dimenticare, Scanu persino peggio - Le recensioni - Open",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXZrM2lSZ3k2Z28wenpnVk1vUm5mWU5DUFMtQm5mYWdyUTA4YVczcWRTb2hwZTBRb1VmNVNZTjNaeHluUjY4NmZTNEhkUHlGS0VyNWZxTlJsdjVfSXFGWG9IZi1FbjZ2QTU3eHJIdF9zMVExaFItY2Yzd2dWMEZucG52VTNHY1hqVVk3TTVXZ1JQaEVXVXlIME9PVQ?oc=5",
+     "data": "2026-12-06"
     },
     {
      "titolo": "Sfera Ebbasta si prende ogni cosa, Gianna Nannini travolgente, Nada sfida Sanremo. Le pagelle dei nuovi singoli del 4 dicembre 2026 - Libero",
@@ -871,17 +1424,41 @@
      "data": "2026-12-03"
     },
     {
-     "titolo": "Nada, Un viaggio nuovo è il singolo prodotto da John Parish per LaRec - Spettacolo.eu",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OQjk2SG1IYmtpS0NWdzh5OTVNRWs1SEd0SmR1cVJ6ZVFNZlVDSWJ5T3dNU00wVl9fV01DOG5MaTFlV3JlVWZodllaSnVCd3A5akNSMThaWFpxdGJKR0xhVXNfck1mZw?oc=5",
-     "data": "2026-12-04"
+     "titolo": "PTN da applausi, Colapesce e Nada in forma. Shiva da dimenticare, Scanu persino peggio - Le recensioni - Open",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVRwSkZOX2paNi1tUjU1aHlfTHZ2RGZlbEI2U000RkFieUpNVlZScjdxSnp2Y0lBNDdMeWQ5NUdWNWg5RnJlcWFDU2pHTXdBY3ZUQ1RvRmJhcDhsbHN6ZnZEYV83eHJpd0paRUlkRk1MYVFQOWRId0pDVlh4YU9QLU14TkM1MHFqWGMzT3luaklFMG03U3k0OUhLN0hISlE?oc=5",
+     "data": "2026-12-06"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Fiorello anticipa due nomi di Sanremo 2027, Nada e i The Kolors - Rolling Stone Italia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkw5ei0yeWF3VFRSQ1E2MUNlRDV1TzRpZmpRcHZkcTVUX2Q3VEtuUXpkcjVsMk1IdDVicVVhbE1TTVpGRXZDdFdRaUZLTFhDOXBuSFhSYzgyS1dNT0k0WEk5Mk5jQWV2dm5iZnZ3cWstSlZMNVFZWC1tUklpLURSOU4wMTdlTDZrMlZOUlA0SE5EV2h5a3p3al9PMHkza3JNX2RobEo5SE9zRlQzNGcyNUpyMV9jUF9vZVE?oc=5",
+     "data": "2026-11-14"
+    },
+    {
+     "titolo": "Nada, esce il nuovo singolo inedito \"Un viaggio nuovo\" - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcENUM0tTeENDU2xhbUkzcWJzS2Q4WDc1WTZObmExSzJUUTRIcHNROF9Lb3N6dTVyNlpQWUkyV1JaeG9SRkpRR3FiU2NMNndnVUNEcm01QXBJY0lEZ1lEM1g5bVozbDIza1N4WWZMQnRTd0tnQmp1S01sTnA0NEpGdU5WWFQteF9nNmQycjByTVE?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Un viaggio nuovo - Nada - EarOne",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGxnLXFUd3hkdE1yT0ROalc0X2ZtdnU1R2IwZUt0aEJfQzgxa0ZxOXBwRVNGdjlmQldvR3V5NU0wOXFLMm1zN19yLVM2R3JqZ1NTUk9OQmFRRzlwMHhWNTczcnVqbF9oUlE?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Sfera Ebbasta si prende ogni cosa, Gianna Nannini travolgente, Nada sfida Sanremo. Le pagelle dei nuovi singoli del 4 dicembre 2026 - Libero",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWJFVnQwRXRleWpfMTFscjZQbUpKR0twdlJuWWUxWGltQU9hRVk1SzNYLXhwbzdFMm0yR3VGTXVvM2RSMVFRSUotbTh6c2F3TkpqRmZBVmE3c1U2UlFldGp3OFJzbW54NTlBY2UwdmpBTlMxTTA0WFA4aUhqY2Y5YUUwaWRDN0pqU0E2WkRod0FoTUlPLXczMlVvbWVTd9IBowFBVV95cUxOMFh2RXF3QjdmeTh5YmVFZXJKRWRlaG1od0owWVpMMEZnOVpocjRBQzlYV1VmM3lxXzc5TXFjQk1jZllNZlRmb0laUHNjajVkRFNLMWg5NXVNOGl2dTMtUVVndUVaRUo1bVI2NGZUMWx0NktmdDNFZ3dzanRSbTRxamM1VVNlQk8zVFY0QXZBb2tZMjdwM2lTTzNoVjhSc2htUWww?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Fiorello svela i primi nomi di Sanremo 2027: “Nada e The Kolors sono già sicuri\" - NapoliToday",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZbG9ieFdjb2ZvVTRST08xbzZqMjQ3dmFTRHMwZEdhblhIcWdxcEZLN29nV1FpZ2ZxVVY1Zm1jN0tpOThxNVBzZ0lsbTZxNDBUVzhuRmhsdE1IXzJnei1yMEZPSWIybFdMQmxmMmRYc2FQdTJLX3FSQVRWcjJuMTg?oc=5",
+     "data": "2026-11-13"
+    }
+   ]
   },
   "Pellegrino": {
-   "spotify": 83900,
+   "spotify": 83800,
    "tiktok": null,
    "notizie": [
     {
@@ -895,11 +1472,6 @@
      "data": "2026-12-04"
     },
     {
-     "titolo": "Pellegrino: \"Tutti dobbiamo fare di più, io in primis\" - Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdEgwa0ZxOElzeG5ncUdvWUwtbk0yUnkzX3Z1YXBTZjBDM3dzRTQxSUd3SlBUUlZjVG1JNHp2VU81OTc0LVNkTTN6c1JJaVN6cWNyaXh0T2xyWGo1ZGhUNTJ0NWNRWFhmX0hFMVB2R29pT2k5Ym9WalQ3dnlva2kxdWVOT0lFUUgteHZYR2NtTmE2TUFTZ29BZnNNTmFWLWE5d25nV0dvUHdyakE?oc=5",
-     "data": "2026-11-29"
-    },
-    {
      "titolo": "Nidi artificiali per il falco pellegrino: il Parco San Bartolo corre in aiuto delle ultime coppie - La Rivista della Natura",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xdDFwc3J3MUdLZmZjZmNwaDJMNUd5ZDNpbnF5X19LaGNSNHF0Wk1sMnFOTnhNVVdaTnpaVVhuTy0zX2N5YjVOT0VKb1dMWUVYY0JEUmRHRlNzaGVacS13bTNfcW8yVm9uUXM4S1M3cmZQaHNPVGc?oc=5",
      "data": "2026-12-02"
@@ -908,25 +1480,59 @@
      "titolo": "Finiscono con l'auto nel rio San Pellegrino: quattro feriti in Val di Fassa - RaiNews",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3c5RHhlaXNJaXUya0x0NUlwdWhjMTVMSXNvZkIzOFR5RHYwUDY0eFFmWktjMERPX3hlakZxekRfZTBwamktSWMwTzQxcWZfSHgybmVTblFidzBEYnlmeDF4Q2JDQVVBUHRwZk9pWXJiaG5aQThjSEZRSHFvbEs2N1FnSU9vMk9tbG5kWERxVTBlLWZPaFN4OS1Vd0d0dTRQdVFXY2hnMnBtSEZldGFsbll4SXUtZkQ4RzRUbGZHZ0U5SUZQZENYZk1od3FOZFFXT0tRTEVhVUFkS1paX282aTdmU1duOFRlSlRFdS1iU1JOb0ZtOEdleFN30gH_AUFVX3lxTE5fNC1lclpULTdUQjJuUzJMaHk4UzFWalN4a05Rdi1ISzVPWGJ0OGFLMUVsSkxFSXZ1dkJTVVBBMkY5cWJPS2J6U2ktdVF6ZFNFeW9jMkFEcDNBZ3BqUVZ6M05jaTRfRWRiUC1jeXdnSGhBR05XT2I4V3ZGNzQ5NTlNTUVjODRPVGF4UGRLNkRYLXJEbWZ6SzA4c1pTcWZWMlRYaWIxM3pSWHdOZ1lpWF9KMjM2MFZqSWd4SndjQ3RydjJTdUI3dUFZZUxZYjRFVno3X3hOSWJsaUd6OTBBNWtBeXhIRnNFai0wWHNLUnliREdaZXdnY2M2S2ZEMmZ2TQ?oc=5",
      "data": "2026-12-04"
+    },
+    {
+     "titolo": "S.Pellegrino e Ferrari, ecco la bottiglia in edizione speciale - la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSm9INDM4SS1MUXZfTjNZemZ3UkQtQzcydTVUNnpKUzBfT2UtZDVtQmM0b0VMcC1kVER2eHRnclZKcjI0MWZTR29BNEJPWVpLbWJTMXM2X0lsRlV5eWs3QjJucHRIX1ltdVR4TzkyY0VDNkt2S0xPazNMZGtEcUZFM1gyU1RRV3FYaGxKSFBxcVFKUHJjZE5HVjMwSUVKcjNRSzZGN3hxS2FvbTUyaDlHdXdpWkNEbGdBbVZFYVpwWQ?oc=5",
+     "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "A San Pellegrino concerto per la giornata del volontariato - BergamoNews",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR19iLWZ1eXp1eDZhYlhXM0JiMGZuOG5IdXdhUS1mRjFwNWFGN0x4QVp1VFFZc3d1Rkx5eGVoM2VVa1ZWSzVkLU1CS0FMaU0xb0I5RV80STdkWTF3cUJUUGVSVXZZNHVCUlhYRXpoNkxrXzRjbTNWZHlzN3B6d2k1OWNWNWF1ckQyU0lYWlA5SE9tZkFWUk5vUQ?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Mozart protagonista al Festival Internazionale Cicognini: Ettore Pellegrino in concerto a Francavilla al Mare - Il Giornale di Chieti",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzNwZGl1dGEwaXNkV09xTXhtbjJyNzhqcmNRTzRMOXpXeGFaV0haWnUyejlTT0Q1WGVGbHpKWV9pUzJKMFBudGxXc2ZhbXhLekhmelhhVnFqemMwSjc1dUxMNnp4TFlmSVRycmZ2eU9kSVVneGRvUDRGckRsRWg0Um1jR2VWUXRvSlVRbjY2dXN2cFZJQzhWOGJPTEFySTJ1cnJxTHFrcE9FcUNlN3lhVzRFNXNEV3RDT1NRZTBnTWdRQjdtaFhpQWt5N0xfMWlOQ3dtR0N3VnhlamFJMXZXMA?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Autunno Corale, alla basilica di San Pellegrino Laziosi arriva la Corale Vivaldi - ForlìToday",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2ZVQ2RzT0pka2Z3SHVPeGxfSGFPUmh5amVBQVpwQVpNNzhZQkRCLWV1Q3RSbEp6cVEwMjNVU1hQcExqM0NDLVJUX3Z4eFlwdjFYcUdoNkR5UlBUU3BnS2wycUtISVVva3pMbkRIc1UyVU1KWEJoVHJvT2w2SFZPOGpxaVozRVdnSlZuUmlqZTNJckRxMXlBOE9QcUc0SGdDaDlj?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Ettore Pellegrino e “Il violino di Mozart” al “Festival Internazionale Cicognini” a Francavilla al Mare - ChietiToday",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXBaSXJUay1XdmtUSy1UMVYyWDVHdnRyd2E2YUZENTdSMENUU2o1RVB0Z2RhWm5EREtHblFvYkxxbVBISHk5WFhTdU5xMkN4d0xiMU4tQTNkOW8yZ082RlRvMXB4dkt0dEdrMF9zY2p3V0pyd25qTVVPaUF1cVFnckMzWk1nS3h6XzJ6Y2I0Q0lBbTJjWkZFQmY5ckYtelhiTXIxMDRCV2RKRHRrVkdDUUpQY2U4QU9zN0l3dWtzSkFCTWU2dmRn?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "Andrea Pellegrino/Andrea Vavassori - Vasil Kirkov/Bart Stevens Video correlati: Live Tennis Aggiornamenti - www.eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWFnTmo4V3lCaUJ1SXBSLW9lSmNYSmwtM2RoSGtYR2lodmphcXh2NmV1bkNPNzJaTzg2RWJzWDFuMGJLT2tVR1IwdVFDRVU0aGk2THJ0NzRzTjVpWWhoeEJESWt5TGVkY2p3QVlwVXZxcXpERFg1d0JoSlpVOXlNdVhsbXdZNzh5cDEwbEpqNXZ4SVJkd1Utdk02U2dQUHJYaGdxY3ktUjJ1WkgzUFRldWYzdHZNa2c4NS1Ba0xtTXV2bXEyZ0huNUhkekJUNTQweXFMR3RvNGlLRk0?oc=5",
+     "data": "2026-12-04"
+    }
+   ]
   },
   "Petra": {
-   "spotify": 35200,
+   "spotify": 35000,
    "tiktok": null,
    "notizie": [
     {
-     "titolo": "PETRA MOLINO QUAGLIAÈ PARTNER DI “FATTO A FETTE”,IL NUOVO VODCAST DI GASTRONOMIKA SUL PANETTONE SCRITTO E CONDOTTO DA ANNA PRANDONI - Media Key",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQV9mUVp0bF83NzU1d0NyY3ItZkhkdmVWN3h5UkJmb1FGazlEcmtYak5jUDVxdER3ekFwYXk0ajFfWjN6U3JIY253U3FHcE9sc0dwRjVXRUoxbWtPYTVXZjFWaF9oNlhDTTBoMUczaVNsdkFic2JIY2FNQ0tLQnduczFZRlNBY0FFdmNnXzBudFhwWjVlZ3dWYkZicFF6X21PNTFzYnVNcFNPYmN3RlVLWFFtT3lTd0o4dEg5MXJiaUxsSjRaN0hBbEhrVnZjdklsQzBOX2xWUkQxZzB1X1RWdkNOQzhvQXB0a3c?oc=5",
-     "data": "2026-12-02"
+     "titolo": "Chi si prenderà cura di Petra? Un progetto coinvolge gli abitanti nel restauro della Tomba del Palazzo - Finestre sull'Arte",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMG1qQTE3MTB0b1ZDRkZFSlZOVEljQ3NKS0xqbjE0Q05oVUdKYUhUSHpUcE13M29EOWJETFhnbGxGS010RE1VVzlmUHIxUjFYaldsa3FJYVhaTDhxYVpnaDA0U2FzVkx0bkYxbTVKY1J2cTJSQ01GMEw4NDZJb25RazhJbnRmTjBCWU1SUzI1QVBuY1NWZjdZZ1ZiTzR6WTJ5NUk1M3phX0g2NnhDRV9BNTNqSDVrM2RGYXJyNDBWTjN0S1c4WGRNODM2c2lMdXZETTZOS1NDQTlucWU3?oc=5",
+     "data": "2026-12-01"
     },
     {
      "titolo": "Holding Terra Moretti protagonista alla Prima della Scala 2026 con Bellavista, Petra e Sella & Mosca - Beverfood.com",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT04tUExlRmlKdjl3bE10NHBmU3FieHFjSXpNYlB6T0I3VlpyaVNHX2hfTVRROE56MmhpUloxLW1lcUZvVVlmTUdDalNrVFY4OTZDMC00ckRCS200WkFvU0dZVUdGaXBvXzk4bW1LOUxTNk1wSGJ2S1VGNC00bGxBaG9ndVRYdzcwNGJlT0RsbDB5SV9RVGtiUzNR?oc=5",
      "data": "2026-12-04"
+    },
+    {
+     "titolo": "Bartlett, la mia ispettrice Petra è furiosa e potrebbe farsi suora - ANSA",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN2NpRC0tYTJPQzJRamxHdzZuQ0Y2TWZNN1dySzM1cTEzMHNKX1JhVU1sN2dyVkREdGVnZUxCMGhlV1ZUekNibkdDeGY1UzJmZDAzWlQ0WEdFVE9lRDl4YzFnaEhpcUJXOFZuVEpQTVdPdHpyVUowb0laNU55UFhWREJ1TmRvdVFYdXRDaXlIdkd4M2RFU1dBelo5V0N4VDc5TEM5QVpuRHY3UGprMV80Mlo1b1ZPRDRUNVJQb2dyQXZnVWdQdVFUYVRSeHdwb2kxVzZTNVVaOGhYMVk1QzZqWldzN3pmN2NYTXpkRFhaVU9hQ0F2UmY4WGcxNFF4eThNR2U4NUVfSdIBjAJBVV95cUxQRW50SC00NDY3LVAybUV3eWhxQXQyeVhHb20xYjdPM3FDczFFNFppdmgyc25nRzJlNElkZTJCcEVmX0VaeW55X0JUekNHUFdwV2kzclkwNWNnOGlmdVo1cDZsR0tLcTVTQi1kVkxUMnpHenl0aWtFY1FmWnJZOFYwTkdQU1NHemRJOWdrUUMxeFN0aFVMeDRFdkd0MmlSY1lrOVRiS1VNWW9UUmh6aGtZOEJMZVpTdkxBN1VqdjNVSDhfQ1N6ZFEtM1ZFTGp0Wk1EMGRJNU1Kc2czMkZtMmxfUTJVVUtoa2xxaXRrUm9EN1h2OUtBWERoekVFbGhVXzNrS0dSbXZ0UzR4MUlW?oc=5",
+     "data": "2026-12-05"
     },
     {
      "titolo": "Alicia Giménez-Bartlett: “Manderò Petra in convento in Castiglia dove fa freddo e la gente è più dura” - La Stampa",
@@ -937,35 +1543,61 @@
      "titolo": "Petra Caccamo: la bellezza e la cultura cambieranno il mondo - imgpress",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDFVNXZZdExWdzBmMTQ4UVNkWkZrXzN4RGI0MldoUjE0NFE4LTAyY3NnaDJ2ejdXMURGSGE1MElpdFBnSDhfVWhObU9ZZVBPMGNaeDhhUXpXN29Fa0FNOVdsc0J3MmVBV012YnptZjdyQ3V2bmlPZHczZlhNOTFWQVZLWXVzTU4tZzFxa053UHNUaVNtYVVIX0hiSWU?oc=5",
      "data": "2026-12-05"
-    },
-    {
-     "titolo": "Alicia Giménez-Bartlett: «Petra compie trent'anni, ma ora racconto la sua tragedia (che è anche la mia)» - Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmJIajl5bTF4b0RJeXQtbXY2eEp2QjVYNHFzRlRYcW9hVU5FZnI0ckJjdmhEUll3N3JBeGNuTEljaVVrbmtnV2JtZHpsR2FTWG14aTFEVzhlSUZydnlhS2FQMENlWDQ5WEd3N1lCbi1DVVZOellRb2JibTlQSjRGbmxUU0tjYXc2TE5NMWlMdkN1RnhwX09SeEFfQQ?oc=5",
-     "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Concerto a Petra di Andrea Bocelli per i 30 anni di Romanza - RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGVrM2xWejJpMUVybW5ycS0zT05HRmNib08xb0loLUljRDFHOXFIeHI0dmxmbXhIdE10ZlZuaFJTUFZGdE1fc2pxSnFVSExfelFUZTFpeUdseWhBbGpWT042cFlLWVhFTWNkOW9yRjZNdG5Rcjg1dzcwb3dZWEY3R1FkZVg0MHZxZE8wR211Y253c1hoZDVnRzU2YmFodUNVTFBtUWNiQ3NNYzFhRDhkQjVjRkhKVHPSAbwBQVVfeXFMT2RpYjR6TC01eTl5dlBPc0g5N3M1NGpHNW4wU0YxY3lpWWlETVNmSDVJcVNNeHF4czZVcDVjTTJJWXU0X2k0bGEwWlpUaHVZa25vSzBjWkFHeW5FVDhfOFVnV0xXNnp6ckxCTEhtN3RMZmNOMXp2bjJ6MXlJSU1wX0N0U2JBVGZyN1diMzFnYlZQYndWZjBHUHQtSHI5NFZsVFR1cWNTczE1MUlnUDZDQktnSXdQeDBkR2lvYVE?oc=5",
+     "data": "2026-11-28"
+    },
+    {
+     "titolo": "Petra Marcinko - Madison Keys Video correlati: Live Tennis Aggiornamenti - www.eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbTNiMUIyX3p4S0lpZjVFUURNV2xZbDVhbVhDTVNuZ2FySmtqbzhEcjI4RXB3TXBOOS0zUE4xUUxqZ1ZPcFJudldNVW9QRUIycDVCYi05RHhfR2tGMEFCS2xENG5UQkR3OFo4NlVieWxnTmtYcVkwVUR6WDcyZVgzOVV6bjkwOC1EUUhCUjd6Sjc0ckl4amRTVW9xSWg4QmJCTnVxQXpqcml0NkJhX3c?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Petra Magoni e Finaz a Locri: “Equilibrismi” in jazz · ilreggino.it - Il Reggino",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlZtNWdhS0NaOHVTRks0NUFzaHBRenlqb2NFbF9waFJoLWJ5NlBZUEF5S0lzU1J3S0RRc05LU0syQzdzNUp0dE5NVV9IeUtnYTlHS05TYUNPZXVOZjJpbTQwLUM2VEczTklGeWFTNTd2Y0Jha1pFRDFlVU1qTFFpX2RQVW9feFZTQzJ0cXpzSzNCSFJNcFHSAZsBQVVfeXFMTTh1OW94MlR1bkxXVVowZERpSWRHUkhqWS1vV0VvNGJYUmtXbEJHMkNJRXo4SjVhMDFjQWR5LTNFUHNXa05RWWlHdjBvckdQNElVZ0pSNlo5Z2UzYUNTSVdYNERvcnRFNFlac2YyeHlkTWxOcWYwNHBtZWhscGlRLVhVQy1ZcWptRDlRUmlYSzBQWW9VejJFSm92TFk?oc=5",
+     "data": "2026-11-10"
+    },
+    {
+     "titolo": "Petra Oborilova - Lega Basket Femminile",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Fci1jNm5hOVpSNmlBb19rLWNLRUNUNnZXUjRORXM1THRnVXdCVTc0NHVNTENjQnlQRFpDbVZsWW0yWXIwbzJpM29XMGxUU0x4ZWFKOUpCYTlrdjllMnVaYVVweTdkSVNsZzJOeXBR?oc=5",
+     "data": "2026-11-18"
+    },
+    {
+     "titolo": "LA STORIA DI PETRA MAGONI, “UN’ARTISTA LIBERA DI ESSERE LIBERA” - L'Opinione delle Libertà",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObmV0bGxNVWJzQnoxNDBrdVlDX2Q1QTRPNVFROG1FMVNKVUJ2Rjl1VTNEY0NXVEt0c2x6dTkwclc4N0hVZmM5bnM3MWtQZ3VvS2szeElWVmROZHFoeWgyenNyMWF3WHA3V0k3MFhSMDEzX2gxMm5TZ3JIelg4ZzBCZlZBVW9vc0ZfMldwY1lFSnRJS1g4U19HMDIzNEJOQjhxNHdOTWxkbXcyWXNPYVdBXzdCUEh1blZqZ2VHZ3lqMmgzR0trT3BCT0xMZDc0dDBUM2Nwb3h5eDVfN0NEbzlycnNscy1jQWN3WlNhWG9lX0xlem1uaHBjRjBjZzJ6cFFSODFIMzNUa0tLSi1tZUwxcS1YS21XMHNaVWFCVA?oc=5",
+     "data": "2026-11-04"
+    }
+   ]
   },
   "Primogenito": {
-   "spotify": 80400,
+   "spotify": 81600,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Faccianuvola, Settembre, Primogenito, Mazzariello e Anna and Vulkan in concerto allo Sbagliato - Mentelocale.it",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXgtcjBnQWJrMW94aTZPS0tfcjluYmZwU3ZDYmhzMWthLWdJeE9JbTU5Wjg5Z2VBN2ZaZko1QXMzNTZQWk9raUh6anFwVnhPdG5BcEhsMG5ZclNsNG1QYmJRU1d6RjltMHN2RU5KMDhDekxudVliSU9DOXBRZDVvbTNPNW9jSWdZVTJPYTdSSkFnWVh6clMzeVlPVnAzTE9HYzhpMXNHUGRZWHc?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Ho già le mie battaglie (Primogenito) è il singolo con cui è in gara alla finale di “Sarà Sanremo” - Lacasadelrap.com",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSVduSnJiMDFZdFlBeU1MY0RKRG9Ia0djcHJkWjhKTmJzUW9kaGtqUUtVZmY0dnB0YUl3UEtnUFhJamR2MHFqRmRZREIwUzFOd3M1Q2hRek04R19icjZ4dTZKeFFSdEE5SGdLc0xpdTJDVzdPMTM0VUNmR2ZreC0wVF80OU00dE0xSC1GUUZFdFlDdC04NUR1dC1UVnVBanByZ09lVGUySWhXaF9saS1uT2hsOUg4dlN3aVNvWm1GSlJXYTBIZ3hQczdjazNOOW45?oc=5",
+     "data": "2026-11-27"
+    }
+   ]
   },
   "Satantango": {
    "spotify": 15800,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Scar": {
-   "spotify": 102000,
+   "spotify": 102800,
    "tiktok": null,
    "notizie": [
     {
@@ -989,12 +1621,31 @@
      "data": "2026-12-01"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "SCAR all’Arci Bellezza, tra un giorno d’inverno e una Maledetta Primavera - Rockon.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRQUDVJX2gyY1JFQlhHQk42MVUtVHktYld0OXhpdi1uQ2VMT053RnFLczZ2RzlaWFAwYkVobzFXYjBKVFVMbjlHc2RIRDVkd195Nm8tWklsSDN6RDJIS1BvVHNfVW5QSUpFbkt5a3NfTWhUd3FuLWY2dThWVjlLVjBsNUtPeW1Lem1tN2MwTDcwbWJ5SjFEVERNcDZieXduclRub2FZanQ2MFBL0gGyAUFVX3lxTE1oMGwzQkxYblNXMFRBVl9CV1FQV1R3bDdEVHhnZXlZZ25YWVlfdnQzUHlKQm1KcTJZYWNoWG5OdGtKbXg0dkI0YXlaVVZqbUEzYkxGMk85RERwakNmWUtfcXJOTWprb09RTTJVelVOOEpoZldJWlA2bXVEeXJkSGQ5WjFQM25xek94UkEza3R5WHEyaldsdHpXUnVGVnUzWnpsb2YtZ0oxV2dSSXFtOGh0Y3c?oc=5",
+     "data": "2026-12-01"
+    },
+    {
+     "titolo": "Il punk senza padroni a Quartucciu con Scar/City Festival Vol. 1 - L'Unione Sarda",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMldwRWtPM2EzY19zOTJLamJyZnRUeDJNYTNlR2hsMkltSnk5ZHFPWnFUeUVETU9yd2ZmNG5fRElDOHpmTXZiMVhvaXZLMmJpMXhGV2NnWVVybE5aQnlvQmRLRFo2U3NHUzdhOFRpd1ZmWEpfSHJSYXc4Y2tKUkVBdmRuMnRhcWVUbnZsWWJHQV9VRHZDRmZIb0xXTVNJOVF4N3premlFVkg4b0NKMk1r0gG3AUFVX3lxTFBMUVdGekZyazItckxGcWFOSnhWUktOQTVQWUlzS09wTFc0RlRnM2xFV3EydmZTdU4zX1htdFFWc2h3S3BOUzlkenl5bWdsMGlsUHJrUmhHSmpuSWVTOXEyNmRiX05uUkJzTE1fNUg5dWV0bDc0S3lqTjRlT2JSaHU2blVYanhfcHQ5Uy1sZmFYRTNWZ3ZhX1JrUlJZVFgwU0l6OG9MUlVaaFVWM1BZQUxabDJvTXU0QQ?oc=5",
+     "data": "2026-12-05"
+    },
+    {
+     "titolo": "Tra fotogrammi e cantautorato: la lucida malinconia generazionale di SCAR - The Walk of Fame",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SZnhfYko0c2QwNmFDT09MdlAzd2NpTEZKMFRodEpvX3J0bUVHUHpkZFROQ1pPMExCRC1nM2Y3eGU0SVRtR1JhOTJyV244eHJJMjVuTnMzNkNjLTRXX2Rhbm5hcldvQUdBMDNERW9mZkp4M282?oc=5",
+     "data": "2026-11-26"
+    },
+    {
+     "titolo": "Dal 6 al 28 dicembre | LECCE – CORIGLIANO D’OTRANTO | Italians do it better con Marco Fracasia, Scar, Red Red Flamingo e Pallida Cavtat - PugliaLive",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV010U1NRUHpQSDFwQ3gyMVV3TGVOMU9UMTBHTmpfM09SbFVNNzhFcklSVXc5UWJhMVlwZ2R6Z2lpbkpZcHhpZUZVY1RPUzE4bk5jS2hKVmU4blhLMVVfUDNGY2czbFdqWW1wZ2xwdi1CT3ZPeHhEM1ZTc0pYTFNpbExXUnZfWjRnVDRCLUpTRk1rbGpaSGljYmxmMnJfYkEzU2lxNFp5enJWT3lNSUhMb192VXZWUnJHWFBlVTZObUNWUlNncVAwWHdVVXdYNTV4dmpKUjNxMXlJdUxEY3ZUaVRZWW5RWV9qYkE?oc=5",
+     "data": "2026-12-03"
+    }
+   ]
   },
   "Ugo Borghetti": {
-   "spotify": 158400,
+   "spotify": 161700,
    "tiktok": null,
    "notizie": [
     {
@@ -1003,12 +1654,36 @@
      "data": "2026-12-03"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Bebbo & Friends (Ugo Borghetti feat. Franco126, Ketama126, Pretty Solero, Asp126, Gianni Bismark, Massimo Pericolo, Tredici Pietro, Gionni Gioielli, Zep Dembo, Branca, Simo GG, Mes",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYno0WjZYMjU3SXpLWGF3dUstajBobTQyWmJvcUZsUHpidVF6X0FMVHN5VEVDV0NXcXpmR3Y2LURxX2lSWU00Ym8yZm5meXlQSE9zVUFzVVJVbDN3eXdDSmcyaHl3ekNsNDl4ekpldlpodmhSNEVaVGdaX1RRWW1wMVRodGhaWmcxYVlGTUJQV2Y4TlprMlB1VWhUcWk0Z19Pbk80dDJoMHN0Y09jNGxZc1BwOXowUQ?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Bebbo & Friends: Ugo Borghetti presenta la tracklist del nuovo progetto tra Lovegang126, Massimo Pericolo e Tredici Pietro - Cromosomi",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTFNrZ2NFak5ocXZBZjlzdExoSmpEb2Z5cXVKeVlERGhtcFBaUUU1eEFCNkF0N3ZpSGZFUEtxcEU1WmQzRVNIX21EN2k2d3BOSk1sR3pMRWZWZUhkSmFmb2RsTE4tVXMwbHYwTzBkNlJIU2NVLVBGRzE5TTlHbmEyeDRLdGg3cGFqRnJTLTgzYXIzQk1Va09qOUR4cGNxYVRoVVZ2bWdjVi1oLXJVTDg3SzRYQ0F1NmtXOW9mdm1uby1RaWhIQmI3Z0lxR0F6ZldwblZYLVR5V05odTUwVDNHSi1sSkRMRjZ3S25wNFBFTTR2T1k?oc=5",
+     "data": "2026-11-19"
+    },
+    {
+     "titolo": "Ugo Borghetti torna con Bebbo & Friends: il nuovo album della Lovegang126 - EZ Rome",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXJqQUhzd3NvUHhIYUI0TUZXbk1hQkhiYTJPM3ZaUHVWZjFKTnc3Z1RtYm55b2hsYmRpYlBjMFFmWnotMjJFbmVQSVplMTZhZl80SlVGYm4xZ3lxbnlSM3Fvd0VlQ0ZjVW9RanRsY3FubWpXSUFfQnlEZW9vOFJySV9maHNvM0JpQmpfRGx0VXYwQTFqdF9zYjlKYkVJMkVxSk9JU2RYVjlKNm9ObV9sZjRSSHREQkdlNFlPQjNjVQ?oc=5",
+     "data": "2026-11-18"
+    },
+    {
+     "titolo": "Ugo Borghetti: il rapper romano presenta il suo nuovo album Bebbo & Friends - Il Messaggero",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa1JHREpVbmNPOEtBcHl5NDVEMjhUdjlUazNFbDBBdHJnRkN4UWNsVXdHWURwYTRXaHc5SkJCZWNLamNIb2pvcTlTaEh6cDdYWng5R1ZYNVRjNFVmb1dhWGdYQ3Q4c0hRNFktcEYyRDNNRXJEMVB5TFh4SEF0X3lFM0NhR1pKRDYwR01sYVZGbkpneUJnR3pjb1ZzZEZ6eURQOC12ZkM3REdDenByRmQ0V2hxMHotd9IBsgFBVV95cUxNRkgyYlFUVi0zSUNKWE5yYUNqMWZpTmVXQ3k5dWFHX3dZQUlKa0dtS3d4LWhnaVJTLWxlQ0FoN2dMWWc5c3k1dEc1cDZ3UWFyOGJ4d010NUgzeksyZ1BWNk1YaV9kRHJnbmNxYTVybzIyaUdQVDJwVXg4RU1mZWhwQ1BZZ0VqTE1ib09NM3JKaUdFeDJySy15OTA5WW50TzNRdnVWanh6V213M1pmazBzcF93?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "Ugo Borghetti, Bebbo & Friends: la tracklist con Franco126, Massimo Pericolo e Tredici Pietro - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wcDZqTFdBSGh2X3BISjNkNWw0T0ZMa0Z3TVZCNV9PUENmNVFyNW9heUY5SlU3UzZOVzB2aS1MMHR1S1hrNkxRM1VHVVk1WmYzLTRGWmVsbkFWR3R6YkNhWklreTRzbDJMVVl2YVFkbEZXREJaQnc?oc=5",
+     "data": "2026-11-18"
+    }
+   ]
   },
   "Vins": {
-   "spotify": 120800,
+   "spotify": 122100,
    "tiktok": null,
    "notizie": [
     {
@@ -1017,34 +1692,45 @@
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Barcellona recupera la 40ª Mostra de Vins i Caves de Catalunya dall’11 al 13 dicembre - Demócrata",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0RkaFUtN3AtTTNqODNtb18xakI3cFF5YTYyQnI1ODJkcDVCZnVnY0tWOVZvNXBjX05tSkRPV0hsVjdNVlRLTnQwb01CYV94aGNTenFNTE9TbjRtYUZRaFdKSzQ5WUVINGoxSnRUaXVRLWt1am5fV2oxVVdyZVBITmhkV25BYkZsUUFLMGRGNUZPdXBVNVlXc3BmTnpRMVFIQ0Q4YzNmcDNma0RaaXU1MHN6a0FSbF9TSGZiU0czUERGdXk1cnR5b1RrZGo0UTdTOUxZVTN0ONIB3AFBVV95cUxOSm5NbkpTbHFodHRhMjdwZmN2dzN0b1VQNTdmNTVWSjNDVEJWWE5qRWZyaThJcTUySW5BQkwtT1UwbFc5TVNIcVI4NzhQUkVWNXdzMVFtV3lfMmc0VjJSX0R0RFB1S25Rd2NFZ3h0RThxTUxkNExCM3RRY1FfVDBnajF4eHJxcElKajc2QmtVT3k2NjAtekxMUVhySEJ5SHZjaDBmVVJYYnEyUExzREJvMkliZmt3dXJmSkt2djZMTmozZ2MxaU1XZW9ZeVF2MGMyamllMGwtTjB2eTJz?oc=5",
+     "data": "2026-12-05"
+    }
+   ]
   },
   "Amore Audio": {
    "spotify": 19700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Eva Bloo": {
-   "spotify": 11000,
+   "spotify": 11100,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Eva Bloo il nuovo EP \"INRI\" e il concerto a Milano - Radio Web Italia",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkl6NjlJUWdzOUlHZDh6cm5NOWNZeVNUVnYwNUNBUTBoT1E1aHcyRjY2bXd1d0hsODlkNGE1X05iRVZtUE91TWF2OVpJRXozWWlNVEE5eXRGRXFhdUJwM2x1d0k2M24zMndDZ1J4QmVCUG5ueXpMYnE0aDV2aEVZS2ZIRHpPZw?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Eva Bloo, da Jovanotti a “INRI”: «Mi ha insegnato a non aggiungere nulla alla mia musica. Questo EP è... - Super Guida TV",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzhTaHpqS0REZUJ1a2hrN09oLUFEclc3NXp2SW5pQ1RISHlxc0h4eUJ2U3h1Smlhc2Z3ZjZ1Y3pzWkRSbXhfR3F6VmUzemV1Sl9BMl9TVTBaajNCSzMyOEdfNVF5MHBMSjZxUTJBMXB0bGd3QWVQMjctdlZDbjV5WDBwdjZaSllRZlhSaXBzWklDRFhHU0HSAZsBQVVfeXFMTUxmcE9hRktBQkZ2M3NubG1HczlHT1hCVkxXY3J4cWlOZXJCcUFIdHNlYkdMRVNwbklaa2xUSU9mVHBzUlVKd2JqZVpxZV9aSFlTNllsa1JuX1BrQVpITUczU1NST25aT29hU3lDaU94U3I4R0N6b25EM01WRVJUZ3ZFUmVSN19xR2RrQzNDMTY2YkNpYnMwSDhPTlU?oc=5",
+     "data": "2026-11-21"
+    }
+   ]
   },
   "Materazi Future Club": {
-   "spotify": 27600,
+   "spotify": 26400,
    "tiktok": null,
    "notizie": [
     {
      "titolo": "Materazi Future Club in concerto a Busto Arsizio - il Tacco di Bacco",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qSHRiYVJDSzFvU3JZZXg5bzdKRktIT2tBTWRyb3psTHgzQ09tQ2tfTkRBRmtwZ2FRNXlvejFKTnp6allZRkFUbkxFNU82bUpSUTBwVUFITTA0bHNfVWptY2tOLTU?oc=5",
-     "data": "2026-12-04"
+     "data": "2026-12-01"
     },
     {
      "titolo": "In anteprima il video di \"Zola\" singolo dei Materazi Future Club - Il Sole 24 ORE",
@@ -1052,19 +1738,38 @@
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Materazi Future Club in concerto al Glue Alternative Concept Space di Firenze - Portale Giovani Comune di Firenze",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pRWNZbjFlZ0swOWk5eEVrVWg1WktQWVFELUpUWm5wa3RLMll0VHdpeTFxZm5EVFM5RjFSUkNoVmdiNG04WHVSYkV4V0VoNlVXejNSVDJzRkdZWFRKeXk0UXhRSkRFXzVRYjF1ZjY4cw?oc=5",
+     "data": "2026-11-21"
+    },
+    {
+     "titolo": "I Materazi Future Club in concerto a Firenze 21 novembre 2026 - FirenzeToday",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0hSRllJQ2ZSekJUUkNtS1p4Qy1wZHc1M0Z2TUNjUUVSVmR4WFdpRTRfUU12WWU2LVhQVEV2VFh4eXBDbVgtSTVqMmttaERSSjdVX0cxOFNvUUJodUU3OV81YjZnZ1l0MGlvZG92dlQwMWlaQzhJUnB1NmxQb3JiTE5WZEs3SkZma0l1MDduOA?oc=5",
+     "data": "2026-11-21"
+    },
+    {
+     "titolo": "Materazi Future Club, il calcio incontra il post-punk: al Glue arriva “The Italian Job” - intoscana",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYkw3OThobE1fSWl3NnpqS2NENDVKTlNydUZteDNYQWliUTlURjZlQ3JwVm10MnZybU5mbWxmX01CbmRXdnhBMkJPUHpNQlpVMzNLSDRUcGktdnVaMmx1SEQ3UTZWTUdXWnhwR3p3M29VUE1IbjlDcjJ4cGxBeVBiWlN6dXlsVk9KMW5FYVE5aXRfUHlPRjFacG9RUG5RTEJvX25rbk5JRm52TVpmdzVZQ1ln?oc=5",
+     "data": "2026-11-16"
+    },
+    {
+     "titolo": "Materazi Future Club - The Italian Job - ImpattoSonoro",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2doOHZkM1MxcG9LNHNtSzQzZ3czekNTc1NpUjBVNW51cVRKUDVsNVdwMGNlSVVhaFl2TFdPdGF4TlRtOFBFeVFyRHNMTVBOMk1Tc3d5QS16SjRBSzRySFZ3bkFkTXdhN0xTUlc4ZUp5RWw0WE9zOVJLRzRveGdEWFE0Z2pUMWtMYVdsdUYyREM?oc=5",
+     "data": "2026-11-06"
+    },
+    {
+     "titolo": "Materazi Future Club in concerto a Fontanafredda - PordenoneToday",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzJnYjNwZFdUMTE4Qzh0ZzVjS0xCQ2R6QUh4MXVLY2pOTVJPV2kwUmNGenBrVVczamFCU2hMNF95eHFOTk9QNmpTT3lHZDJta1lRdG1Sc1JBR2FBMmppSXk4NS1oUVZ2UUNnZDdfTTdtc3F6MzI5M19fcEV4ektzenVzZ1UwWkRsaGxtOWU2M21TcFJZSlRKMGYwWm9kei1ScXc1T29CRFk1SzNBVkxaR2h3?oc=5",
+     "data": "2026-11-07"
+    }
+   ]
   },
   "Mundial": {
-   "spotify": 779,
+   "spotify": 762,
    "tiktok": null,
    "notizie": [
-    {
-     "titolo": "Under 15 Elite | Girone B | Savio - Spes Mundial 4-0 - Gazzetta Regionale",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSXMyUTFkT0otcHh3NmFDM084WU1yX2F5ZC1yVU1neVdtbDgzVG5EX0Y4Tk9HaHlDSGJINE4xVE5DZnJTOVhvMHJ5N05hZXY2Y0s2UndrMUgyUnZjLU9UU3BXcjJkMklYa0dTbEp1aVE4N0tvWXFCNDMxVnJtaWRIcjRleENuNklKbXl2LWdSUjVZLXBubjVPVDFHcEVXbFc5S0JBcUxCbkNUSDc1WjkwUWViLUhKZ3cz?oc=5",
-     "data": "2026-11-30"
-    },
     {
      "titolo": "España estuvo eliminada de aquel Mundial durante tres minutos. - OneFootball",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmx3N1VsMGg4U2hXWFVYRFVWOVNmR3ptR3BHOWNvTVpGSEFENmVydWdOdnl2M3gyWWswNGNYVWp6U3RTeDNlWHg3X1FYNjcyWWtwYjFCM2pPaUtpSm9RSXB2RjdyaUpqT25Scm12VnZyTkhHUndib3pfWHhSWEJweUE4WDViYWN3NVJYQTVsdWxNSFlnd3ExWXZCaDRWbTRBMEVROGdB?oc=5",
@@ -1084,14 +1789,33 @@
      "titolo": "Scheda squadra Spes Mundial F.C. - Tuttocampo",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzFZV3dwUkF5U1J2V0wxQk03NktsSUplZFdxeVh1VUtPSnZLTDlrZFhOcmpJWlQ3SkI0XzFYX1hXVnFkUFQ1QURSNm55eEJIdXlUbnlxQ2MtbkljTU9yRjhucW9EQ1ZEcWVFM2xUOXVmV3dTb3pQcUlHejk4OUJ1STFmdEVPNk11RVVLalo5bmxiRW5OdW5kTQ?oc=5",
      "data": "2026-12-03"
+    },
+    {
+     "titolo": "Tabellino partita Academy Mundial F.C. vs S. Francesca Cabrini '98 - Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjJnMzJQVlRlWHdaWlRudXZMa0M1VE5DVnNCcW9pUVAzZ2dGR3h0QXEzX1lBTVR6VG40LXlXSEREcUEwT21FNHduN2JPcmdSYUI0SnlyRDRaUUlCRjFpNkJsQTlXVmdpYVo2cnpzRHp3cHNhd0gwYWNmeDlLY0dwclU3MHg0Y1lXMFd3dk5IMXRyck9QWm5jdnZENkYydU9uVkNSSXc3SDdrb2ktb1lBYlMzaUFwOG1FWXduNmVSX284cVd2OW4yTV8zdw?oc=5",
+     "data": "2026-12-04"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Mundial, il richiamo del Sud conquista Milano - Il Messaggero",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTEJWa3VnWEtHM1F2cE4zRDFuVUpYdzBpS3EyaV93M01aRzJ4TjhNLV9zYzhSOTNtMUxKZ2NMNm1VWTFvNmtPZGJ5cTdqMDJFck5FaFdMalBiN0k0MkR1dHNXTkp0NHRseVM3cFU4bmkzUWpBdDdGODljeGpkeklqVEwyMHRwVUd1MWx0Y2M3RlpDSnhnSGgyS1NSYXXSAZgBQVVfeXFMT0l1dk9BclowWFpQZDZVYnB0UlZjVTVfakRJeTNaVDl6b1h1bllJUWxPWXk1YnM2c2ZaT1pCa1hEakREclk2bkg5V0ttYXFGRU9rMVl6YlpNWGM5dU9PMFVPMDdydU92RHl3TTc5Y29wR2tDdnVIOHNETnJUbldYVk4yX21oZnZBejFrLWVzTENLN1hUU0ZvN3k?oc=5",
+     "data": "2026-11-06"
+    },
+    {
+     "titolo": "Antonelli per la Fiesta Mundial, Verstappen a caccia del 4° acuto: il GP del Messico in 1' - Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUVZMWHowWWdYeWtibTBJZnBtSklQSTg2NkxYbFcxOGRUREM2RzVrTEtza24xNHJfNlRuanBMekdWcm14RmJtNjU2Ui1KdnpVVzdNRURONXZRblItWUEwQWJyd0FmUXJxMTY0bVZhMHNIM1g3QW1ubnRQQkxZc0ktTXQ3dTFmVXlJYjY5QWNRamxPWW1SSXZYUHhUUnQwQWo5SXFZUzV3X2hremgta3hNM3hWZFA5ajltRTI2a0h1dy04VGJQT0JmQzRuTW90b0hPa0FmUzlCM2JMT1VlYkE2OF9uZnVocUlKdDRLekF5NF9MT2JNT3lScWZTaDY3RlVPQ1RGdlNTeHAtcVJQckl0ZkV0NDhHX204WUpobE91cXh5UEc5MnliRTV0OHlyRnBBMFRydURCMHRyWHlw?oc=5",
+     "data": "2026-10-28"
+    },
+    {
+     "titolo": "Scheda squadra Spes Mundial F.C. - Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnBWcnEydkc0QmZ0WDlaLTFfcGhSUzNDRFVPUUtvNWQ4ZE1XNWdpa0RQZVZ2UkM4TnJNMlJRSnhhSlc5VDRWemVjWjhOblE0YjBMWVdvWUhVRWJtTDlscUxUSkp2S2pBVzk4cXN6Z1hJLWlpa2NYSkdPMXIxbmJaWmd5Q0dES2xteVBITHRmLVpaaS1TcjV0bFBlZ3d0aXVqc0hZTzBHY2FwOG8?oc=5",
+     "data": "2026-12-02"
+    }
+   ]
   },
   "Ninos du Brasil": {
-   "spotify": 20400,
+   "spotify": 23400,
    "tiktok": null,
    "notizie": [
     {
@@ -1105,19 +1829,28 @@
      "data": "2026-12-03"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Ninos Du Brasil, il duo di Nico Vascellari e Nicolò Fortuni porta nella musica il mondo sotterraneo dei funghi - insideart",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQzdta2NmZUc0RFV0c2hGbTA3ckpzVGlidElUclFiNThtNVktQXRMNjFEWlJndVE2bGZ2bzl6MmxfeC1iUFpLMlA3SEpKdUJ5TzZTMWRBMjVBaUl4aVlPaXJpVTZTSXE4Y3JWckl3eFdpMThFV0gwZ3d6d1NydE1iSEd0MkdUWThkOWhZOWw4TTI4SXdjN1psMjZPeWJzMEltMElaeXRCZE55d2VhRW1sV2hzcVVBVHdyT1NKS3BUOW1IMHhFQjVlc2JHOURTZEhHR09EbE1uZ3Z3dw?oc=5",
+     "data": "2026-11-11"
+    },
+    {
+     "titolo": "Ninos Du Brasil e Nico Vascellari: il nuovo album fa risuonare la rete sotterranea dei funghi - Exibart",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnRfS0dtZVJyQ1hzQ1B6X0ZvVTNERHBPbHlHaVF4b0l1RFgwMDVnMTdvb3BTN1lvazJjUllBM1BERXZ6N2M1RE44V0VhWGJOcV9adXFtYkFUdnVOc1pLbGxRcEhHemFCQUxVRTUxMktmWWxaaGFFVUdLSFdEdXU2cUc3UnlSVUt5NW5TV0hOSVRhRy1zTWdnRTZOZ9IBoAFBVV95cUxOUUtva3NCUW1XQWlUMi1mTTVxb0tGYlJfb2hzaWdmaE5UbHhNZ2U4cGVsVUMxRXNhN2lwblQ0cm90SlFXRy16dTItdU1fVnN6cWJnUzFGTzJPNjRuNFhFdUdlX2UwMmhyNi1ic3R3V0UtNHhlSWpBTGxHRjR0Z08td3RFUnFWNWlmSzRkdS1DaHk4bmE1SW1SS0ZsNGdaREct?oc=5",
+     "data": "2026-11-09"
+    },
+    {
+     "titolo": "NINOS DU BRASIL: \"Ordem Micelial\" recensione - Rockit",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRnBBMUNuRFVoYnJpRnM0YUc5V2VFUmRDWHptUDhkZmtPVlk1VnU1YzVJNVZXblcydG1rZFNUZzFJSkp1TkZmb1ROZmNCcFkyclhITmd3bkQ1Q21YTk4yM1JMMEJhaFYtTGVsUElPbE41MTgyZUE?oc=5",
+     "data": "2026-12-03"
+    }
+   ]
   },
   "Rip": {
-   "spotify": 25300,
+   "spotify": 24900,
    "tiktok": null,
    "notizie": [
-    {
-     "titolo": "Citroen Ami Rip Curl: la serie speciale urbana in stile surf - Motor1.com Italia",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YQUZJYjNwS0t3TFFhOHkyMGFPVGRWaFotSWJoRXFjRTVlZFdXQ1hLdlR5ZEpPSnpVNGZuTGNOVjhIOVBMek5jZzBaVDh0SHJLUmRYRnJxajNaWXA5T0JiX2JLUUJGc3AzakM2RA?oc=5",
-     "data": "2026-12-05"
-    },
     {
      "titolo": "RIP: fuori \"Un giorno qualunque\", il nuovo progetto tra ambient, elettronica e cantautorato - Fourzine",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHpycWVWZHVpeU4zcTlET0NVT2pHNEllSm9feEkzLUlhQXVPbmVOajl0RzFpMFV1QjBkOVRsOTBCaUJuTE5jSEdKbVpUdkJ5LWRVa1JWcW5tcjZ6bTUyUkVyLVRzRjJxTXRHQVVGbV9RZ2txNVpCUVRZeDVYTlpxSUJzdHgzYTMwUkhBV2ZSNW5MVWhVTFI2YVF6YWlPa2FLQjk0OEFKN01DNHFuUm1DRlpuTEw4ZGMzZWUtWGhVVQ?oc=5",
@@ -1132,33 +1865,50 @@
      "titolo": "National Lampoon Sets One-Night, Live Anniversary Arena Show With Bill Murray, Chevy Chase and Rip Micheals (Exclusive) - IMDb",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYkJZRlBBY3NrcHlwNjRDdmxwNjhUaTBZWW15SGgzWWZ5UkJ0QlFSajNTQkN1bW52ZDNxaXdqdmhuUmJ0OHpHbFo3cGc4ZnByUVNaTG53dTJ4Y05pTXVIUHJOZ3JUSlNoaVE?oc=5",
      "data": "2026-12-03"
-    },
-    {
-     "titolo": "Scheda Ripaltese - Allievi Regionali U17 Girone C Lombardia - Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS19FelkteDhkMnlXc0VZclNPTnJMdTF2dXp3b0hQMERtTU1BVnZZUm1kdm1sNGptSU4xUTlubFBLZl9xWURkQzZkak9kXzRneC1HcTZ3TWJ6aDNOWVJpRTNqRG93X0E5ZG13SnVCZGQ2UVUwa3Rxc1NtVkN3eWZFRG5vdDQ5NUVreGpQSTBLZEdEOXBTUFNfWjB3eHg?oc=5",
-     "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "RIP Alex - Hellas Live",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HMGVFellqQlpab1BxVk1MVnI3d1ItcngyM19UalBITmhrSzBqMDZhQUd4SnYxd2ZURUhVTjZfTnJiQ1R0eVR3bUtTZUJ2SFZE?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Rip resta in piedi - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFFIQ1JuYXVYOHJ0eEhUOUZCN2tMU0dlMTBVUk5FS2VuM3NJTU1LbVZwUWFUMHhnMGl6VlpGUnhZNVRGeV91WHhxaWo1czJCX2pOR3doV0FjdnB4RXlPMVJzdFZBZVJpbzV0Y1dQWmZRdTJvWXBTTnozUWdyUWp1UnNZbXNjNHVVS3RLdXJfSDJsbHgxckNnTVQzY2Z0QVJtemt3?oc=5",
+     "data": "2026-10-27"
+    },
+    {
+     "titolo": "I Rip Magic e il caos come gioco - Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2ZXBuZkNfaWhfNkhIX1hzUWxCeWNsbzhmTWt1bWdGZGVkdi1TeTVzWnAwZDMtdEl5SWVpc2IwYmkzRGdMRTRyNFZVSlBiOVdldVU3eWxOSE1KTy01UkpvdGNsUXhYamFLdDdTN0RPUkY4MUk0alhaejJ3?oc=5",
+     "data": "2026-11-11"
+    },
+    {
+     "titolo": "RIP: fuori \"Un giorno qualunque\", il nuovo progetto tra ambient, elettronica e cantautorato - Fourzine",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHpycWVWZHVpeU4zcTlET0NVT2pHNEllSm9feEkzLUlhQXVPbmVOajl0RzFpMFV1QjBkOVRsOTBCaUJuTE5jSEdKbVpUdkJ5LWRVa1JWcW5tcjZ6bTUyUkVyLVRzRjJxTXRHQVVGbV9RZ2txNVpCUVRZeDVYTlpxSUJzdHgzYTMwUkhBV2ZSNW5MVWhVTFI2YVF6YWlPa2FLQjk0OEFKN01DNHFuUm1DRlpuTEw4ZGMzZWUtWGhVVQ?oc=5",
+     "data": "2026-12-03"
+    },
+    {
+     "titolo": "R.I.P. Patrick Stewart e le altre notizie della settimana | Effetto Botte - i400Calci",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdF91NEtrVUY0akxSMzBzTmM5WUpWOEJDak91NWNVZk9RR25tQWQxSUp1LXNGVGlGWnpXcThER2ZDbjhKYzFPVXVqVFZBS2dzdnFXc2hSc2laeno0clozM2Z1VWVCbjJDYlN4MzFmb1RyY19KaXFKRGNDLVdiYlk4aHVESEZlanVUSnFuSGN6b2FWakdNVjJQYUxIaEJpdlZab2t3UkFJeC0?oc=5",
+     "data": "2026-11-03"
+    }
+   ]
   },
   "Ummarell": {
-   "spotify": 25800,
+   "spotify": 25700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Zoe": {
-   "spotify": 11300,
+   "spotify": 11200,
    "tiktok": null,
    "notizie": [
     {
-     "titolo": "I dolci auguri di papà Lenny Kravitz alla figlia Zoe, per il suo compleanno - R101",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHM1T0pYOFBQTnNnZkpSVGpCb2xPWWZpQ1dvbXJoMmFnemNnV1gtRHo0RUpWTmlubkYxRE9DbjZ5R2ZnQlpOUEQ1cnZkVmJjNEhNN0RnUmFZWFR2MlBBcDBCWXhuSW9Oc1k0V0lLcHhRR3VtSFdGRngxNEk2V05GTjgzR3ItWXBuTVJiN0JQdU9SWHFhVkNZQmVJbEozMENrS0lSOXF4UzVNMlNlQ2FuaEwyVFBmWTYwY09BTtIBxAFBVV95cUxNZFY1YmoyYXJlTmxKSTVVTDJaZFByRVRVWURjTmlJTTNfdGs2ZGlHekJpMERsRzZ0eFcxSWlRZkktSUNHVy1GVUwzTVhxNWJyNjRWbHQzUFo4VTQzclJ4eElUT1RnQkZ5cU1OYWNBUzNTUFlramhCTzAxV1ZSeHRGNkR2MmRjRVJ3eFFvT2loc1IwYTdtQkUtWGNNc2xyTGZDMEhmQkJCSlN6ZWlhQW5QRUgtTDJJcFlsR09zd2NxbTFSMDk5?oc=5",
-     "data": "2026-12-01"
+     "titolo": "Femminicidio Zoe Trinchero, Alex Manna e l'ipotesi di favoreggiamento per gli amici che lo avrebbero aiutato - Virgilio",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSjd0NG5mTDQwd29OTFlocEx4VlJxV2R1bmpFa1lERkRlTDJkLTZIYWZXaGdkR2oyLUJYNTRmNW1YZnVRN2pLNFE0dldwUk9PYVJRZnVJMDNZakV2dzRrSUpwZUZ0U215M2ZMUktNdjEzVWc5VDJIaEE5UHZhSGhJZUtTSVlYVDdBanY4N3RSQ0RVRG50Nk16SXJxaTZmQllPOFdLcTU5Y2FIbUZiWWlJcXJwa2pjd2dhZ3Z6LTE4TWFXX2J3cWx5SnJMZTV1SE5qTlFqZF81cjYzY3pnUGhEVtIB5gFBVV95cUxPTFVFTG9pa0xKWDdGMlFzZzZ0dkJhbE85RDNFcDdObVB1UG9pZTJYYkNSclVRREo2TDVqU0dsMUFfTVhLcHllSTNJeEZSM0FIU0o1dF82QVVYYzVOajUxdzVMdDVBa2Y3MmF1VWFndFZrckNsUlNYUUJQVWtLZjNMbVltYWNZRmJVSWpzTXdGNE14STF6UTRUUUcyQndmZmtiSkplN0RmMjlnblF6MXVqd2xBOUN1b1NVY25OS1lyLWpESzU2ckx2eTl0NWFFdVJJY3Vxbmd5SFVvYWYzWVo4VzRselN6QQ?oc=5",
+     "data": "2026-12-02"
     },
     {
      "titolo": "Zum estende alle famiglie l’assistente IA Zoe, con funzioni di gestione degli spostamenti scolastici - Unite.AI",
@@ -1166,9 +1916,9 @@
      "data": "2026-12-03"
     },
     {
-     "titolo": "Laboratori teatrali Zoe, nuova stagione tra arte e comunità - Foligno Oggi",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUdfZ2tvbWFGOG9LYl8zTWpiSnRMQXozV0RTQjhGSVhKVGZlOFVZS0k2QjhHVlUyMDZocFk5akFGcGNjLUwzX1lxNFUtd2pMYVNzMGZrdkxQcFpYdmwxRWJFMjZ4dkxwdGF1d0ZyUG5DZ2FsTlJoYVN4QmJLM3hvaGdCZlF4REp6Vm9qRXNCeDVqZ0JIamJr?oc=5",
-     "data": "2026-11-30"
+     "titolo": "I dolci auguri di papà Lenny Kravitz alla figlia Zoe, per il suo compleanno - R101",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHM1T0pYOFBQTnNnZkpSVGpCb2xPWWZpQ1dvbXJoMmFnemNnV1gtRHo0RUpWTmlubkYxRE9DbjZ5R2ZnQlpOUEQ1cnZkVmJjNEhNN0RnUmFZWFR2MlBBcDBCWXhuSW9Oc1k0V0lLcHhRR3VtSFdGRngxNEk2V05GTjgzR3ItWXBuTVJiN0JQdU9SWHFhVkNZQmVJbEozMENrS0lSOXF4UzVNMlNlQ2FuaEwyVFBmWTYwY09BTtIBxAFBVV95cUxNZFY1YmoyYXJlTmxKSTVVTDJaZFByRVRVWURjTmlJTTNfdGs2ZGlHekJpMERsRzZ0eFcxSWlRZkktSUNHVy1GVUwzTVhxNWJyNjRWbHQzUFo4VTQzclJ4eElUT1RnQkZ5cU1OYWNBUzNTUFlramhCTzAxV1ZSeHRGNkR2MmRjRVJ3eFFvT2loc1IwYTdtQkUtWGNNc2xyTGZDMEhmQkJCSlN6ZWlhQW5QRUgtTDJJcFlsR09zd2NxbTFSMDk5?oc=5",
+     "data": "2026-12-01"
     },
     {
      "titolo": "Zoe Saldana Through the Years - IMDb",
@@ -1181,44 +1931,86 @@
      "data": "2026-12-05"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Il disco di Zoe scalfisce anche i cuori automa - Le Rane",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wc2p1eTZ1MnlYNkVWandBMkpQZ3FPcmtNem13Nmg5Nlh0M3VsNnRudlBkdks2OXJ2QzVTWVR5MmZvR2J2Q0ZrZWhKVkRpaU1kMzdxbmtscDRCN1AyNGtZWTBkZlpvSWJLOVAtLVM2aHVjVzVGWnc?oc=5",
+     "data": "2026-11-12"
+    },
+    {
+     "titolo": "ZOE! Diffusione Notturna: dal punk romano al post-punk e alla new wave - Punkadeka",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEpMYlNhbHFTU29jUEtaOG5CenZXUENOa2dnTmJYV2Vyd2t2NU9ocnR3bXJBX0lycXpJemhjTWI0RWNtQjFlYTFFUnJvSDVJZHJxNGRVVWREbWVRV01HX0hvNzY1dnlWQUhYUDYzNVMyWmlyMXVUaThESHBNRjNOTkNldXlNdFdDcTl1dWo1Y0F2NXk5YlpPdDh3?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "L’arpa di Zoé Buyck a Cuneo - La Fedeltà",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2xlZVJMM3N5Z2oxamlHYVd6ZG13bWcwaUxjSmRTbEdGQ1VPbkc2Q2p1X3B3OFFhNDNIcUxWNkNmQnl2cGpGUUZzMVp4NmhNMC0zV0pycWhjeEZNaTFxWGFRc0NJUmczaVc0ck5xOE44U0ZNRXlONWY3RVMzTVlsSUxxUTVLSnItSkY5b0hia3p2TzFOUEE?oc=5",
+     "data": "2026-10-24"
+    },
+    {
+     "titolo": "Pattinaggio: Zoe Mosca Barberis in Islanda, a Pinerolo successo di Camilla Agostino e podi per Matilda Di Pierro e Ludovica Vigna - La Vallée Notizie",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTHp6SmRsQzJLWEpmV1pGVjJWRmE5NGNIRE1CY2lGT3laa01xa0NfaTEyMHRPQTBaT2J1cEgzaFF5V1VqUGU2bkJpSEJ2d21hdkJ3czhMcjFlT0hJVklhMlg2SWo4TlpaVEdDWUNrdVJOUDV0eVo5ZVFYVUFXX1Roa1dFdU5zZGE2LURJdkVNVURubThBRnF4NHZIekhBV2ZOZm43UFBlTWNvTHVYdUtOUk51S2FuUXo5a2ZYM1V6UzN3dmZabGt1VWRKc2Zjc1VhTlFJZXM5akJKRDZKenA3R09YcGdsX2MySmlfWUowMFU4WTRrY2lZNw?oc=5",
+     "data": "2026-11-04"
+    },
+    {
+     "titolo": "Tre secoli di musica sulle corde dell'arpa: a Cuneo la giovane virtuosa francese Zoé Buyck - Cuneocronaca.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDVFNVZtQmpncEVlaWhBdFBqekJNTklVc3ZpLVFWNG5nTDVzUXdBXzJzMm9weFFZT0IxaDFtX2Q3bUFpUEtBT3p0RzFkbVVtaG9xbkpfV2FvSXlLWlphRi05Q3RyaTdXY2J4Y2dlZ0VieGJOOFZmWDVuaWF4aXl4c2I4UElRN1pCR2lWOGZTYkxfeGdSZjFfTnVraWJEV3Y5VmhuTER0MWV4TGRIbDlMV3c3NGdEOFhsNUIxUm9n?oc=5",
+     "data": "2026-10-27"
+    }
+   ]
   },
   "Bruno Belissimo": {
-   "spotify": 21100,
+   "spotify": 21200,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Ceri Wax": {
    "spotify": 63300,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Clap! Clap!": {
-   "spotify": 56300,
+   "spotify": 55300,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "JazzMi2026 – CCCC Chiara Civello e Clap! Clap! al Volvo Studio - vivimilano.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVhSOHBUZkZ1VllnX09UcXVUQ2gtZUVJUUtxTklNanlEaXdTdzROOEpoa05Cd08tcVljb0I4WFJGMXcxVEVuS3ItY3RRQnhvaXVLR0RzNWt2c2FkSzk3N2U4QXRlcXIyQmVSeHlsSkFzWGk2TFlDZ2pCYU1wYi03U3F2NlZsZGtzTjB1dGdZSUJObkF1Ty1zU08yVEhIZzUwWW9UT3FFRzlCTTZ1WF9telh3?oc=5",
+     "data": "2026-11-05"
+    },
+    {
+     "titolo": "Chiara Civello e Clap! Clap! - culture.roma.it",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha3BtZ202d0NyZ3A4Vl9jQkViQVQtYUFvY3BPeUt0NnhoSzM0RzU5dXV3UXZTTF9fazFfdjlpTWNROWVBNnhERzdmZmZDQ2RxSEhPd0J4RUozRmpzem5wemZBYW5iSERwMHlOS2tIdFp1Zw?oc=5",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "In “CCCC” Chiara Civello e Clap! Clap! trasformano le macerie dei sogni in un disco da ballare - Il Foglio",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQkFpampyUmk4RjFERXFsalEtT3BSOUItTFVxM1ZQX2xtS2QyWW5JMUVOSklUX2djVnpEajRNUDJQSEpheUp4V21iQmNDS24wS3N0VEp4VkNvNHpVWERxYnU3OW9LSWVSTUtwTDQ4NFM0MDNQS0hIdndDckk3YWw0N3VJOHdyQjNfYW54Qy1xNjRYSklSdTlWRjRNNHJWdi1zQ21QTE1waWZsM3RSY1dVd0tIMVd1blFSdFFPYjg2dGhMLUhfX0p3aUplbm5JX1ZpejVUeno1U0w3aWVlUUdZ?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Clap! Clap! - Chiara Civello - CCCC: Il duo cosmopolita :: Le Recensioni di OndaRock - OndaRock",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hWnFHeFlSdnZpSDhOOHRmT09lb1NRSlVRSGxuQTVfSlVNTW5mS3AtWDA0UXhIeFFKeTZBTV9WWnpROW41MkM4djEwOVRRbXRvWmI5ZDl2VVJXTnNmYUR3TDJMb1MxZmNkT0pCbGNhZk9zQUJOYmcxN3FR?oc=5",
+     "data": "2026-11-15"
+    },
+    {
+     "titolo": "Bari | Tutta la Rossani – Radiodervish, Clap! Clap! e Holy Tongue - il Tacco di Bacco",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LTTE0UjhzU1ktMlNWY3VjSTI0MWQwUDRMS085Nk5Gam84azlkZkI4TElCSnlKYWltSkJmRHpGNjdBU1FsUjA5YXJmQXU1LVFQN2NvYm1vSnVTZlYzM29GeQ?oc=5",
+     "data": "2026-11-14"
+    }
+   ]
   },
   "Crookers": {
    "spotify": 2900000,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Emmanuelle": {
-   "spotify": 132200,
+   "spotify": 132100,
    "tiktok": null,
    "notizie": [
     {
@@ -1237,22 +2029,40 @@
      "data": "2026-12-02"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Party Milano Music Week alla Fabbrica del Vapore con Emmanuelle e Bárbara Boeing - myMilano",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGVxck85cHZ4R2h3WEQwWkJUVkI3bjlsaFc5MEtTZWhJak1BWWdEZzNGQnpJLWRVazd6MVoyWmpxUzMybWY0VldFWkNkVTJuRU1RUVpXVVhuTXFSNExxZnU2Ui1oaTBpV01yVXg2V0RCLVlfUVZncGo3MDhNclFBQm9ka2NSYkpEQmh2RVFpdlRxc29pOUtyMmVXRXdMekkzQzBkbjhaMGpzR05pZlZMdDNXUkV1d1V0LTlBNkl6b2paT0Vv?oc=5",
+     "data": "2026-11-13"
+    },
+    {
+     "titolo": "Milano Music Week, il 21 novembre incontri con Max Pezzali, Zero Calcare e Gianna Nannini, dj set di Le Cannibale con Emmanuelle e Barbara Boeing - SassiLive",
+     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZUJWNi1LQnFvWVlHbkZjWk05VDF4QzdCOHJnQkMyV2g1ZWVLckZoQlMxRGhDSUxfTTFONW12aFg4TFFZcV9LS010dVFjbUxlS1hDRUJNaV9hbUVuTXpjamd1bXY3OTNXYTVHeHo1d2NnQldmcy1sRG9oYW10VUxCN2hBeUFFLXRZOVZ3dEVPZ1N4XzdzMjBpVDZCN2lvOV93VUhNSk1EY1BRQ2VncnZGYzlDUTBsZnowbzV4eWF6eGtPSU9tZVBjOE1DQVFSY3FIVnh5MF8zN2pkd2dmNkIzLXRWV2hGNy1mMXdqOTJ0UnJzenVmajNSaV9jMG5KVDJlUU9UUGgwanJWV2FqYUhCUXdvanNUM3ppQzR3bUVjLXdYTmFHQ0F5el93bFBWRmpuM3ZnMHBibHVnaTBQcnc?oc=5",
+     "data": "2026-11-20"
+    }
+   ]
   },
   "Godblesscomputers": {
-   "spotify": 240100,
+   "spotify": 237500,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Godblesscomputers, Nico Arezzo e Dumbo Gets Mad: tre appuntamenti reggiani per Festival SUNER - Stampa Reggiana",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1Q3X3hVdW5xUUxRSllPemZ4ZTg3clNtTElybWE4YkJhMktNcEQwZDYtdzU4djY3dFlmclR6ejdVYTBfQ0J2RnNIOW1Uc1JETGFpNWtaVVY0NkZDU2ZmVHlMcXNhM19wZ1d3a2Z2MjV1SHhJem5hWXRXaFM5Rlg3TkpiLVhkd1J6c3Z0aUZwOWpHVllMUFlwcHotQ2UxclUycVBVZVlxVENxZmZqSi1KN1ltM0ZJR0JYSUNwc0luNjl2OHpuM1daSHRHbjdtUQ?oc=5",
+     "data": "2026-11-06"
+    }
+   ]
   },
   "Indian Wells": {
-   "spotify": 108300,
+   "spotify": 107200,
    "tiktok": null,
    "notizie": [
+    {
+     "titolo": "Prove generali di matrimonio sul campo di Indian Wells per Aryna Sabalenka e Georgios Frangulis - Virgilio",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUhOSmFTQkZDUjRhSGZEeVdySDM0RnZ5bHpNNk9rTF9BT3djUXBzVEgtRERrdEN3TUExaW5pd0kwUlFDSWluR3p5dWdXSGRrYXhxUVJURTBIOWtHUDk5bjN6S080WXVjc2xtamYwazJKWThpdzNlRWZKRGNNamozbkpjdnZoeHdFX2RYVWx0aVFrMVlvNncyOTdqUjgtVXJlcEZBZklMY3pQcHUzajk40gG2AUFVX3lxTE81TmV1N1FsR0RaOFU1ZGVMcnVsS0k3N2RMLWlnNEZ4YmVLdTdiY2dMQ0VJdzJXVFprbF9QeFdibW5EcGdOQ0ZkR29za3FfOThneUk1VU1kcUJia1JVZDhzX3drMHdMWFVvZXpYQWJPVXZ4YU5TdUpkNW8yck1IY01IWS1YVTVfYVpqbTBlQTlNcHJ2SEFQcXo2VEhid2l5LWNaYU5TNGRRaGd1VktjTXc2aW1FTEF3?oc=5",
+     "data": "2026-12-03"
+    },
     {
      "titolo": "Sintesi - Andreeva - Svitolina - FAGE WTA Finals Indian Wells Singolare Femminile | Corriere della Sera - Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWU9pbDc2bVJJR2JCUkFXWktmYXl4VmFqc3hocTdpWEVnMXRHbEZxLXdNWDF3VXFRMlBpN2pWWjZPaXZrbnp3dlY1bldUcDlzM2VpZ1M0WEdaY2VoV1hDUHlXNDJPRmstWVdqOXU3SzJJV3V6QXAydkV5UlpSWkpZelZEc0pRVHNZanNTOWxydnFTYWd2eWpfaFM1bEJ4RUk5dmxLYldfV3k1TGwyYkxBLVNZUmpNaTFDS0FYNDhYdFEtNHZmMVdr?oc=5",
@@ -1272,19 +2082,23 @@
      "titolo": "Sabalenka - Andreeva - FAGE WTA Finals Indian Wells Singolare Femminile - Risultati | Corriere della Sera - Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSmdyR3VQVklVZjNrNmFHWS1Sd2I5d3hGQ2IzLXhIeVF3Z1dMTndsMGxJZWRWY2dFalZEYlBtbmF0OVphV05wXzdidGtzNEhSb0QxbHJ4OVZESXlHQmU3cUpobVJObHBLcm82V3I2bWtEUVM3OXp4cDFvWFVRV2ttNFVJcUVOaUt3M1cxQVpSeTVQbmFBdHBpbjlhaTNuOVFXdE9jNGE1OVpTeUVlSmc4c3BhRW83cEFGTTdYZA?oc=5",
      "data": "2026-12-04"
-    },
-    {
-     "titolo": "Siniakova - Bucsa - FAGE WTA Finals Indian Wells Doppio Femminile - Preview | Corriere della Sera - Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWt1TW1aZER6ZnU2Vkpqc1Q1Rlk4NWZwOGpaX3lyZ0lzU0RtTnRWSlFKcjhOYmk2WVotYjVObjFHdDBnNjVmeEY2eTRQU3M3OEliZXRRaFVPQU5qckZNQWtzTmduWUVmbXhWOGZkWjNhUUVNSWk0aEJiTlRQU0I3TlpaVVcwM2laWTF6ZkFlVlpCcUZmaU8zLVNPQmdKbTZQR01sV19vZXdVTHh5QzNsX2Z0b1Q?oc=5",
-     "data": "2026-12-06"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Wta Finals 2026 in tv e streaming: dove vedere le partite del torneo a Indian Wells - Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWhkeGM2YWl4UGJvUXdxUklSTDdrM1g4cklxRjBTRk9QQ1g3MUp5YXdnbnd4cFh3ZWRzZ3pzYkcyVGY0WlJ0ZjhnYktWTVd6VmYzMjltZXlXTldkMHFsZWtFLThnQjVoMUV5ak41UG1SWk9JTFR0cDZsS01DOFROTkpSYzRnQQ?oc=5",
+     "data": "2026-11-08"
+    },
+    {
+     "titolo": "WTA Finals 2026 a Indian Wells: il programma completo e dove vedere le partite in diretta · Tennis - Olympics",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSk5LRXBDdU04d1Zld1ZZeTJrRW9CSk1yd1U1VXk0MHVVcTA0YmJCTEI2WGtBM3lKT184SlNWUE5UVmpKeE1wbG81ZmxNZEx4aF9Eajlva3UycVlyWkRnem5aeHZiVUp5djlMM1Jqd3BnTGxsb2dtV0R2UlowX284b01ITVpxRWtwLWo1aXg0dU42NkdTTjMwWHhxOUdfNGFIdUdKTDRDM3Y3UGlGcngtX1Q2MUZ4YkVS?oc=5",
+     "data": "2026-11-14"
+    }
+   ]
   },
   "Lorenzo Senni": {
-   "spotify": 47600,
+   "spotify": 48000,
    "tiktok": null,
    "notizie": [
     {
@@ -1293,25 +2107,109 @@
      "data": "2026-12-03"
     }
    ],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Lorenzo Senni è per tutte le età - Zero.eu",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUbDlybVVrRlJuQlBxS1pjclZVV3k1dzh6OHhDcE0zQzk5Q0FLcHV2aWxwbzUxcGRqZ2N0X3JGRUN3cm1INlgxSUdsRjJXanFCWWJfX0l6V0VHc3lyUldoaGFodU5iQ05X?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Lorenzo Senni - All Ages: Un rave per tutte le età :: Le Recensioni di OndaRock - OndaRock",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZzVYeHNSa0hpbDZTSHdyb0ZyZk0wUHhZV0hhTEZmVFBkd0d4WXFXTkI1UVF3WTd5MVZ5ZzQ3VXRGcXZOSG1sUEFDWUJ2c3RpT1lWMWplVTdsMXdrWE1ZbVlRS0ZYQVQ1Z2hISklBVmo?oc=5",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "Lorenzo Senni si è rivoltato contro se stesso - GQ Italia",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFFLZmZJVWhzMzExLVkzVmQwUElNTTVpTHhFSFRGTmo5RTYzc25WODZnMC1yRWo3aTBsSG1UelVDN2NmNU1oOFREcGRKYWJUNE5EZ00tcGhuQXVHcGF6a3dzelNNek96YnIwdkVYbmhNR2hidmhESVhiRk54VDEwREZLZ3VEWTE3?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Weekend discografico. Ascolta gli album di Lorenzo Senni, The Mars Volta, Elli de Mon e Cosmo - sentireascoltare",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE9SWmNYMXlROHRHTmpIMjNBZ3RHaW9WWnRTSFZSVTR0MFExdnBfeU44cWI1ZzBFbmlJX3dVcFMtSDJoeDA1eG9OSWR2UkVVdE40d1I2MFZxR1ZPdXhjbDl6WG5uVEcwU0VZN1ZFTmRxaU1xdmlxRkt6cWZyNW1VRjl4QloxdGJiWXdiZ01SdzZZQTFBR09UV0VUS0dQUi1MRS1SSE1MV1M4eEdOTG1Pc1dwSEdxZzcySV9MYQ?oc=5",
+     "data": "2026-11-20"
+    },
+    {
+     "titolo": "Lorenzo Senni: anatomia di un rave voyeur - Whoopsee",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDM0l4ZmNnZ1diQ2JHZlR0dFZHTGZ1enU4T0Z5ZGtLUkNJZ3RWOEJGTXp2UWpHN0JHRlZYWVpvNENwWDVvZklMb0RrZVFHSm9ubkNlVmRXWWotUG8wUk5tV2paei1kUEg2bE5jWFNB?oc=5",
+     "data": "2026-12-03"
+    }
+   ]
   },
   "Planet Opal": {
    "spotify": 1700,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": []
   },
   "Populous": {
-   "spotify": 210400,
+   "spotify": 212900,
    "tiktok": null,
    "notizie": [],
-   "concerti": {
-    "errore": "HTTP Error 403: Forbidden"
-   }
+   "tour": [
+    {
+     "titolo": "Kode9, Alessandro Cortini, Populous, Laura Agnusdei e Blak Saagan fra i protagonisti della X edizione di Manifesto (Roma, 25-29 novembre) - OndaRock",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUDVlUXNuaFhNSy1MT1NvUHJSOU1sY3JjVlhvODhsaUkwYXVuLWQzcTc2YlNnRTltYWo0dUpMV2JxTloxSjlVRFBmX1VMOEVXcEg2QS1rbDZCYWgyWGcwUkJ5YUtLdmVldUJCRllOdy1KaExlLTd5T3JYbkl5NmJzdl9xdS1URFlZVHl3bkFQazQxVHBLdDRpZGR2R1RqdWJjeWlQQkN4VXo?oc=5",
+     "data": "2026-11-03"
+    }
+   ]
+  },
+  "Santamarea": {
+   "spotify": 58500,
+   "tiktok": 1097,
+   "notizie": [
+    {
+     "titolo": "Chi sono i Santamarea, la band palermitana in finale a Sarà Sanremo - La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMWRoRXgwTmNhVm15el9OWWxYbmFXdmQ3WkhaRWZEZDluekxBQlNpVVpyUkxhR3lTWDZYcUNvVExmNlpDbURZR0JDZmJNcWZFV0FRWERWRHlOTjhpRVVfZ3hNZkxnMmlobWtUczllNjRmcG5NT0JxRDBmOU1rcTI1WWlIY3NGbGFlQ1JyYjduM0xDT2pIRzdWaFF4aEEtSldIc05vRWdSa2JnQ1ZUcjdlQXAwWkxqYVk2ZEwycFN4dTFTck4wY0E0VGxXc3V0RGU1VlRGTUtxeGNyRGctTl9McHUxWHVTV3A4NVVTc2pUc9IBzwFBVV95cUxOTjI3cXlqS3lCaFNYZUtudW9mRThOSWJZbFRuRWE4OE54N0ZHT3ozbGd0dkdHVmF5ZVo3SnFucGFITHRrQzltZ3RRWHZCdVlDcWNYNm1LRE5GWWJIREl4ZUd2aTdaTE9RbC10WXRmdTFDS2R2bEdvVHFadDh5c2NyLXY0dExwak5HUV80eE11WkdjRWQtVzBuM2YxcnVMMkwyaWgwT09MSGprVFY0RERWRnYtblFtMm9ubHIyZFEtanhuTzlXZVptSHFtaXcwTGM?oc=5",
+     "data": "2026-12-06"
+    },
+    {
+     "titolo": "Sanremo Giovani 2026, i Santamarea pubblica il singolo \"Tutto questo mare dentro\" - Recensiamo Musica",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHlad0dTSHRFUDRKSkJveTNScWFSd2ZxRFBYbFI0UzVCSGpvcTNzOXhDU1Z3WkUzNTd3Q3hBOHhGb25jbElqVXdPcmtLcUJTR1NxZFV1VXIyZk9PUWVEWTJlb0RrOFFrcXo4U1ZzVnJzME9RNnN6cUpZYWw1Z25mLUdER0w1WmJyYjFfSnd6ZkVlZzRTdlBBNDBVTGhFNVotS1FVdmxyTU9kRE1D?oc=5",
+     "data": "2026-12-02"
+    },
+    {
+     "titolo": "Affari Tuoi ospita i sei finalisti di Sarà Sanremo 2027: da Petit ai Santamarea, chi sono - Ecampania",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5uOGpTYXJvUzdqcnNYb04yQkdmRlBRQmRTSFpUOHRBU2RtV0xmM1NrWllFMkdHcmRzNVpwbWxxU25TSXcwRWx2SWh4Q01IOWx2a3VHeFhURUp4dHRDbURrd2NPTDhHUGlyd3JlandyMWx6NXlGdUdkWGRhLXNoME1MeU1vaFI5eGpHMFVRU2VhT1RxMFZua3hiN29SeHlibWY1WXlIWVpOeldicFdOSEl6VnFRQ3IxbENtSVNFb1YyYTlROTMxUjF6SDFwbTA?oc=5",
+     "data": "2026-12-04"
+    },
+    {
+     "titolo": "Santamarea: chi sono, da Musicultura a Sanremo Giovani - All Music Italia",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxS0JTbDRaTUZIUVp0bjFOb203elE3ZUZyb1NjUGFrVUtQNzZRZThfNDBXQzUtV09Uak1nMmkyN0NnNG1qVmRFejlqNkZ6MFhyejZNeVVoUU1saHhjUU9EU2txZ01qaWFUQ2FQZnN6SQ?oc=5",
+     "data": "2026-12-05"
+    },
+    {
+     "titolo": "“Tutto questo mare dentro” dei Santamarea: testo e significato - Radio 105",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWtWUW0zbjNaaXZpZHFfNFc2U0xUc3NGMzJnMkZtWDBqVVdiaDFlM0lkcTlsdmR2RDFZdkVDNWtYc3dUUWFwQzBTbVJCdGVSWjYyM2xuWGtyeEJMdVZtcm1CQm1KaW12MHh0VjNjSTRuUHNmOVRyVXllcTNnWDk5OFdJZUtrNzTSAY8BQVVfeXFMTWV4bTJwRTNrVTUxaGNSNU55TDBrRXNTeC1tZm5VSUx3enY1c2tqelhoMVZtLVh3dlBhdGY2b0lPTEc4MkZpd0ZFTDUwbnhEMzdXc3pNUXVSaGNZSTA1UGFQNnZWUmhHV2JWV1NubHA1WHN6UEVEQlZtU21ld2hvb3dJa3dkd1B2U2QyYVFiMFU?oc=5",
+     "data": "2026-12-02"
+    }
+   ],
+   "tour": [
+    {
+     "titolo": "Sognando Sanremo, la band palermitana dei Santamarea in corsa per un posto al Festival - PalermoToday",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVoyT2tCcnlMOTM5OU9wQlB6TVRmUW1QMlgwWmNrM0k2czhuWUc0cUdsSHcyeXFzb1NRT2diOEstaV9YRUNlSVM4Vkw2eldTc2JOb0FrYlZhYWRxTlZ6ck5EY1RJOW1iRVlDVFM4d2lvTFZkVVBTTDFyazF0UGhkdkZB?oc=5",
+     "data": "2026-11-22"
+    },
+    {
+     "titolo": "Sanremo Giovani, ecco i sei finalisti: da Petit ai Santamarea, chi sogna il palco dell'Ariston - RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMzBOQUdjNklneW5wWE5MMzJhLWJlOVJQSktldEpvUGdoekpsRHBlRUxtN0RYUEFHbVlvUi11LTBQZ2ZnVXdRb0JneDFiakx2RFpOTEFoZWQ2ZnhMYTdSRzhyc09wYzVXc29kdk5mbWdlX1EwbVpHWlk3MVNmQkRPTklBTlhKc0N5VWYxRVB0NS1Kakl1dlpwSGtrTThiTXRWZXpCeERYWVhWdEpybHNDa2h2TVNXb3NkTldoTHg4MG84amVRWjBwNTNlRE0wQjRRLXJ6ZXZ4T21xRHREZkNLU3Z4ZjBWMHk5QmdHSWRYVTBtSXM0YXFiWW5tTHJPelNhNGfSAYcCQVVfeXFMT0VNcU9kU2RfcWM0bDI4eVRKdlBpbnc2OHlrSDMxY1FfQy1sY2RCUGdTekVxaE1UMWs0dHhxZFV5Ukw2SFZVc1FnMWRlU21VNXJUeEtpXzRPVjhPSXBua0pLUW1lUDZ4U3ZYNno3QWZBRjVKTmN2MWFrV19jTm91ZXBNcHM5UnNkbm9IWkNHS0hwc3VDamZSSjVuOW9USlBvenh3aWRGajUwdm5iQ2NDQ0poUW5JQ1M1OV9GWUdaX2RTWE8tTXEyU2tBQWN3ZktianV5TUhXTENYa21ycFF6S3hxWVBvVVNuUFdRckc0OUtobFVTUW5iM2Jwd1U3MmVJZ1l4LTU1bTg?oc=5",
+     "data": "2026-11-22"
+    },
+    {
+     "titolo": "La rivoluzione gentile di Stella Gelardi dei Santamarea: chi è la prima cantante trans nella storia di Sanremo - Cosmopolitan",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEU3TVhva0FiOXlBMXdrRVlaRVVvYjl6TmNMZnFhUldWVGl0dU9jckF2U2pVRUVSV0NQNjFCcUFaYnFJNXN4OG9TcXh5STktRTU4WXgyZ0h1TzMxWVpjV2k1eUUwMmtsTlRoTWdUeU44eTU2QUx1QnRqUnpySjRBUVFKeEZQV25HT0NCQldvLVRyd0hlLTNDNTVmRDhYbkxZZ2owZXp1X1JTQ1R0dXN6UWh5XzQ?oc=5",
+     "data": "2026-11-23"
+    },
+    {
+     "titolo": "Il sound è alternativo con Santamarea e Diss Gacha - La Stampa",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlo2UW40ck9FbjVad1JwOTZGcF8yNjBTbGRFUFdwSUFoeUxnc24tYmQ0eGxFVFZ2dnFqRWtLTEt5WGhDeklEcUNweGFsZmtPRUp1dlJGZ2llWTJOb1pudFNfbUZvY0hNeW9OTzVMY0VoMkthV1VTOXE5TG1meWVpOHBVMTBNcnZJU3ZrR1E2eGp6dVZIY2RDd1FCcV83RTVVUDJJSmp0a0tKdHJrX3JoUVF3?oc=5",
+     "data": "2026-11-27"
+    },
+    {
+     "titolo": "Chi sono i Santamarea, la band palermitana in finale a Sarà Sanremo - La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTjI3cXlqS3lCaFNYZUtudW9mRThOSWJZbFRuRWE4OE54N0ZHT3ozbGd0dkdHVmF5ZVo3SnFucGFITHRrQzltZ3RRWHZCdVlDcWNYNm1LRE5GWWJIREl4ZUd2aTdaTE9RbC10WXRmdTFDS2R2bEdvVHFadDh5c2NyLXY0dExwak5HUV80eE11WkdjRWQtVzBuM2YxcnVMMkwyaWgwT09MSGprVFY0RERWRnYtblFtMm9ubHIyZFEtanhuTzlXZVptSHFtaXcwTGPSAc8BQVVfeXFMTk4yN3F5akt5QmhTWGVLbnVvZkU4TkliWWxUbkVhODhOeDdGR096M2xndHZHR1ZheWVaN0pxbnBhSEx0a0M5bWd0UVh2QnVZQ3FjWDZtS0RORlliSERJeGVHdmk3WkxPUWwtdFl0ZnUxQ0tkdmxHb1RxWnQ4eXNjci12NHRMcGpOR1FfNHhNdVpHY0VkLVcwbjNmMXJ1TDJMMmloME9PTEhqa1RWNEREVkZ2LW5RbTJvbmxyMmRRLWp4bk85V2VabUhxbWl3MExj?oc=5",
+     "data": "2026-12-06"
+    }
+   ]
   }
  }
 }

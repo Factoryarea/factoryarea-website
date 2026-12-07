@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06",
+ "aggiornato": "2026-12-07",
  "artisti": [
   {
    "nome": "Ariete",
@@ -10,6 +10,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 1000000,
+     "tiktok": 660000
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 1000000,
      "tiktok": 660000
     }
@@ -26,6 +31,11 @@
      "data": "2026-12-06",
      "spotify": 319000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 291800,
+     "tiktok": null
     }
    ]
   },
@@ -39,6 +49,11 @@
     {
      "data": "2026-12-06",
      "spotify": 6400,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 45100,
      "tiktok": null
     }
    ]
@@ -54,6 +69,11 @@
      "data": "2026-12-06",
      "spotify": 679000,
      "tiktok": 35300
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 696700,
+     "tiktok": 35400
     }
    ]
   },
@@ -67,6 +87,11 @@
     {
      "data": "2026-12-06",
      "spotify": 696000,
+     "tiktok": 31400
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 705400,
      "tiktok": 31400
     }
    ]
@@ -82,6 +107,11 @@
      "data": "2026-12-06",
      "spotify": 352000,
      "tiktok": 17200
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 353500,
+     "tiktok": 17200
     }
    ]
   },
@@ -96,6 +126,11 @@
      "data": "2026-12-06",
      "spotify": 806000,
      "tiktok": 626900
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 810900,
+     "tiktok": 626900
     }
    ]
   },
@@ -108,6 +143,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 357000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 357000,
      "tiktok": null
     }
@@ -124,6 +164,11 @@
      "data": "2026-12-06",
      "spotify": 632000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 638300,
+     "tiktok": null
     }
    ]
   },
@@ -137,6 +182,11 @@
     {
      "data": "2026-12-06",
      "spotify": 285000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 285400,
      "tiktok": null
     }
    ]
@@ -152,6 +202,11 @@
      "data": "2026-12-06",
      "spotify": 251000,
      "tiktok": 9259
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 249600,
+     "tiktok": 9259
     }
    ]
   },
@@ -165,6 +220,11 @@
     {
      "data": "2026-12-06",
      "spotify": 969000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 969300,
      "tiktok": null
     }
    ]
@@ -180,6 +240,11 @@
      "data": "2026-12-06",
      "spotify": 336000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 328900,
+     "tiktok": null
     }
    ]
   },
@@ -193,6 +258,11 @@
     {
      "data": "2026-12-06",
      "spotify": 575000,
+     "tiktok": 32700
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 584600,
      "tiktok": 32700
     }
    ]
@@ -208,6 +278,11 @@
      "data": "2026-12-06",
      "spotify": 633000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 636000,
+     "tiktok": null
     }
    ]
   },
@@ -221,6 +296,11 @@
     {
      "data": "2026-12-06",
      "spotify": 197000,
+     "tiktok": 96500
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 199700,
      "tiktok": 96500
     }
    ]
@@ -236,6 +316,11 @@
      "data": "2026-12-06",
      "spotify": 543000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 551700,
+     "tiktok": null
     }
    ]
   },
@@ -249,6 +334,11 @@
     {
      "data": "2026-12-06",
      "spotify": 21500,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 21600,
      "tiktok": null
     }
    ]
@@ -264,6 +354,11 @@
      "data": "2026-12-06",
      "spotify": 228000,
      "tiktok": 119000
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 226900,
+     "tiktok": 118900
     }
    ]
   },
@@ -278,6 +373,11 @@
      "data": "2026-12-06",
      "spotify": 56400,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 56700,
+     "tiktok": null
     }
    ]
   },
@@ -290,6 +390,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 1200000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 1200000,
      "tiktok": null
     }
@@ -306,6 +411,11 @@
      "data": "2026-12-06",
      "spotify": 477000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 477000,
+     "tiktok": null
     }
    ]
   },
@@ -320,6 +430,11 @@
      "data": "2026-12-06",
      "spotify": 117000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 117500,
+     "tiktok": null
     }
    ]
   },
@@ -332,6 +447,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 44000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 44000,
      "tiktok": null
     }
@@ -348,6 +468,11 @@
      "data": "2026-12-06",
      "spotify": 818000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 821300,
+     "tiktok": null
     }
    ]
   },
@@ -360,6 +485,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 1100000,
+     "tiktok": 17200
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 1100000,
      "tiktok": 17200
     }
@@ -376,6 +506,11 @@
      "data": "2026-12-06",
      "spotify": 446000,
      "tiktok": 48000
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 449200,
+     "tiktok": 48000
     }
    ]
   },
@@ -389,6 +524,11 @@
     {
      "data": "2026-12-06",
      "spotify": 626000,
+     "tiktok": 35100
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 632500,
      "tiktok": 35100
     }
    ]
@@ -404,6 +544,11 @@
      "data": "2026-12-06",
      "spotify": 373000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 374600,
+     "tiktok": null
     }
    ]
   },
@@ -417,6 +562,11 @@
     {
      "data": "2026-12-06",
      "spotify": 430000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 432000,
      "tiktok": null
     }
    ]
@@ -432,6 +582,11 @@
      "data": "2026-12-06",
      "spotify": 407000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 411600,
+     "tiktok": null
     }
    ]
   },
@@ -446,6 +601,11 @@
      "data": "2026-12-06",
      "spotify": 2600000,
      "tiktok": 34700
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 2700000,
+     "tiktok": 34800
     }
    ]
   },
@@ -459,6 +619,11 @@
     {
      "data": "2026-12-06",
      "spotify": 672,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 684,
      "tiktok": null
     }
    ]
@@ -474,6 +639,11 @@
      "data": "2026-12-06",
      "spotify": 5300,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 5600,
+     "tiktok": null
     }
    ]
   },
@@ -488,6 +658,11 @@
      "data": "2026-12-06",
      "spotify": 75900,
      "tiktok": 30200
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 76000,
+     "tiktok": 30200
     }
    ]
   },
@@ -500,6 +675,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 18700,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 18700,
      "tiktok": null
     }
@@ -516,6 +696,11 @@
      "data": "2026-12-06",
      "spotify": 117000,
      "tiktok": 6309
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 118000,
+     "tiktok": 6309
     }
    ]
   },
@@ -529,6 +714,11 @@
     {
      "data": "2026-12-06",
      "spotify": 152000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 153800,
      "tiktok": null
     }
    ]
@@ -544,6 +734,11 @@
      "data": "2026-12-06",
      "spotify": 48600,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 48900,
+     "tiktok": null
     }
    ]
   },
@@ -557,6 +752,11 @@
     {
      "data": "2026-12-06",
      "spotify": 551000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 544700,
      "tiktok": null
     }
    ]
@@ -572,6 +772,11 @@
      "data": "2026-12-06",
      "spotify": 31600,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 31700,
+     "tiktok": null
     }
    ]
   },
@@ -585,6 +790,11 @@
     {
      "data": "2026-12-06",
      "spotify": 121000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 122100,
      "tiktok": null
     }
    ]
@@ -600,6 +810,11 @@
      "data": "2026-12-06",
      "spotify": 29400,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 29300,
+     "tiktok": null
     }
    ]
   },
@@ -613,6 +828,11 @@
     {
      "data": "2026-12-06",
      "spotify": 202000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 204200,
      "tiktok": null
     }
    ]
@@ -628,6 +848,11 @@
      "data": "2026-12-06",
      "spotify": 29500,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 30000,
+     "tiktok": null
     }
    ]
   },
@@ -641,6 +866,11 @@
     {
      "data": "2026-12-06",
      "spotify": 95900,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 96100,
      "tiktok": null
     }
    ]
@@ -656,6 +886,11 @@
      "data": "2026-12-06",
      "spotify": 834000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 835100,
+     "tiktok": null
     }
    ]
   },
@@ -669,6 +904,11 @@
     {
      "data": "2026-12-06",
      "spotify": 83900,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 83800,
      "tiktok": null
     }
    ]
@@ -684,6 +924,11 @@
      "data": "2026-12-06",
      "spotify": 35200,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 35000,
+     "tiktok": null
     }
    ]
   },
@@ -698,6 +943,11 @@
      "data": "2026-12-06",
      "spotify": 80400,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 81600,
+     "tiktok": null
     }
    ]
   },
@@ -710,6 +960,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 15800,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 15800,
      "tiktok": null
     }
@@ -726,6 +981,11 @@
      "data": "2026-12-06",
      "spotify": 102000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 102800,
+     "tiktok": null
     }
    ]
   },
@@ -739,6 +999,11 @@
     {
      "data": "2026-12-06",
      "spotify": 158000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 161700,
      "tiktok": null
     }
    ]
@@ -754,6 +1019,11 @@
      "data": "2026-12-06",
      "spotify": 120000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 122100,
+     "tiktok": null
     }
    ]
   },
@@ -766,6 +1036,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 19700,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 19700,
      "tiktok": null
     }
@@ -782,6 +1057,11 @@
      "data": "2026-12-06",
      "spotify": 11000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 11100,
+     "tiktok": null
     }
    ]
   },
@@ -795,6 +1075,11 @@
     {
      "data": "2026-12-06",
      "spotify": 27600,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 26400,
      "tiktok": null
     }
    ]
@@ -810,6 +1095,11 @@
      "data": "2026-12-06",
      "spotify": 779,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 762,
+     "tiktok": null
     }
    ]
   },
@@ -823,6 +1113,11 @@
     {
      "data": "2026-12-06",
      "spotify": 20400,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 23400,
      "tiktok": null
     }
    ]
@@ -838,6 +1133,11 @@
      "data": "2026-12-06",
      "spotify": 25300,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 24900,
+     "tiktok": null
     }
    ]
   },
@@ -851,6 +1151,11 @@
     {
      "data": "2026-12-06",
      "spotify": 25800,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 25700,
      "tiktok": null
     }
    ]
@@ -866,6 +1171,11 @@
      "data": "2026-12-06",
      "spotify": 11300,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 11200,
+     "tiktok": null
     }
    ]
   },
@@ -880,6 +1190,11 @@
      "data": "2026-12-06",
      "spotify": 21100,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 21200,
+     "tiktok": null
     }
    ]
   },
@@ -892,6 +1207,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 63300,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 63300,
      "tiktok": null
     }
@@ -908,6 +1228,11 @@
      "data": "2026-12-06",
      "spotify": 56300,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 55300,
+     "tiktok": null
     }
    ]
   },
@@ -920,6 +1245,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 2900000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 2900000,
      "tiktok": null
     }
@@ -936,6 +1266,11 @@
      "data": "2026-12-06",
      "spotify": 132000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 132100,
+     "tiktok": null
     }
    ]
   },
@@ -949,6 +1284,11 @@
     {
      "data": "2026-12-06",
      "spotify": 240000,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 237500,
      "tiktok": null
     }
    ]
@@ -964,6 +1304,11 @@
      "data": "2026-12-06",
      "spotify": 108000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 107200,
+     "tiktok": null
     }
    ]
   },
@@ -978,6 +1323,11 @@
      "data": "2026-12-06",
      "spotify": 47600,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 48000,
+     "tiktok": null
     }
    ]
   },
@@ -990,6 +1340,11 @@
    "storico": [
     {
      "data": "2026-12-06",
+     "spotify": 1700,
+     "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
      "spotify": 1700,
      "tiktok": null
     }
@@ -1006,6 +1361,25 @@
      "data": "2026-12-06",
      "spotify": 210000,
      "tiktok": null
+    },
+    {
+     "data": "2026-12-07",
+     "spotify": 212900,
+     "tiktok": null
+    }
+   ]
+  },
+  {
+   "nome": "Santamarea",
+   "spotify": "https://open.spotify.com/artist/016AD2neE2X7e0ChuREr4o",
+   "tiktok": "https://www.tiktok.com/@santamarea.band",
+   "notizie": "",
+   "date": "",
+   "storico": [
+    {
+     "data": "2026-12-07",
+     "spotify": 58500,
+     "tiktok": 1097
     }
    ]
   }
