@@ -1,6 +1,7 @@
 {
- "settimana": "2026-12-06",
- "registra": false,
+ "settimana": "2026-12-07",
+ "registra": true,
+ "mantieni_numeri": false,
  "nota": "Scritto dall'attività settimanale di Claude a partire dal foglio Google. Vedi sorgente/artisti/aggiorna.py.",
  "artisti": [
   {
@@ -504,6 +505,13 @@
    "nome": "Populous",
    "spotify": "https://open.spotify.com/artist/5Uy8Skuxzxf38jMDTndKIU",
    "tiktok": "",
+   "notizie": "",
+   "date": ""
+  },
+  {
+   "nome": "Santamarea",
+   "spotify": "https://open.spotify.com/artist/016AD2neE2X7e0ChuREr4o",
+   "tiktok": "https://www.tiktok.com/@santamarea.band",
    "notizie": "",
    "date": ""
   }
