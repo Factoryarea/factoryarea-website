@@ -248,7 +248,9 @@ dell'ente (scelta dell'associazione: è uno strumento interno), solo un link all
   scheda "Istruzioni" del foglio. Se il foglio non risponde, la pagina usa la copia di riserva in
   `mappa/dati.js` (in basso a sinistra compare "Copia interna dei dati").
 - **Email**: sul sito le email dei locali non vengono mostrate (regola per Google for Nonprofits);
-  restano nel foglio.
+  restano solo nel foglio. Non vanno nemmeno nei file del repository, che è pubblico:
+  `aggiorna_da_foglio.py` svuota la colonna Email quando scrive `sorgente/mappa/dati.json`.
+  (Il 10/12/2026 sono state tolte anche dalla cronologia di Git.)
 - **Rigenerare** (per aggiornare la copia di riserva, i confini o l'aspetto): i file sorgente
   sono in `sorgente/mappa/` (`modello.html`, `dati.json`, `confini/`, librerie in `vendor/`).
   Dalla cartella del repository: `python3 sorgente/mappa/genera_mappa.py`, che riscrive i file in
