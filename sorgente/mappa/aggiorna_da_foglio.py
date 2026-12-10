@@ -53,6 +53,7 @@ def main():
             for dom in ("instagram.com/", "facebook.com/"):
                 if dom in v: v = v.split(dom, 1)[1]
             d[k] = v.lstrip("@")
+        d[16] = ""  # Email: resta solo nel foglio, mai nel repository pubblico
         dati.append(d)
     vecchi = json.loads((QUI / "dati.json").read_text(encoding="utf-8"))
     if aggiungi:
