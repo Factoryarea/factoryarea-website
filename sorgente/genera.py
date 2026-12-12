@@ -494,13 +494,15 @@ def page(path_parts, content):
     target.write_text(content, encoding="utf-8")
 
 
-def work_card(p_img, href, e, sizes, cursor_y):
-    return f"""          <a class="work" href="{href}" data-reveal style="--ry:60px;--rdelay:.1s" data-cursor="explore" data-cursor-x="20" data-cursor-y="{cursor_y}">
+def work_card(p_img, href, e, sizes, cursor_y, h="h3", subito=False, priority=False):
+    # subito=True: scheda visibile all'apertura (primo schermo), foto caricata subito e senza animazione
+    trigger = ' data-trigger="load"' if subito else ""
+    return f"""          <a class="work" href="{href}" data-reveal{trigger} style="--ry:60px;--rdelay:.1s" data-cursor="explore" data-cursor-x="20" data-cursor-y="{cursor_y}">
             <div class="work__media">
-              {img(p_img, e['year'], 'copertina', 'work__img', f"Foto di {edition_label(e)}", sizes, small_src=True)}
+              {img(p_img, e['year'], 'copertina', 'work__img', f"Foto di {edition_label(e)}", sizes, lazy=not subito, priority=priority, small_src=True)}
             </div>
             <div class="work__info">
-              <h3 class="t-body">{esc(e['title'])}</h3>
+              <{h} class="t-body">{esc(e['title'])}</{h}>
               <p class="t-body c-70">{esc(e['venue'])}</p>
             </div>
           </a>"""
@@ -598,7 +600,8 @@ def build_home():
 
 def build_events():
     p = "../"
-    cards = "\n".join(work_card(p, f"{e['slug']}/", e, SIZES_HALF, 20) for e in PUBLIC)
+    cards = "\n".join(work_card(p, f"{e['slug']}/", e, SIZES_HALF, 20, h="h2", subito=i < 2, priority=i == 0)
+                       for i, e in enumerate(PUBLIC))
     years = f"{PUBLIC[-1]['year']}–{PUBLIC[0]['year']}"
     content = head(p, f"Edizioni {years} | Factory Area Festival", "/eventi/",
                    description="Tutte le edizioni di Factory Area Festival dal 2021 a oggi: artisti, luoghi e foto del festival di musica e arte in Calabria, tra Catanzaro, Squillace e Soverato.",
