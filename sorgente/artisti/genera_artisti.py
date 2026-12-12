@@ -5,8 +5,8 @@ Uso, dalla cartella del repository:
     python3 sorgente/artisti/genera_artisti.py                (pagina vera, dai dati di sorgente/artisti/dati.json)
     python3 sorgente/artisti/genera_artisti.py --esempio      (anteprima con storico inventato in anteprima-artisti/: MAI da pubblicare)
 
-dati.json = {"aggiornato": "AAAA-MM-GG", "artisti": [{"nome", "spotify", "tiktok", "notizie", "date",
-             "storico": [{"data": "AAAA-MM-GG", "spotify": numero o null, "tiktok": numero o null}, ...]}]}
+dati.json = {"aggiornato": "AAAA-MM-GG", "artisti": [{"nome", "spotify", "notizie", "date",
+             "storico": [{"data": "AAAA-MM-GG", "spotify": numero o null}, ...]}]}
 Lo scrive ogni settimana l'aggiornamento automatico (vedi README, sezione "Pagina artisti").
 Pagina interna: noindex, non collegata da nessuna pagina, fuori dalla sitemap, nessun servizio esterno.
 """
@@ -29,12 +29,10 @@ if esempio:  # storico inventato di 8 settimane, solo per vedere grafici e varia
     fine = date.fromisoformat(dati["aggiornato"])
     for a in dati["artisti"]:
         ult = a["storico"][-1] if a["storico"] else {}
-        sp, tt = ult.get("spotify"), ult.get("tiktok")
-        serie, x, y = [], sp, tt
+        serie, x = [], ult.get("spotify")
         for i in range(8):
-            serie.append({"data": (fine - timedelta(weeks=i)).isoformat(), "spotify": round(x) if x else None, "tiktok": round(y) if y else None})
+            serie.append({"data": (fine - timedelta(weeks=i)).isoformat(), "spotify": round(x) if x else None})
             x = x / (1 + random.uniform(-0.05, 0.08)) if x else None
-            y = y / (1 + random.uniform(-0.02, 0.06)) if y else None
         a["storico"] = serie[::-1]
         if not a.get("notizie"): a["notizie"] = "Testo di esempio: qui compariranno le ultime notizie importanti trovate durante la settimana."
         if not a.get("date"): a["date"] = "Esempio: 14/03 Milano (Fabrique) · 21/03 Roma (Atlantico)"
@@ -66,7 +64,7 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .barra .n{color:var(--t70);font-size:14px;margin-left:auto}
 .lista{border-top:1px solid var(--linea)}
 .riga{border-bottom:1px solid var(--linea)}
-.riga>button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(160px,1.4fr) 1fr 1fr 1.6fr 24px;gap:14px;align-items:center;padding:14px 4px}
+.riga>button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(160px,1.4fr) 1fr 1.8fr 24px;gap:14px;align-items:center;padding:14px 4px}
 .riga>button:hover{background:rgba(255,255,255,.06)}
 .riga>button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
 .nome{font-size:18px;font-weight:500;letter-spacing:-.01em}
@@ -79,7 +77,7 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .riga.aperta .freccia{transform:rotate(90deg)}
 .dett{display:none;padding:4px 4px 26px}
 .riga.aperta .dett{display:block}
-.grafici{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.grafici{display:grid;grid-template-columns:minmax(0,640px);gap:14px;align-items:start}
 .graf{border:1px solid var(--linea);border-radius:14px;padding:14px}
 .graf h3{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--t70);display:flex;justify-content:space-between;gap:8px}
 .graf h3 a{text-transform:none;letter-spacing:0;font-weight:500}
@@ -151,17 +149,15 @@ function grafico(a,k,nome){
 }
 function link(u,t){ return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+" ↗</a>":""; }
 function riga(a,idx){
-  var s=ultimo(a,"spotify"), t=ultimo(a,"tiktok");
+  var s=ultimo(a,"spotify");
   return '<div class="riga" data-i="'+idx+'"><button type="button" aria-expanded="false" aria-controls="d'+idx+'">'+
     '<span class="nome">'+esc(a.nome)+'</span>'+
     '<span class="dato"><span class="et">Spotify · ascoltatori</span><span class="v">'+(s?fmt(s.v):'<span class="mancante">—</span>')+"</span>"+badge(varia(a,"spotify"))+"</span>"+
-    '<span class="dato"><span class="et">TikTok · follower</span><span class="v">'+(t?fmt(t.v):'<span class="mancante">—</span>')+"</span>"+badge(varia(a,"tiktok"))+"</span>"+
     '<span class="prossime">'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata</span>')+"</span>"+
     '<span class="freccia" aria-hidden="true">›</span></button><div class="dett" id="d'+idx+'"></div></div>';
 }
 function dettaglio(a){
-  return '<div class="grafici"><div class="graf"><h3>Spotify · ascoltatori mensili '+link(a.spotify,"Apri")+"</h3>"+grafico(a,"spotify","Spotify")+'</div>'+
-    '<div class="graf"><h3>TikTok · follower '+link(a.tiktok,"Apri")+"</h3>"+(a.tiktok||ultimo(a,"tiktok")?grafico(a,"tiktok","TikTok"):'<p class="nota">Profilo TikTok non trovato.</p>')+"</div></div>"+
+  return '<div class="grafici"><div class="graf"><h3>Spotify · ascoltatori mensili '+link(a.spotify,"Apri")+"</h3>"+grafico(a,"spotify","Spotify")+"</div></div>"+
     '<div class="testi"><div><h3>Ultime notizie</h3><p>'+(a.notizie?esc(a.notizie):'<span class="mancante">Nessuna notizia di rilievo questa settimana.</span>')+"</p></div>"+
     '<div><h3>Prossime date</h3><p>'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata.</span>')+"</p></div></div>";
 }
@@ -183,11 +179,10 @@ var mod=document.getElementById("richiesta-form");
 if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();
   var es=document.getElementById("richiesta-esito"), bt=mod.querySelector("button");
   var v=function(n){return mod.elements[n].value.trim();};
-  var sp=v("spotify"), tt=v("tiktok");
+  var sp=v("spotify");
   if(!/^https:\/\/open\.spotify\.com\/(intl-[a-z]{2}(-[a-z]{2})?\/)?artist\/[A-Za-z0-9]{22}/.test(sp)){ es.className="esito no"; es.textContent="Incolla il link del profilo Spotify dell'artista (open.spotify.com/artist/...)."; return; }
-  if(tt&&!/^https:\/\/(www\.)?tiktok\.com\/@[A-Za-z0-9._]{2,30}/.test(tt)){ es.className="esito no"; es.textContent="Il link TikTok deve essere quello di un profilo (tiktok.com/@nome)."; return; }
   bt.disabled=true; es.className="esito"; es.textContent="Invio in corso…";
-  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,tiktok:tt,risposta:v("risposta")}),credentials:"omit"})
+  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,risposta:v("risposta")}),credentials:"omit"})
     .then(function(r){return r.json();})
     .then(function(j){ es.className="esito "+(j.ok?"ok":"no"); es.textContent=j.messaggio||(j.ok?"Richiesta ricevuta.":"Richiesta non salvata."); if(j.ok) mod.reset(); })
     .catch(function(){ es.className="esito no"; es.textContent="Non sono riuscito a inviare la richiesta: controlla la connessione e riprova."; })
@@ -213,8 +208,6 @@ MODULO = "" if not ENDPOINT_RICHIESTE else f"""  <details class="richiesta">
         <input name="artista" required maxlength="80" autocomplete="off" placeholder="Es. Venerus"></label>
       <label>Link al profilo Spotify <span class="obb">(obbligatorio)</span>
         <input name="spotify" type="url" required inputmode="url" autocomplete="off" placeholder="https://open.spotify.com/artist/..."></label>
-      <label>Link al profilo TikTok (facoltativo)
-        <input name="tiktok" type="url" inputmode="url" autocomplete="off" placeholder="https://www.tiktok.com/@..."></label>
       <label>Qual è il nome del guardiano del S. Giovanni? <span class="obb">(obbligatorio)</span>
         <input name="risposta" required autocomplete="off" autocapitalize="off" spellcheck="false"></label>
       <button type="submit">Invia la richiesta</button>
@@ -241,21 +234,19 @@ html = f"""<!DOCTYPE html>
 <main class="wrap">
   <div class="marchio">Factory Area · uso interno</div>
   <h1>Artisti</h1>
-  <p class="sotto">Andamento settimanale su Spotify e TikTok · aggiornato al {mese(dati['aggiornato'])} · tocca un artista per vedere la curva</p>
+  <p class="sotto">Andamento settimanale degli ascoltatori su Spotify · aggiornato al {mese(dati['aggiornato'])} · tocca un artista per vedere la curva</p>
   {'<p class="esempio">ANTEPRIMA CON DATI DI ESEMPIO: curve, variazioni, notizie e date sono inventati per mostrare la grafica.</p>' if esempio else ''}
 {MODULO}  <div class="barra">
     <input id="q" type="search" placeholder="Cerca un artista…" aria-label="Cerca un artista" autocomplete="off">
     <select id="ord" aria-label="Ordina per">
       <option value="spotify">Più ascoltati su Spotify</option>
       <option value="var-spotify">Crescita Spotify (%)</option>
-      <option value="tiktok">Più follower su TikTok</option>
-      <option value="var-tiktok">Crescita TikTok (%)</option>
       <option value="nome">Nome (A-Z)</option>
     </select>
     <span class="n" id="n"></span>
   </div>
   <div class="lista" id="lista"></div>
-  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
+  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati), rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
 </main>
 <script src="{ver('dati.js')}"></script>
 <script src="{ver('artisti.js')}"></script>

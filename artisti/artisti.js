@@ -34,17 +34,15 @@ function grafico(a,k,nome){
 }
 function link(u,t){ return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+" ↗</a>":""; }
 function riga(a,idx){
-  var s=ultimo(a,"spotify"), t=ultimo(a,"tiktok");
+  var s=ultimo(a,"spotify");
   return '<div class="riga" data-i="'+idx+'"><button type="button" aria-expanded="false" aria-controls="d'+idx+'">'+
     '<span class="nome">'+esc(a.nome)+'</span>'+
     '<span class="dato"><span class="et">Spotify · ascoltatori</span><span class="v">'+(s?fmt(s.v):'<span class="mancante">—</span>')+"</span>"+badge(varia(a,"spotify"))+"</span>"+
-    '<span class="dato"><span class="et">TikTok · follower</span><span class="v">'+(t?fmt(t.v):'<span class="mancante">—</span>')+"</span>"+badge(varia(a,"tiktok"))+"</span>"+
     '<span class="prossime">'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata</span>')+"</span>"+
     '<span class="freccia" aria-hidden="true">›</span></button><div class="dett" id="d'+idx+'"></div></div>';
 }
 function dettaglio(a){
-  return '<div class="grafici"><div class="graf"><h3>Spotify · ascoltatori mensili '+link(a.spotify,"Apri")+"</h3>"+grafico(a,"spotify","Spotify")+'</div>'+
-    '<div class="graf"><h3>TikTok · follower '+link(a.tiktok,"Apri")+"</h3>"+(a.tiktok||ultimo(a,"tiktok")?grafico(a,"tiktok","TikTok"):'<p class="nota">Profilo TikTok non trovato.</p>')+"</div></div>"+
+  return '<div class="grafici"><div class="graf"><h3>Spotify · ascoltatori mensili '+link(a.spotify,"Apri")+"</h3>"+grafico(a,"spotify","Spotify")+"</div></div>"+
     '<div class="testi"><div><h3>Ultime notizie</h3><p>'+(a.notizie?esc(a.notizie):'<span class="mancante">Nessuna notizia di rilievo questa settimana.</span>')+"</p></div>"+
     '<div><h3>Prossime date</h3><p>'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata.</span>')+"</p></div></div>";
 }
@@ -66,11 +64,10 @@ var mod=document.getElementById("richiesta-form");
 if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();
   var es=document.getElementById("richiesta-esito"), bt=mod.querySelector("button");
   var v=function(n){return mod.elements[n].value.trim();};
-  var sp=v("spotify"), tt=v("tiktok");
+  var sp=v("spotify");
   if(!/^https:\/\/open\.spotify\.com\/(intl-[a-z]{2}(-[a-z]{2})?\/)?artist\/[A-Za-z0-9]{22}/.test(sp)){ es.className="esito no"; es.textContent="Incolla il link del profilo Spotify dell'artista (open.spotify.com/artist/...)."; return; }
-  if(tt&&!/^https:\/\/(www\.)?tiktok\.com\/@[A-Za-z0-9._]{2,30}/.test(tt)){ es.className="esito no"; es.textContent="Il link TikTok deve essere quello di un profilo (tiktok.com/@nome)."; return; }
   bt.disabled=true; es.className="esito"; es.textContent="Invio in corso…";
-  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,tiktok:tt,risposta:v("risposta")}),credentials:"omit"})
+  fetch(mod.dataset.endpoint,{method:"POST",body:JSON.stringify({artista:v("artista"),spotify:sp,risposta:v("risposta")}),credentials:"omit"})
     .then(function(r){return r.json();})
     .then(function(j){ es.className="esito "+(j.ok?"ok":"no"); es.textContent=j.messaggio||(j.ok?"Richiesta ricevuta.":"Richiesta non salvata."); if(j.ok) mod.reset(); })
     .catch(function(){ es.className="esito no"; es.textContent="Non sono riuscito a inviare la richiesta: controlla la connessione e riprova."; })

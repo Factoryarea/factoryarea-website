@@ -3,7 +3,6 @@
  "artisti": {
   "Ariete": {
    "spotify": 1000000,
-   "tiktok": 659900,
    "notizie": [
     {
      "titolo": "Ariete, la possibile scaletta del concerto a Firenze - Sky TG24",
@@ -61,13 +60,11 @@
   },
   "Bellofigo": {
    "spotify": 291800,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "California": {
    "spotify": 45100,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Tempesta sulla California: un morto, un disperso e 19 milioni di persone in allerta - RaiNews",
@@ -125,7 +122,6 @@
   },
   "Centomilacarie": {
    "spotify": 696700,
-   "tiktok": 35400,
    "notizie": [
     {
      "titolo": "MACE, centomilacarie e Gianna Nannini, testo e significato di Splendida follia che esce oggi - Sky TG24",
@@ -163,7 +159,6 @@
   },
   "Colapesce": {
    "spotify": 705400,
-   "tiktok": 31400,
    "notizie": [
     {
      "titolo": "Colapesce - Musica per alberghi - ImpattoSonoro",
@@ -221,7 +216,6 @@
   },
   "Dimartino": {
    "spotify": 353500,
-   "tiktok": 17200,
    "notizie": [
     {
      "titolo": "OPEN SOUND FESTIVAL 2026 con Alva Noto, Dimartino, Altea e tanti altri - Mescalina.it",
@@ -279,7 +273,6 @@
   },
   "Diss Gacha": {
    "spotify": 810900,
-   "tiktok": 626900,
    "notizie": [
     {
      "titolo": "Torino di notte, martedì 1° dicembre: Diss Gacha, jazz alle OGR e ritmi latini al ONE - Torino Top News",
@@ -302,7 +295,6 @@
   },
   "Drast": {
    "spotify": 357000,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -314,7 +306,6 @@
   },
   "Ele A": {
    "spotify": 638300,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Silk Road (Night Skinny feat. 18K, 22Simba, Achille Lauro, Alkhazar, Artie 5ive, Capo Plaza, Ele A, Ernia, Frah Quintale, Geolier, Glocky, Guè, Jake La Furia, Khodi, Kid Yugi, Latr",
@@ -342,7 +333,6 @@
   },
   "Faccianuvola": {
    "spotify": 285400,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Faccianuvola, uno dei più apprezzati musicisti italiani emergenti, vive in un paesino di montagna semi disabitato: \"Io e i miei amici odiavamo questi posti, ora non più\" - il Dolom",
@@ -365,7 +355,6 @@
   },
   "Fast Animals and Slow Kids": {
    "spotify": 249600,
-   "tiktok": 9259,
    "notizie": [
     {
      "titolo": "Sanremo 2027, Fast Animals and Slow Kids: “Noi siamo pronti” - Recensiamo Musica",
@@ -403,7 +392,6 @@
   },
   "Giorgio Poi": {
    "spotify": 969300,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -415,7 +403,6 @@
   },
   "Giuse The Lizia": {
    "spotify": 328900,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Giuse The Lizia al Fabrique - vivimilano.corriere.it",
@@ -473,7 +460,6 @@
   },
   "Joan Thiele": {
    "spotify": 584600,
-   "tiktok": 32700,
    "notizie": [],
    "tour": [
     {
@@ -495,7 +481,6 @@
   },
   "Ketama126": {
    "spotify": 636000,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -517,7 +502,6 @@
   },
   "La Niña": {
    "spotify": 199700,
-   "tiktok": 96500,
    "notizie": [
     {
      "titolo": "LA NIÑA e Alfredo Maddaluno: esce \"Quanno Nascette Ninno\" - Radio Web Italia",
@@ -575,7 +559,6 @@
   },
   "Marco Castello": {
    "spotify": 551700,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -587,7 +570,6 @@
   },
   "Napoli Centrale": {
    "spotify": 21600,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Napoli Centrale: deve scontare 2 mesi di reclusione. Arrestato dalla Polizia di Stato. - Polizia di Stato – Questure sul web",
@@ -615,7 +597,6 @@
   },
   "Naska": {
    "spotify": 226900,
-   "tiktok": 118900,
    "notizie": [],
    "tour": [
     {
@@ -632,13 +613,11 @@
   },
   "Pop X": {
    "spotify": 56700,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Promessa": {
    "spotify": 1200000,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "La promessa: Un momento di relax in cucina Video - Mediaset Infinity",
@@ -696,7 +675,6 @@
   },
   "Rareș": {
    "spotify": 477000,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "LARGO VENUE: il calendario di dicembre e le anticipazioni del 2027 del club di Roma, con Gazebo Penguins e C’Mon Tigre, Rareș e altri - Longliverocknroll.it",
@@ -719,7 +697,6 @@
   },
   "Tamango": {
    "spotify": 117500,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Tamango 2026, foto Tamango - TorinoToday",
@@ -767,7 +744,6 @@
   },
   "Tauro Boys": {
    "spotify": 44000,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -789,7 +765,6 @@
   },
   "Tredici Pietro": {
    "spotify": 821300,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Tredici Pietro è identico al papà Gianni Morandi nel nuovo film su Lucio Dalla, le immagini (video) - Cosmopolitan",
@@ -837,7 +812,6 @@
   },
   "Venerus": {
    "spotify": 1100000,
-   "tiktok": 17200,
    "notizie": [
     {
      "titolo": "Novanta minuti di musica, parole e improvvisazione: Venerus porta in città il suo progetto speciale - RiminiToday",
@@ -875,7 +849,6 @@
   },
   "Camoufly": {
    "spotify": 449200,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -897,7 +870,6 @@
   },
   "Dardust": {
    "spotify": 632500,
-   "tiktok": 35100,
    "notizie": [
     {
      "titolo": "Dardust al Concerto di Natale di Opera San Francesco per i Poveri - art a part of cult(ure)",
@@ -950,13 +922,11 @@
   },
   "Golden Years": {
    "spotify": 374600,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Ok Giorgio": {
    "spotify": 432000,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Capodanno 2027, a Napoli Marco Mengoni, Angelina Mango, Sayf e ok Giorgio - Videoinformazioni",
@@ -994,7 +964,6 @@
   },
   "PARISI": {
    "spotify": 411600,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "È sempre Cartabianca: Heather Parisi: \"I giovani non sono violenti\" Video - Mediaset Infinity",
@@ -1047,7 +1016,6 @@
   },
   "Mace": {
    "spotify": 2700000,
-   "tiktok": 34800,
    "notizie": [
     {
      "titolo": "La grande jam session di MACE - sentireascoltare",
@@ -1105,19 +1073,16 @@
   },
   "Acanto": {
    "spotify": 684,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Anna and the Vulkan": {
    "spotify": 5600,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Anna Castiglia": {
    "spotify": 76000,
-   "tiktok": 30200,
    "notizie": [
     {
      "titolo": "La cantautrice siciliana Anna Castiglia in concerto alle Officine Cantelmo - LeccePrima",
@@ -1175,13 +1140,11 @@
   },
   "Bassolino": {
    "spotify": 18700,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Colombre": {
    "spotify": 118000,
-   "tiktok": 6309,
    "notizie": [
     {
      "titolo": "Maria Antonietta e Colombre: «Vogliamo immaginare il futuro più felice perché il pensiero crea la realtà - Corriere della Sera",
@@ -1193,13 +1156,11 @@
   },
   "Galeffi": {
    "spotify": 153800,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Gioia Lucia": {
    "spotify": 48900,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Gioia Lucia: il nuovo singolo è Un’altra storia - Mescalina.it",
@@ -1247,7 +1208,6 @@
   },
   "Iako": {
    "spotify": 544700,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -1259,7 +1219,6 @@
   },
   "Irossa": {
    "spotify": 31700,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -1271,7 +1230,6 @@
   },
   "Johnny Marsiglia": {
    "spotify": 122100,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Gli anni a piazzale Ungheria e i nuovi rapper: Johnny Marsiglia ci racconta la sua Palermo - Balarm.it",
@@ -1309,13 +1267,11 @@
   },
   "Jolly Mare": {
    "spotify": 29300,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Lil Kvneki": {
    "spotify": 204200,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Lil Kvneki – Tropico del Cancro - MusicalNews",
@@ -1373,7 +1329,6 @@
   },
   "Lumiero": {
    "spotify": 30000,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -1395,13 +1350,11 @@
   },
   "Mariantonietta": {
    "spotify": 96100,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Nada": {
    "spotify": 835100,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Nada, esce il nuovo singolo inedito \"Un viaggio nuovo\" - Fourzine",
@@ -1459,7 +1412,6 @@
   },
   "Pellegrino": {
    "spotify": 83800,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Ferrari disegna un’edizione esclusiva della bottiglia San Pellegrino. La sveliamo in anteprima - AD Italia",
@@ -1517,7 +1469,6 @@
   },
   "Petra": {
    "spotify": 35000,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Chi si prenderà cura di Petra? Un progetto coinvolge gli abitanti nel restauro della Tomba del Palazzo - Finestre sull'Arte",
@@ -1575,7 +1526,6 @@
   },
   "Primogenito": {
    "spotify": 81600,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Chi è Primogenito, il cantante romano Gabriele Tosti - All Music Italia",
@@ -1598,13 +1548,11 @@
   },
   "Satantango": {
    "spotify": 15800,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Scar": {
    "spotify": 102800,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "SCAR all’Arci Bellezza, tra un giorno d’inverno e una Maledetta Primavera - Rockon.it",
@@ -1652,7 +1600,6 @@
   },
   "Ugo Borghetti": {
    "spotify": 161700,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Ugo Borghetti: il rapper romano presenta il suo nuovo album Bebbo & Friends - Il Messaggero",
@@ -1690,7 +1637,6 @@
   },
   "Vins": {
    "spotify": 122100,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Barcellona recupera la 40ª Mostra de Vins i Caves de Catalunya dall’11 al 13 dicembre - Demócrata",
@@ -1713,13 +1659,11 @@
   },
   "Amore Audio": {
    "spotify": 19700,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Eva Bloo": {
    "spotify": 11100,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -1736,7 +1680,6 @@
   },
   "Materazi Future Club": {
    "spotify": 26400,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Materazi Future Club in concerto a Busto Arsizio - il Tacco di Bacco",
@@ -1779,7 +1722,6 @@
   },
   "Mundial": {
    "spotify": 762,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "España estuvo eliminada de aquel Mundial durante tres minutos. - OneFootball",
@@ -1827,7 +1769,6 @@
   },
   "Ninos du Brasil": {
    "spotify": 23400,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Ninos Du Brasil - Ordem Micelial - ImpattoSonoro",
@@ -1860,7 +1801,6 @@
   },
   "Rip": {
    "spotify": 24900,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "RIP: fuori \"Un giorno qualunque\", il nuovo progetto tra ambient, elettronica e cantautorato - Fourzine",
@@ -1913,13 +1853,11 @@
   },
   "Ummarell": {
    "spotify": 25700,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Zoe": {
    "spotify": 11200,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Femminicidio Zoe Trinchero, Alex Manna e l'ipotesi di favoreggiamento per gli amici che lo avrebbero aiutato - Virgilio",
@@ -1977,19 +1915,16 @@
   },
   "Bruno Belissimo": {
    "spotify": 21200,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Ceri Wax": {
    "spotify": 63300,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Clap! Clap!": {
    "spotify": 55300,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -2021,13 +1956,11 @@
   },
   "Crookers": {
    "spotify": 2900000,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Emmanuelle": {
    "spotify": 132100,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Anche il produttore del film “Emmanuelle” per dare una seconda vita a France 3 - La Stampa",
@@ -2060,7 +1993,6 @@
   },
   "Godblesscomputers": {
    "spotify": 237500,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -2072,7 +2004,6 @@
   },
   "Indian Wells": {
    "spotify": 107200,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Prove generali di matrimonio sul campo di Indian Wells per Aryna Sabalenka e Georgios Frangulis - Virgilio",
@@ -2115,7 +2046,6 @@
   },
   "Lorenzo Senni": {
    "spotify": 48000,
-   "tiktok": null,
    "notizie": [
     {
      "titolo": "Lorenzo Senni: anatomia di un rave voyeur - Whoopsee",
@@ -2153,13 +2083,11 @@
   },
   "Planet Opal": {
    "spotify": 1700,
-   "tiktok": null,
    "notizie": [],
    "tour": []
   },
   "Populous": {
    "spotify": 212900,
-   "tiktok": null,
    "notizie": [],
    "tour": [
     {
@@ -2171,7 +2099,6 @@
   },
   "Santamarea": {
    "spotify": 58500,
-   "tiktok": 1100,
    "notizie": [
     {
      "titolo": "Chi sono i Santamarea, la band palermitana in finale a Sarà Sanremo - La Gazzetta dello Sport",

@@ -299,11 +299,11 @@ dell'ente (scelta dell'associazione: è uno strumento interno), solo un link all
 da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca di non mostrarla
 (`noindex`). Non ha password: la vede chi conosce l'indirizzo.
 
-- Mostra per ogni artista gli ascoltatori mensili di Spotify, i follower di TikTok, le ultime
-  notizie e le prossime date. Toccando un artista si aprono la curva settimana per settimana e la
+- Mostra per ogni artista gli ascoltatori mensili di Spotify, le ultime notizie e le
+  prossime date. TikTok non è più monitorato (scelta dell'associazione, 12/12/2026). Toccando un artista si aprono la curva settimana per settimana e la
   tabella delle variazioni.
 - I dati vengono dal foglio Google **"Artisti - monitoraggio settimanale"** (Drive, cartella
-  "Risorse utili"): scheda **Artisti** (un artista per riga, con i link ai profili) e scheda
+  "Risorse utili"): scheda **Artisti** (un artista per riga, con il link Spotify) e scheda
   **Storico** (una riga per artista e per settimana). Il foglio resta privato.
 - La pagina si genera con `python3 sorgente/artisti/genera_artisti.py` dai dati di
   `sorgente/artisti/dati.json` (non con `genera.py`). L'unico servizio esterno è l'invio del
@@ -315,14 +315,14 @@ da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca d
 - **Aggiornamento settimanale**: ogni lunedì alle 7:40 l'attività programmata di Claude "Artisti -
   aggiornamento settimanale" legge il foglio e scrive `sorgente/artisti/profili.json`. Il salvataggio
   fa partire il flusso GitHub **"Aggiorna artisti"** (`.github/workflows/aggiorna-artisti.yml`, script
-  `sorgente/artisti/aggiorna.py`), che legge dai server di GitHub ascoltatori Spotify, follower TikTok
+  `sorgente/artisti/aggiorna.py`), che legge dai server di GitHub ascoltatori Spotify
   e titoli di Google News (notizie e indizi di tour) e salva tutto in `sorgente/artisti/candidati.json`
   e nello storico di `dati.json`. Claude sceglie le notizie importanti e le date, aggiorna foglio e
   Storico e fa un secondo salvataggio per i testi. Dopo ogni aggiornamento parte da solo "Pubblica il
-  sito". Instagram non è monitorato (blocca l'accesso); Bandsintown neppure.
+  sito". TikTok e Instagram non sono monitorati; Bandsintown neppure.
 - **Richieste di nuovi artisti**: sulla pagina c'è (attivo dal 6/12/2026; l'indirizzo dello
   script è `ENDPOINT_RICHIESTE` in `genera_artisti.py`, vuoto = modulo nascosto) il modulo "Richiedi un nuovo artista": nome e link Spotify
-  obbligatori, TikTok facoltativo, più la risposta a una domanda di controllo. Le richieste vengono
+  obbligatori, più la risposta a una domanda di controllo. Le richieste vengono
   salvate nella scheda **Richieste** del foglio da un piccolo script Apps Script dentro il foglio
   (copia senza la risposta in `sorgente/artisti/richieste.gs`); il lunedì l'aggiornamento le legge,
   aggiunge l'artista e compila la colonna Stato.

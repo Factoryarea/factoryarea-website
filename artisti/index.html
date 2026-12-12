@@ -10,13 +10,13 @@
 <title>Artisti · andamento settimanale · Factory Area</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="artisti.css?v=9e9efcd57e">
+<link rel="stylesheet" href="artisti.css?v=b493005f34">
 </head>
 <body>
 <main class="wrap">
   <div class="marchio">Factory Area · uso interno</div>
   <h1>Artisti</h1>
-  <p class="sotto">Andamento settimanale su Spotify e TikTok · aggiornato al 7 dicembre 2026 · tocca un artista per vedere la curva</p>
+  <p class="sotto">Andamento settimanale degli ascoltatori su Spotify · aggiornato al 7 dicembre 2026 · tocca un artista per vedere la curva</p>
   
   <details class="richiesta">
     <summary>Richiedi un nuovo artista</summary>
@@ -25,8 +25,6 @@
         <input name="artista" required maxlength="80" autocomplete="off" placeholder="Es. Venerus"></label>
       <label>Link al profilo Spotify <span class="obb">(obbligatorio)</span>
         <input name="spotify" type="url" required inputmode="url" autocomplete="off" placeholder="https://open.spotify.com/artist/..."></label>
-      <label>Link al profilo TikTok (facoltativo)
-        <input name="tiktok" type="url" inputmode="url" autocomplete="off" placeholder="https://www.tiktok.com/@..."></label>
       <label>Qual è il nome del guardiano del S. Giovanni? <span class="obb">(obbligatorio)</span>
         <input name="risposta" required autocomplete="off" autocapitalize="off" spellcheck="false"></label>
       <button type="submit">Invia la richiesta</button>
@@ -38,16 +36,14 @@
     <select id="ord" aria-label="Ordina per">
       <option value="spotify">Più ascoltati su Spotify</option>
       <option value="var-spotify">Crescita Spotify (%)</option>
-      <option value="tiktok">Più follower su TikTok</option>
-      <option value="var-tiktok">Crescita TikTok (%)</option>
       <option value="nome">Nome (A-Z)</option>
     </select>
     <span class="n" id="n"></span>
   </div>
   <div class="lista" id="lista"></div>
-  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati) e TikTok, rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
+  <footer>Dati pubblici di Spotify (ascoltatori mensili, arrotondati), rilevati una volta a settimana. · <a href="/privacy/#artisti">Informativa privacy</a></footer>
 </main>
-<script src="dati.js?v=71ff1c4791"></script>
-<script src="artisti.js?v=983012d912"></script>
+<script src="dati.js?v=0f2a73fc86"></script>
+<script src="artisti.js?v=9d1560e418"></script>
 </body>
 </html>
