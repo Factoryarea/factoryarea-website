@@ -100,10 +100,14 @@ Le foto delle edizioni sono in `assets/img/edizioni/<anno>/`:
 | `foto-3` | seconda foto larga |
 | `foto-4` | foto verticale accanto al terzo testo |
 
-Ogni foto esiste in due misure: `-1024.jpg` (lato lungo 1024 px, per i telefoni) e
-`-2048.jpg` (lato lungo 2048 px, per gli schermi grandi). Per sostituirne una basta
-caricare due JPEG con lo stesso nome e le stesse misure. Se cambiano le proporzioni,
-aggiorna anche `width` e `height` nel tag `<img>`.
+Ogni foto esiste in due misure JPEG: `-1024.jpg` (lato lungo 1024 px, per i telefoni) e
+`-2048.jpg` (lato lungo 2048 px, per gli schermi grandi). Accanto ci sono le versioni
+**AVIF e WebP** in tre misure (1024, 1536 e 2048 px), circa la metà del peso: le pagine le
+mettono in un `<picture>` e ogni browser scarica la più leggera che sa leggere, con il JPEG
+come riserva. Per sostituire una foto: carica i due JPEG con lo stesso nome, cancella i
+vecchi `.avif` e `.webp` di quella foto, lancia `python3 sorgente/immagini.py` (crea solo
+quelli che mancano) e poi `python3 sorgente/genera.py`. Se cambiano le proporzioni,
+aggiorna anche le misure in `DIMS` dentro `genera.py`.
 
 ### Video della home
 
@@ -421,7 +425,12 @@ Poi apri <http://localhost:8000>.
 - **Animazioni** (in `assets/js/main.js` e `assets/css/style.css`): scroll fluido
   (Lenis), testi che compaiono riga per riga o lettera per lettera, foto della home che
   restano ferme e si impilano rimpicciolendosi, testo che si "accende" scorrendo,
-  cursore "Explore", menu mobile a tutto schermo.
+  cursore "Explore", menu mobile a tutto schermo. Quello che si vede all'apertura della
+  pagina (`data-trigger="load"`: menu, titolo della home, foto di copertina delle edizioni)
+  compare subito, senza animazione: così Google misura un caricamento veloce (LCP).
+  Il video della home ha ancora la sua comparsa.
+- **Area di tocco**: voci del menu, link del footer e anni della pagina Chi siamo sono alti
+  almeno 24 px (regola di accessibilità WCAG 2.5.8), senza cambiare l'aspetto.
 - **Barra di navigazione**: 16 px sopra e sotto, margini laterali uguali alle pagine
   (32 px su computer e tablet, 16 px su telefono, variabile `--gutter`). In home è
   trasparente sopra il video e appena si scorre sfoca ciò che passa sotto, senza

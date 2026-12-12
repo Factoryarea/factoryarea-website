@@ -201,12 +201,7 @@
         if (el.closest(".nav__menu")) return;
         var trigger = el.getAttribute("data-trigger") || "view";
         if (trigger === "load") {
-          if (el.hasAttribute("data-split")) prepareSplit(el);
-          requestAnimationFrame(function () {
-            requestAnimationFrame(function () {
-              play(el);
-            });
-          });
+          return; // primo schermo: visibile subito, senza animazione (vedi CSS, sezione 14)
         } else {
           viewObserver.observe(el);
         }

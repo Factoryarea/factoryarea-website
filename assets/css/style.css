@@ -1247,8 +1247,10 @@ html.is-locked body {
 
 /* 14. ANIMAZIONI DI COMPARSA ---------------------------------------------------
    Gli elementi partono nascosti solo se il JavaScript è attivo
-   e l'utente non ha chiesto di ridurre i movimenti (classe .anim su <html>). */
-.anim [data-reveal] {
+   e l'utente non ha chiesto di ridurre i movimenti (classe .anim su <html>).
+   Quello che si vede all'apertura (data-trigger="load") non è animato: compare subito,
+   così Google misura un caricamento veloce (LCP). */
+.anim [data-reveal]:not([data-trigger="load"]) {
   opacity: 0;
   transform: translate3d(var(--rx, 0px), var(--ry, 40px), 0) scale(var(--rs, 1));
   filter: blur(var(--rb, 0px));
@@ -1265,7 +1267,7 @@ html.is-locked body {
 }
 
 /* Testi animati a pezzi (righe, parole o lettere) */
-.anim [data-split]:not(.is-split):not(.is-done) {
+.anim [data-split]:not([data-trigger="load"]):not(.is-split):not(.is-done) {
   opacity: 0;
 }
 
@@ -1277,8 +1279,8 @@ html.is-locked body {
   display: block;
 }
 
-.anim [data-split] .tok,
-.anim [data-split] .line {
+.anim [data-split]:not([data-trigger="load"]) .tok,
+.anim [data-split]:not([data-trigger="load"]) .line {
   opacity: 0;
   transform: translate3d(0, var(--ty, 20px), 0) scale(var(--ts, 1));
   filter: blur(var(--tb, 0px));
@@ -1652,4 +1654,26 @@ html.is-locked body {
   .stack__card {
     transform: none !important;
   }
+}
+
+/* Area di tocco di almeno 24 px (WCAG 2.5.8) per menu, footer e anni della pagina Chi siamo.
+   Il padding allarga la zona cliccabile, il margine negativo lo compensa: l'aspetto non cambia. */
+.nav__link,
+.nav__toggle {
+  padding-block: 2px;
+  margin-block: -2px;
+}
+
+.footer__list a,
+.footer__legal a,
+.footer__links a,
+.org__row dt a {
+  display: inline-block;
+  padding-block: 2px;
+  margin-block: -2px;
+}
+
+/* <picture> fa solo da contenitore dei formati AVIF/WebP: il layout resta quello dell'<img> */
+picture {
+  display: contents;
 }

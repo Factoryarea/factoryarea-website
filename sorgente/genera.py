@@ -115,7 +115,9 @@ DIMS["2026"] = {"copertina": (4560, 3648), "foto-1": (3327, 4991), "foto-2": (29
 
 EDITIONS = [
     {
-        "slug": "sestaed", "year": "2026", "num": "6", "ordinal": "sesta",
+        "slug": "sestaed",
+        "desc": "Factory Area Festival 6, il 18 e 19 agosto 2026 al Complesso Monumentale del San Giovanni di Catanzaro. Con MACE, Toy Tonics Jam, Scar, Tresca Y Tigre e altri.",
+        "year": "2026", "num": "6", "ordinal": "sesta",
         "title": "Factory Area Festival 6",
         "venue": "Complesso Monumentale del S. Giovanni (Catanzaro)",
         "place": "Complesso Monumentale del San Giovanni", "city": "Catanzaro",
@@ -130,7 +132,9 @@ EDITIONS = [
         "next": ["quintaed", "quartaed", "terzaed"],
     },
     {
-        "slug": "quintaed", "year": "2025", "num": "5", "ordinal": "quinta",
+        "slug": "quintaed",
+        "desc": "Factory Area Festival 5, il 20 e 21 agosto 2025 al Complesso Monumentale del San Giovanni di Catanzaro. Con Venerus, Camoufly, Faccianuvola, Emmanuelle e altri.",
+        "year": "2025", "num": "5", "ordinal": "quinta",
         "title": "Factory Area Festival 5",
         "venue": "Complesso Monumentale del S. Giovanni (Catanzaro)",
         "place": "Complesso Monumentale del San Giovanni", "city": "Catanzaro",
@@ -190,7 +194,9 @@ EDITIONS = [
         "next": ["quartaed", "primaed", "terzaed"],
     },
     {
-        "slug": "primaed", "year": "2021", "num": "", "ordinal": "prima",
+        "slug": "primaed",
+        "desc": "La prima edizione di Factory Area Festival, festival di musica e arte in Calabria: il 23 agosto 2021 all'Ex Comac di Soverato, con Reino.",
+        "year": "2021", "num": "", "ordinal": "prima",
         "title": "Factory Area Festival",
         "venue": "Ex Comac Soverato",
         "place": "Ex Comac", "city": "Soverato",
@@ -255,7 +261,21 @@ def img(p, year, name, cls, alt, sizes, lazy=True, priority=False, small_src=Fal
         'fetchpriority="high"' if priority else "",
         'decoding="async"',
     ]
-    return "<img " + " ".join(a for a in attrs if a) + ">"
+    tag = "<img " + " ".join(a for a in attrs if a) + ">"
+    # Versioni AVIF e WebP (create da sorgente/immagini.py): il browser sceglie la più leggera
+    # che sa leggere; il JPEG qui sopra resta come riserva.
+    sources = []
+    for est in ("avif", "webp"):
+        voci, viste = [], set()
+        for m in (1024, 1536, 2048):
+            larghezza = scaled(w, h, m)[0]
+            if larghezza in viste or not (OUT / f"assets/img/edizioni/{year}/{name}-{m}.{est}").exists():
+                continue
+            viste.add(larghezza)
+            voci.append(f"{base}-{m}.{est} {larghezza}w")
+        if voci:
+            sources.append(f'<source type="image/{est}" srcset="{", ".join(voci)}" sizes="{sizes}">')
+    return f"<picture>{''.join(sources)}{tag}</picture>" if sources else tag
 
 
 def edition_label(e):
@@ -613,7 +633,8 @@ def build_edition(e):
     hidden = e.get("hidden", False)
     nxt = "\n".join(work_card(p, f"../{s}/", BY_SLUG[s], SIZES_THIRD, 60) for s in e["next"])
     title = f"{lbl} · {e['city']}"
-    desc = f"{e['title']} – {e['date']}, {e['venue']}. Lineup: {e['lineup'].rstrip('.')}."
+    # Descrizione per Google: tra 120 e 160 caratteri circa. "desc" nell'edizione la sostituisce.
+    desc = e.get("desc") or f"{e['title']} – {e['date']}, {e['venue']}. Lineup: {e['lineup'].rstrip('.')}."
     if hidden:
         data = ()
         robots = "noindex, nofollow"
