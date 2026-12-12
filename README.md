@@ -330,9 +330,16 @@ da nessuna pagina del sito, non è nella sitemap e chiede ai motori di ricerca d
   salvate nella scheda **Richieste** del foglio da un piccolo script Apps Script dentro il foglio
   (copia senza la risposta in `sorgente/artisti/richieste.gs`); il lunedì l'aggiornamento le legge,
   aggiunge l'artista e compila la colonna Stato.
+- **Etichette "Estate AAAA" e "Sud Italia"**: l'attività del lunedì le assegna agli artisti con date
+  annunciate tra giugno e settembre (in vista del festival di agosto) o in Abruzzo, Molise, Campania,
+  Puglia, Basilicata, Calabria, Sicilia e Sardegna. Sulla pagina compaiono sotto il nome e si
+  filtrano con il menu "Tutti gli artisti". Stanno in `etichette` di `profili.json` e `dati.json`.
+- **Ricerca delle date a rotazione**: ogni lunedì si cercano le date di un quarto degli artisti (in
+  ordine alfabetico, a turno) più quelli con indizi di tour nelle notizie, così in quattro
+  settimane vengono controllati tutti.
 - Ascoltatori Spotify scritti come sul profilo, arrotondati: "1,1M", "679K", "56,4K", "672".
-  Le variazioni partono dalla seconda settimana di rilevamento (il primo rilevamento è del
-  6 dicembre 2026).
+  Le variazioni partono dalla seconda settimana di rilevamento: il primo rilevamento valido è del
+  7 dicembre 2026 (quello di prova del 6 dicembre è stato tolto dallo storico il 12/12/2026).
 
 ## Sicurezza
 

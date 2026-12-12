@@ -33,11 +33,12 @@ function grafico(a,k,nome){
   g+="</div>";
   return g+'<table class="settimane"><thead><tr><th>Settimana</th><th>Valore</th><th>Variazione</th></tr></thead><tbody>'+righe+"</tbody></table></div>";
 }
+function etichette(a){ var e=a.etichette||[]; return e.length?'<span class="etichette">'+e.map(function(x){return '<span class="etichetta">'+esc(x)+"</span>";}).join("")+"</span>":""; }
 function link(u,t){ return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+" ↗</a>":""; }
 function riga(a,idx){
   var s=ultimo(a,"spotify");
   return '<div class="riga" data-i="'+idx+'"><button type="button" aria-expanded="false" aria-controls="d'+idx+'">'+
-    '<span class="nome">'+esc(a.nome)+'</span>'+
+    '<span class="nome">'+esc(a.nome)+etichette(a)+'</span>'+
     '<span class="dato"><span class="et">Spotify · ascoltatori</span><span class="v">'+(s?fmt(s.v):'<span class="mancante">—</span>')+"</span>"+badge(varia(a,"spotify"))+"</span>"+
     '<span class="prossime">'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata</span>')+"</span>"+
     '<span class="freccia" aria-hidden="true">›</span></button><div class="dett" id="d'+idx+'"></div></div>';
@@ -47,19 +48,21 @@ function dettaglio(a){
     '<div class="testi"><div><h3>Ultime notizie</h3><p>'+(a.notizie?esc(a.notizie):'<span class="mancante">Nessuna notizia di rilievo questa settimana.</span>')+"</p></div>"+
     '<div><h3>Prossime date</h3><p>'+(a.date?esc(a.date):'<span class="mancante">Nessuna data annunciata.</span>')+"</p></div></div>";
 }
-var lista=document.getElementById("lista"), q=document.getElementById("q"), ord=document.getElementById("ord"), n=document.getElementById("n");
+var lista=document.getElementById("lista"), q=document.getElementById("q"), ord=document.getElementById("ord"), fil=document.getElementById("fil"), n=document.getElementById("n");
+var tutte=[]; L.forEach(function(a){ (a.etichette||[]).forEach(function(x){ if(tutte.indexOf(x)<0) tutte.push(x); }); });
+tutte.sort().forEach(function(x){ var o=document.createElement("option"); o.value=x; o.textContent=x; fil.appendChild(o); });
 function chiave(a,k){ if(k==="nome") return a.nome.toLowerCase(); var v=k.indexOf("var-")===0?varia(a,k.slice(4)):null;
   if(k.indexOf("var-")===0) return v&&v.pc!=null?v.pc:-Infinity; var u=ultimo(a,k); return u?u.v:-Infinity; }
 function disegna(){
-  var t=q.value.trim().toLowerCase(), k=ord.value;
-  var vis=L.map(function(a,i){return {a:a,i:i};}).filter(function(o){return !t||o.a.nome.toLowerCase().indexOf(t)>=0;});
+  var t=q.value.trim().toLowerCase(), k=ord.value, f=fil.value;
+  var vis=L.map(function(a,i){return {a:a,i:i};}).filter(function(o){return (!t||o.a.nome.toLowerCase().indexOf(t)>=0)&&(!f||(o.a.etichette||[]).indexOf(f)>=0);});
   vis.sort(function(x,y){ var a=chiave(x.a,k), b=chiave(y.a,k); if(k==="nome") return a<b?-1:a>b?1:0; return b-a; });
   lista.innerHTML=vis.map(function(o){return riga(o.a,o.i);}).join("");
   n.textContent=vis.length+" artisti";
 }
 lista.addEventListener("click",function(e){ var b=e.target.closest(".riga>button"); if(!b) return; var r=b.parentNode, ap=!r.classList.contains("aperta");
   r.classList.toggle("aperta",ap); b.setAttribute("aria-expanded",ap); var d=r.querySelector(".dett"); if(ap&&!d.innerHTML) d.innerHTML=dettaglio(L[+r.dataset.i]); });
-q.addEventListener("input",disegna); ord.addEventListener("change",disegna);
+q.addEventListener("input",disegna); ord.addEventListener("change",disegna); fil.addEventListener("change",disegna);
 disegna();
 var mod=document.getElementById("richiesta-form");
 if(mod){ mod.addEventListener("submit",function(e){ e.preventDefault();

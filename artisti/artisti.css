@@ -30,6 +30,8 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .riga>button:hover{background:rgba(255,255,255,.06)}
 .riga>button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
 .nome{font-size:18px;font-weight:500;letter-spacing:-.01em}
+.etichette{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.etichetta{font-size:11px;font-weight:600;letter-spacing:.03em;color:var(--blu);background:#fff;border-radius:999px;padding:2px 9px;line-height:1.5}
 .dato .et{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--t50)}
 .dato .v{font-size:17px;font-variant-numeric:tabular-nums}
 .var{font-size:13px;font-weight:600;margin-left:6px;font-variant-numeric:tabular-nums}

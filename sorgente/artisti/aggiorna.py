@@ -83,7 +83,7 @@ if P.get("registra"):
         else:
             st.append({"data": P["settimana"], "spotify": r["spotify"]})
         nuovi.append({"nome": a["nome"], "spotify": a.get("spotify", ""),
-                      "notizie": a.get("notizie", ""), "date": a.get("date", ""), "storico": sorted(st, key=lambda s: s["data"])})
+                      "notizie": a.get("notizie", ""), "date": a.get("date", ""), "etichette": a.get("etichette", []), "storico": sorted(st, key=lambda s: s["data"])})
     D["aggiornato"], D["artisti"] = P["settimana"], nuovi
     (QUI / "dati.json").write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
     subprocess.run([sys.executable, str(QUI / "genera_artisti.py")], check=True)

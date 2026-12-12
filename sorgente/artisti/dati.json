@@ -8,14 +8,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 1000000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 1000000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Bellofigo",
@@ -24,14 +21,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 319000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 291800
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "California",
@@ -40,14 +34,11 @@
    "date": "14/04 Milano (Santeria Toscana 31) · 17/04 Roma (Largo Venue)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 6400
-    },
-    {
      "data": "2026-12-07",
      "spotify": 45100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Centomilacarie",
@@ -56,14 +47,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 679000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 696700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Colapesce",
@@ -72,14 +60,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 696000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 705400
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Dimartino",
@@ -88,14 +73,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 352000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 353500
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Diss Gacha",
@@ -104,14 +86,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 806000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 810900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Drast",
@@ -120,14 +99,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 357000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 357000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ele A",
@@ -136,14 +112,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 632000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 638300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Faccianuvola",
@@ -152,14 +125,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 285000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 285400
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Fast Animals and Slow Kids",
@@ -168,13 +138,12 @@
    "date": "16/04 Bologna (Estragon Club) · 17/04 Padova (Gran Teatro Geox) · 20/04 Milano (Alcatraz) · 24/04 Venaria Reale (Teatro Concordia) · 27/04 Napoli (Casa della Musica) · 28/04 Roma (Atlantico)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 251000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 249600
     }
+   ],
+   "etichette": [
+    "Sud Italia"
    ]
   },
   {
@@ -184,14 +153,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 969000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 969300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Giuse The Lizia",
@@ -200,14 +166,11 @@
    "date": "10/12 Milano (Fabrique) · 11/12 Bologna (Estragon) · 12/12 Padova (Hall)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 336000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 328900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Joan Thiele",
@@ -216,14 +179,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 575000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 584600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ketama126",
@@ -232,14 +192,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 633000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 636000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "La Niña",
@@ -248,14 +205,11 @@
    "date": "30/12 Rimini (Piazza Malatesta)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 197000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 199700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Marco Castello",
@@ -264,14 +218,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 543000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 551700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Napoli Centrale",
@@ -280,14 +231,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 21500
-    },
-    {
      "data": "2026-12-07",
      "spotify": 21600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Naska",
@@ -296,14 +244,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 228000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 226900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Pop X",
@@ -312,14 +257,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 56400
-    },
-    {
      "data": "2026-12-07",
      "spotify": 56700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Promessa",
@@ -328,14 +270,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 1200000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 1200000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Rareș",
@@ -344,14 +283,11 @@
    "date": "09/01 Udine (Cavallerizza) · 10/01 Bologna (Locomotiv Club) · 14/01 Milano (Magazzini Generali) · 15/01 Bologna (Locomotiv Club) · 16/01 Bologna (Locomotiv Club) · 19/01 Milano (Magazzini Generali)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 477000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 477000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Tamango",
@@ -360,14 +296,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 117000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 117500
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Tauro Boys",
@@ -376,14 +309,11 @@
    "date": "12-13/03 Roma (Palazzo San Lorenzo)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 44000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 44000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Tredici Pietro",
@@ -392,14 +322,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 818000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 821300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Venerus",
@@ -408,14 +335,11 @@
    "date": "19/12 Riccione (Spazio Tondelli)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 1100000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 1100000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Camoufly",
@@ -424,14 +348,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 446000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 449200
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Dardust",
@@ -440,14 +361,11 @@
    "date": "10/12 Milano (Conservatorio Giuseppe Verdi) · 18/04 Senigallia (Cineteatro La Fenice)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 626000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 632500
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Golden Years",
@@ -456,14 +374,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 373000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 374600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ok Giorgio",
@@ -472,13 +387,12 @@
    "date": "31/12 Napoli (Piazza del Plebiscito)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 430000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 432000
     }
+   ],
+   "etichette": [
+    "Sud Italia"
    ]
   },
   {
@@ -488,14 +402,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 407000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 411600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Mace",
@@ -504,14 +415,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 2600000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 2700000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Acanto",
@@ -520,14 +428,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 672
-    },
-    {
      "data": "2026-12-07",
      "spotify": 684
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Anna and the Vulkan",
@@ -536,14 +441,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 5300
-    },
-    {
      "data": "2026-12-07",
      "spotify": 5600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Anna Castiglia",
@@ -552,13 +454,12 @@
    "date": "10/12 Palermo (I Candelai) · 11/12 Palermo (I Candelai) · 18/12 Roncade (New Age Club) · 29/12 Catania (Teatro Metropolitan)",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 75900
-    },
-    {
      "data": "2026-12-07",
      "spotify": 76000
     }
+   ],
+   "etichette": [
+    "Sud Italia"
    ]
   },
   {
@@ -568,14 +469,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 18700
-    },
-    {
      "data": "2026-12-07",
      "spotify": 18700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Colombre",
@@ -584,14 +482,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 117000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 118000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Galeffi",
@@ -600,14 +495,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 152000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 153800
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Gioia Lucia",
@@ -616,14 +508,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 48600
-    },
-    {
      "data": "2026-12-07",
      "spotify": 48900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Iako",
@@ -632,14 +521,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 551000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 544700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Irossa",
@@ -648,14 +534,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 31600
-    },
-    {
      "data": "2026-12-07",
      "spotify": 31700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Johnny Marsiglia",
@@ -664,14 +547,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 121000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 122100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Jolly Mare",
@@ -680,14 +560,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 29400
-    },
-    {
      "data": "2026-12-07",
      "spotify": 29300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Lil Kvneki",
@@ -696,14 +573,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 202000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 204200
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Lumiero",
@@ -712,14 +586,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 29500
-    },
-    {
      "data": "2026-12-07",
      "spotify": 30000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Mariantonietta",
@@ -728,14 +599,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 95900
-    },
-    {
      "data": "2026-12-07",
      "spotify": 96100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Nada",
@@ -744,14 +612,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 834000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 835100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Pellegrino",
@@ -760,14 +625,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 83900
-    },
-    {
      "data": "2026-12-07",
      "spotify": 83800
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Petra",
@@ -776,14 +638,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 35200
-    },
-    {
      "data": "2026-12-07",
      "spotify": 35000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Primogenito",
@@ -792,14 +651,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 80400
-    },
-    {
      "data": "2026-12-07",
      "spotify": 81600
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Satantango",
@@ -808,14 +664,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 15800
-    },
-    {
      "data": "2026-12-07",
      "spotify": 15800
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Scar",
@@ -824,14 +677,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 102000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 102800
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ugo Borghetti",
@@ -840,14 +690,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 158000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 161700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Vins",
@@ -856,14 +703,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 120000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 122100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Amore Audio",
@@ -872,14 +716,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 19700
-    },
-    {
      "data": "2026-12-07",
      "spotify": 19700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Eva Bloo",
@@ -888,14 +729,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 11000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 11100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Materazi Future Club",
@@ -904,14 +742,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 27600
-    },
-    {
      "data": "2026-12-07",
      "spotify": 26400
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Mundial",
@@ -920,14 +755,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 779
-    },
-    {
      "data": "2026-12-07",
      "spotify": 762
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ninos du Brasil",
@@ -936,14 +768,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 20400
-    },
-    {
      "data": "2026-12-07",
      "spotify": 23400
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Rip",
@@ -952,14 +781,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 25300
-    },
-    {
      "data": "2026-12-07",
      "spotify": 24900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ummarell",
@@ -968,14 +794,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 25800
-    },
-    {
      "data": "2026-12-07",
      "spotify": 25700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Zoe",
@@ -984,14 +807,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 11300
-    },
-    {
      "data": "2026-12-07",
      "spotify": 11200
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Bruno Belissimo",
@@ -1000,14 +820,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 21100
-    },
-    {
      "data": "2026-12-07",
      "spotify": 21200
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Ceri Wax",
@@ -1016,14 +833,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 63300
-    },
-    {
      "data": "2026-12-07",
      "spotify": 63300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Clap! Clap!",
@@ -1032,14 +846,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 56300
-    },
-    {
      "data": "2026-12-07",
      "spotify": 55300
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Crookers",
@@ -1048,14 +859,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 2900000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 2900000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Emmanuelle",
@@ -1064,14 +872,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 132000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 132100
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Godblesscomputers",
@@ -1080,14 +885,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 240000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 237500
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Indian Wells",
@@ -1096,14 +898,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 108000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 107200
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Lorenzo Senni",
@@ -1112,14 +911,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 47600
-    },
-    {
      "data": "2026-12-07",
      "spotify": 48000
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Planet Opal",
@@ -1128,14 +924,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 1700
-    },
-    {
      "data": "2026-12-07",
      "spotify": 1700
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Populous",
@@ -1144,14 +937,11 @@
    "date": "",
    "storico": [
     {
-     "data": "2026-12-06",
-     "spotify": 210000
-    },
-    {
      "data": "2026-12-07",
      "spotify": 212900
     }
-   ]
+   ],
+   "etichette": []
   },
   {
    "nome": "Santamarea",
@@ -1163,7 +953,8 @@
      "data": "2026-12-07",
      "spotify": 58500
     }
-   ]
+   ],
+   "etichette": []
   }
  ]
 }
