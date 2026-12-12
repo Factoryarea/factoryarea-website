@@ -77,10 +77,11 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .riga.aperta .freccia{transform:rotate(90deg)}
 .dett{display:none;padding:4px 4px 26px}
 .riga.aperta .dett{display:block}
-.grafici{display:grid;grid-template-columns:minmax(0,640px);gap:14px;align-items:start}
+.grafici{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
 .graf{border:1px solid var(--linea);border-radius:14px;padding:14px}
 .graf h3{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--t70);display:flex;justify-content:space-between;gap:8px}
 .graf h3 a{text-transform:none;letter-spacing:0;font-weight:500}
+.graf-corpo{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:28px;align-items:start}
 .graf svg{display:block;width:100%;height:auto;margin-top:8px;overflow:visible}
 .graf .nota{color:var(--t70);font-size:13px;margin-top:8px}
 .settimane{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;font-variant-numeric:tabular-nums}
@@ -110,7 +111,7 @@ footer{margin-top:40px;color:var(--t70);font-size:13px}
 .richiesta .esito{grid-column:1/-1;font-size:14px;min-height:1.4em}
 .richiesta .esito.ok{color:#0a7a3e} .richiesta .esito.no{color:#c0262d}
 @media (max-width:760px){.richiesta form{grid-template-columns:1fr}}
-@media (max-width:760px){.wrap{padding:20px 16px 48px}.riga>button{grid-template-columns:1fr 1fr 18px;gap:6px 12px}.nome{grid-column:1/3;grid-row:1}.prossime{display:none}.freccia{grid-row:1;grid-column:3}.grafici,.testi{grid-template-columns:1fr}}
+@media (max-width:760px){.wrap{padding:20px 16px 48px}.riga>button{grid-template-columns:1fr 1fr 18px;gap:6px 12px}.nome{grid-column:1/3;grid-row:1}.prossime{display:none}.freccia{grid-row:1;grid-column:3}.grafici,.testi,.graf-corpo{grid-template-columns:1fr}.graf-corpo{gap:0}}
 @media (prefers-reduced-motion:reduce){.freccia{transition:none}}
 """
 
@@ -134,7 +135,7 @@ function grafico(a,k,nome){
   function X(i){ return pts.length===1?W/2:pl+i*(W-pl-pr)/(pts.length-1); } function Y(v){ return pt+(1-(v-mn)/(mx-mn))*(H-pt-pb); }
   var line=pts.map(function(p,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(p.y).toFixed(1);}).join(" ");
   var area=line+" L"+X(pts.length-1).toFixed(1)+" "+(H-pb)+" L"+X(0).toFixed(1)+" "+(H-pb)+" Z";
-  var g='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Andamento '+nome+' settimana per settimana">';
+  var g='<div class="graf-corpo"><div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Andamento '+nome+' settimana per settimana">';
   g+='<line x1="0" x2="'+W+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="rgba(255,255,255,.25)"/>';
   if(pts.length>1) g+='<path d="'+area+'" fill="rgba(255,255,255,.10)"/><path d="'+line+'" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
   pts.forEach(function(p,i){ var last=i===pts.length-1;
@@ -145,7 +146,8 @@ function grafico(a,k,nome){
   if(pts.length===1) g+='<p class="nota">Primo rilevamento: la curva e le variazioni compaiono dal prossimo aggiornamento settimanale.</p>';
   var righe=""; for(var i=pts.length-1;i>=0&&i>=pts.length-8;i--){ var v=i?{d:pts[i].y-pts[i-1].y,pc:pts[i-1].y?(pts[i].y-pts[i-1].y)/pts[i-1].y*100:null}:null;
     righe+="<tr><td>"+giorno(pts[i].x)+"</td><td>"+fmt(pts[i].y)+"</td><td>"+(v?badge(v):"—")+"</td></tr>"; }
-  return g+'<table class="settimane"><thead><tr><th>Settimana</th><th>Valore</th><th>Variazione</th></tr></thead><tbody>'+righe+"</tbody></table>";
+  g+="</div>";
+  return g+'<table class="settimane"><thead><tr><th>Settimana</th><th>Valore</th><th>Variazione</th></tr></thead><tbody>'+righe+"</tbody></table></div>";
 }
 function link(u,t){ return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+" ↗</a>":""; }
 function riga(a,idx){

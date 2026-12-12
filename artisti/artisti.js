@@ -19,7 +19,7 @@ function grafico(a,k,nome){
   function X(i){ return pts.length===1?W/2:pl+i*(W-pl-pr)/(pts.length-1); } function Y(v){ return pt+(1-(v-mn)/(mx-mn))*(H-pt-pb); }
   var line=pts.map(function(p,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(p.y).toFixed(1);}).join(" ");
   var area=line+" L"+X(pts.length-1).toFixed(1)+" "+(H-pb)+" L"+X(0).toFixed(1)+" "+(H-pb)+" Z";
-  var g='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Andamento '+nome+' settimana per settimana">';
+  var g='<div class="graf-corpo"><div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Andamento '+nome+' settimana per settimana">';
   g+='<line x1="0" x2="'+W+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="rgba(255,255,255,.25)"/>';
   if(pts.length>1) g+='<path d="'+area+'" fill="rgba(255,255,255,.10)"/><path d="'+line+'" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
   pts.forEach(function(p,i){ var last=i===pts.length-1;
@@ -30,7 +30,8 @@ function grafico(a,k,nome){
   if(pts.length===1) g+='<p class="nota">Primo rilevamento: la curva e le variazioni compaiono dal prossimo aggiornamento settimanale.</p>';
   var righe=""; for(var i=pts.length-1;i>=0&&i>=pts.length-8;i--){ var v=i?{d:pts[i].y-pts[i-1].y,pc:pts[i-1].y?(pts[i].y-pts[i-1].y)/pts[i-1].y*100:null}:null;
     righe+="<tr><td>"+giorno(pts[i].x)+"</td><td>"+fmt(pts[i].y)+"</td><td>"+(v?badge(v):"—")+"</td></tr>"; }
-  return g+'<table class="settimane"><thead><tr><th>Settimana</th><th>Valore</th><th>Variazione</th></tr></thead><tbody>'+righe+"</tbody></table>";
+  g+="</div>";
+  return g+'<table class="settimane"><thead><tr><th>Settimana</th><th>Valore</th><th>Variazione</th></tr></thead><tbody>'+righe+"</tbody></table></div>";
 }
 function link(u,t){ return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+t+" ↗</a>":""; }
 function riga(a,idx){
