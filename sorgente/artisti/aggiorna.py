@@ -4,7 +4,6 @@
 Legge sorgente/artisti/profili.json (scritto dall'attività settimanale di Claude a partire dal foglio
 Google) e per ogni artista legge dai server di GitHub:
   - ascoltatori mensili Spotify (dalla pagina pubblica dell'artista, arrotondati come su Spotify);
-  - follower TikTok (dalla pagina pubblica del profilo);
   - titoli di Google News degli ultimi 7 giorni che contengono il nome dell'artista;
   - titoli di Google News degli ultimi 45 giorni su tour, concerti e date (indizi per le prossime date).
 Scrive tutto in sorgente/artisti/candidati.json. Se profili.json ha "registra": true aggiunge (o
@@ -43,12 +42,6 @@ def spotify(url):
     m = re.search(r"Artist · ([0-9.,]+[KM]?) monthly listeners", h)
     return numero(m.group(1)) if m else None
 
-def tiktok(url):
-    u = re.search(r"tiktok\.com/@([A-Za-z0-9._]+)", url or "")
-    if not u: return None
-    f = re.search(r'"followerCount":(\d+)', get("https://www.tiktok.com/@" + u.group(1)))
-    return int(f.group(1)) if f else None
-
 def notizie(nome, extra="", giorni=7):
     q = urllib.parse.quote(f'"{nome}" {extra} when:{giorni}d'.replace("  ", " "))
     x = get(f"https://news.google.com/rss/search?q={q}&hl=it&gl=IT&ceid=IT:it")
@@ -66,15 +59,14 @@ def notizie(nome, extra="", giorni=7):
 cand = {"settimana": P["settimana"], "artisti": {}}
 for a in P["artisti"]:
     r = {}
-    for k, f in (("spotify", spotify), ("tiktok", tiktok)):
-        try: r[k] = f(a.get(k))
-        except Exception as e: r[k] = None; r[k + "_errore"] = str(e)[:80]
+    try: r["spotify"] = spotify(a.get("spotify"))
+    except Exception as e: r["spotify"] = None; r["spotify_errore"] = str(e)[:80]
     try: r["notizie"] = notizie(a["nome"])
     except Exception as e: r["notizie"] = []; r["notizie_errore"] = str(e)[:80]
     try: r["tour"] = notizie(a["nome"], "(tour OR concerto OR concerti OR date OR live)", 45)
     except Exception: r["tour"] = []
     cand["artisti"][a["nome"]] = r
-    print(a["nome"], r.get("spotify"), r.get("tiktok"), len(r["notizie"]), len(r["tour"]), flush=True)
+    print(a["nome"], r.get("spotify"), len(r["notizie"]), len(r["tour"]), flush=True)
     time.sleep(1)
 (QUI / "candidati.json").write_text(json.dumps(cand, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -89,8 +81,8 @@ if P.get("registra"):
         if P.get("mantieni_numeri") and len(st) < len(v["storico"]):   # stessa settimana: tieni i numeri già registrati
             st = v["storico"]
         else:
-            st.append({"data": P["settimana"], "spotify": r["spotify"], "tiktok": r["tiktok"]})
-        nuovi.append({"nome": a["nome"], "spotify": a.get("spotify", ""), "tiktok": a.get("tiktok", ""),
+            st.append({"data": P["settimana"], "spotify": r["spotify"]})
+        nuovi.append({"nome": a["nome"], "spotify": a.get("spotify", ""),
                       "notizie": a.get("notizie", ""), "date": a.get("date", ""), "storico": sorted(st, key=lambda s: s["data"])})
     D["aggiornato"], D["artisti"] = P["settimana"], nuovi
     (QUI / "dati.json").write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
