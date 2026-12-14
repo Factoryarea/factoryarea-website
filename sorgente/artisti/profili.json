@@ -1,7 +1,7 @@
 {
- "settimana": "2026-12-07",
+ "settimana": "2026-12-14",
  "registra": true,
- "mantieni_numeri": true,
+ "mantieni_numeri": false,
  "nota": "Scritto dall'attività settimanale di Claude a partire dal foglio Google. Vedi sorgente/artisti/aggiorna.py.",
  "artisti": [
   {
