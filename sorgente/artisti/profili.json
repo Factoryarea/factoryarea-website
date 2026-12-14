@@ -1,7 +1,7 @@
 {
  "settimana": "2026-12-14",
  "registra": true,
- "mantieni_numeri": false,
+ "mantieni_numeri": true,
  "nota": "Scritto dall'attività settimanale di Claude a partire dal foglio Google. Vedi sorgente/artisti/aggiorna.py.",
  "artisti": [
   {
@@ -21,28 +21,28 @@
   {
    "nome": "California",
    "spotify": "https://open.spotify.com/artist/0vu2JgfLkiin1h7nadCS5y",
-   "notizie": "04/12: nuovo singolo “Rivoluzione francese” (Askanews)",
+   "notizie": "11/12: tra i Big di Sanremo 2027 con “Disinnamorarsi”, il primo da solista (PordenoneToday) · 04/12: nuovo singolo “Rivoluzione francese” (Askanews)",
    "date": "14/04 Milano (Santeria Toscana 31) · 17/04 Roma (Largo Venue)",
    "etichette": []
   },
   {
    "nome": "Centomilacarie",
    "spotify": "https://open.spotify.com/artist/0SqAMjiB62nTuKn7DHctSa",
-   "notizie": "04/12: nel singolo di MACE “Splendida follia” con Gianna Nannini (Sky TG24)",
+   "notizie": "11/12: tra i Big di Sanremo 2027 con “Felici con poco” (RaiNews) · 04/12: nel singolo di MACE “Splendida follia” con Gianna Nannini (Sky TG24)",
    "date": "",
    "etichette": []
   },
   {
    "nome": "Colapesce",
    "spotify": "https://open.spotify.com/artist/2KX2VLr3Eu6sn6EtxzCtvf",
-   "notizie": "05/12: fuori l'album strumentale “Musica per alberghi” (Recensiamo Musica)",
+   "notizie": "13/12: intervista sul nuovo album strumentale, con Dimartino canterà in Messico (la Repubblica) · 05/12: fuori l'album strumentale “Musica per alberghi” (Recensiamo Musica)",
    "date": "",
    "etichette": []
   },
   {
    "nome": "Dimartino",
    "spotify": "https://open.spotify.com/artist/1k3zqz5SgrYCE0wpcfJX3g",
-   "notizie": "30/11: nel cartellone dell'Open Sound Festival 2026 con Alva Noto e Altea (Mescalina)",
+   "notizie": "13/12: in programma concerti in Messico con Colapesce (la Repubblica) · 30/11: nel cartellone dell'Open Sound Festival 2026 con Alva Noto e Altea (Mescalina)",
    "date": "",
    "etichette": []
   },
@@ -93,8 +93,8 @@
   {
    "nome": "Giuse The Lizia",
    "spotify": "https://open.spotify.com/artist/5RUZs42sw44u16SpQQvubK",
-   "notizie": "",
-   "date": "10/12 Milano (Fabrique) · 11/12 Bologna (Estragon) · 12/12 Padova (Hall)",
+   "notizie": "11/12: concerto all'Estragon di Bologna con il MDMA Tour (Rockol)",
+   "date": "",
    "etichette": []
   },
   {
@@ -114,7 +114,7 @@
   {
    "nome": "La Niña",
    "spotify": "https://open.spotify.com/artist/7F0wzg6BIXNOSrh8ixhobj",
-   "notizie": "04/12: successo con il pubblico messicano (laprovinciacv.it) · 03/12: esce “Quanno nascette Ninno” con Alfredo Maddaluno (Radio Web Italia)",
+   "notizie": "11/12: al Capodanno di Rimini con Goran Bregović (Rockon.it) · 04/12: successo con il pubblico messicano (laprovinciacv.it)",
    "date": "30/12 Rimini (Piazza Malatesta)",
    "etichette": []
   },
@@ -135,9 +135,11 @@
   {
    "nome": "Naska",
    "spotify": "https://open.spotify.com/artist/4r1DHaB2yIhddOkTF92d1d",
-   "notizie": "",
-   "date": "",
-   "etichette": []
+   "notizie": "10/12: il Club Tour 2027 arriva anche a Napoli, alla Casa della Musica (Eventi e News)",
+   "date": "04/04 Padova (Gran Teatro Geox)",
+   "etichette": [
+    "Sud Italia"
+   ]
   },
   {
    "nome": "Pop X",
@@ -156,14 +158,17 @@
   {
    "nome": "Rareș",
    "spotify": "https://open.spotify.com/artist/1Bma7GS3Si9l7IZEc3S5L8",
-   "notizie": "",
-   "date": "09/01 Udine (Cavallerizza) · 10/01 Bologna (Locomotiv Club) · 14/01 Milano (Magazzini Generali) · 15/01 Bologna (Locomotiv Club) · 16/01 Bologna (Locomotiv Club) · 19/01 Milano (Magazzini Generali)",
-   "etichette": []
+   "notizie": "13/12: al Locus Festival di Locorotondo il 14 agosto 2027 (il Tacco di Bacco) · 11/12: al Balena Festival di Genova il 22 luglio 2027 (Mentelocale)",
+   "date": "14/08 Locorotondo (Masseria Ferragnano, Locus Festival) · 22/07 Genova (Arena del Mare, Balena Festival) · 09/01 Udine (Cavallerizza) · 10/01 Bologna (Locomotiv Club) · 14/01 Milano (Magazzini Generali) · 15/01 Bologna (Locomotiv Club)",
+   "etichette": [
+    "Estate 2027",
+    "Sud Italia"
+   ]
   },
   {
    "nome": "Tamango",
    "spotify": "https://open.spotify.com/artist/79JhRQjYrn1UA8GY3SWVwI",
-   "notizie": "05/12: indiscrezione: tra i Big di Sanremo 2027, annuncio ufficiale l'11/12 (MondoTV24)",
+   "notizie": "11/12: tra i Big di Sanremo 2027 con “Canzone per il festival della canzone” (Il Fatto Quotidiano)",
    "date": "",
    "etichette": []
   },
@@ -198,8 +203,8 @@
   {
    "nome": "Dardust",
    "spotify": "https://open.spotify.com/artist/6JhUHne9H09NdkTI5E9GSt",
-   "notizie": "05/12: protagonista del Concerto di Natale di Opera San Francesco al Conservatorio di Milano (Il Giorno)",
-   "date": "10/12 Milano (Conservatorio Giuseppe Verdi) · 18/04 Senigallia (Cineteatro La Fenice)",
+   "notizie": "11/12: in concerto a Milano per l'Opera San Francesco (RaiNews) · 09/12: con la FORM nel cartellone sinfonico 2027 di Osimo (Corriere Adriatico)",
+   "date": "18/04 Senigallia (Cineteatro La Fenice)",
    "etichette": []
   },
   {
@@ -221,14 +226,14 @@
   {
    "nome": "PARISI",
    "spotify": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT",
-   "notizie": "",
+   "notizie": "10/12: recensione di “Riflessi riflessi” con okgiorgio (Rockit)",
    "date": "",
    "etichette": []
   },
   {
    "nome": "Mace",
    "spotify": "https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1",
-   "notizie": "04/12: singolo “Splendida follia” con Gianna Nannini e centomilacarie (Sky TG24) · 02/12: nuovo album “Sangha” (Sconcerto)",
+   "notizie": "12/12: “Sangha” tra gli album italiani dell'anno (OndaRock) · 04/12: singolo “Splendida follia” con Gianna Nannini e centomilacarie (Sky TG24)",
    "date": "",
    "etichette": []
   },
@@ -250,7 +255,7 @@
    "nome": "Anna Castiglia",
    "spotify": "https://open.spotify.com/artist/3BSckhNAabodVgd9NkHyJV",
    "notizie": "",
-   "date": "10/12 Palermo (I Candelai) · 11/12 Palermo (I Candelai) · 18/12 Roncade (New Age Club) · 29/12 Catania (Teatro Metropolitan)",
+   "date": "18/12 Roncade (New Age Club) · 29/12 Catania (Teatro Metropolitan)",
    "etichette": [
     "Sud Italia"
    ]
@@ -279,7 +284,7 @@
   {
    "nome": "Gioia Lucia",
    "spotify": "https://open.spotify.com/artist/33ZiBbteOVAAXrZ6HgB3aU",
-   "notizie": "04/12: tra i giovani artisti del programma Up Next Italia di Apple Music (Sky TG24) · 30/11: nuovo singolo “Un'altra storia” (Mescalina)",
+   "notizie": "11/12: esce l'EP “Triste storia italiana 2” di Ticky B & Keynoise con lei (All Music Italia) · 04/12: tra i giovani artisti del programma Up Next Italia di Apple Music (Sky TG24)",
    "date": "",
    "etichette": []
   },
@@ -321,7 +326,7 @@
   {
    "nome": "Lumiero",
    "spotify": "https://open.spotify.com/artist/3LzPMUrVGBa352z5KZiubQ",
-   "notizie": "",
+   "notizie": "11/12: tra i Big di Sanremo 2027 con “Ridere” (RaiNews)",
    "date": "",
    "etichette": []
   },
@@ -356,7 +361,7 @@
   {
    "nome": "Primogenito",
    "spotify": "https://open.spotify.com/artist/5kFvZ6VFcWQehxrg2PI8Ce",
-   "notizie": "",
+   "notizie": "11/12: vince Sarà Sanremo, tra i Big di Sanremo 2027 con “Una carezza a mano chiusa” (Sanremo Live & Love)",
    "date": "",
    "etichette": []
   },
@@ -377,7 +382,7 @@
   {
    "nome": "Ugo Borghetti",
    "spotify": "https://open.spotify.com/artist/3i6za4KlTDNe8mducqnwJi",
-   "notizie": "03/12: presenta il nuovo album “Bebbo & Friends” (Il Messaggero)",
+   "notizie": "10/12: presenta l'album “Bebbo & Friends” con Franco126, Tredici Pietro e altri (Sky TG24)",
    "date": "",
    "etichette": []
   },
@@ -398,14 +403,14 @@
   {
    "nome": "Eva Bloo",
    "spotify": "https://open.spotify.com/artist/61Um32QN2K3bFQaLu6t6Of",
-   "notizie": "",
-   "date": "",
+   "notizie": "10/12: debutto dal vivo il 23 gennaio all'Arci Bellezza di Milano con l'EP “INRI” (Vicenzareport)",
+   "date": "23/01 Milano (Arci Bellezza)",
    "etichette": []
   },
   {
    "nome": "Materazi Future Club",
    "spotify": "https://open.spotify.com/artist/3r3GpqKznuMo0r3ClPyrx2",
-   "notizie": "05/12: in anteprima il video del singolo “Zola” (Il Sole 24 ORE)",
+   "notizie": "11/12: nella line-up di Futura Rumore a Ravenna (Rumore) · 05/12: in anteprima il video del singolo “Zola” (Il Sole 24 ORE)",
    "date": "",
    "etichette": []
   },
@@ -454,7 +459,7 @@
   {
    "nome": "Ceri Wax",
    "spotify": "https://open.spotify.com/artist/6m62Dx1zgJshfmKYQHImew",
-   "notizie": "",
+   "notizie": "11/12: nella line-up di Futura Rumore a Ravenna (Rumore)",
    "date": "",
    "etichette": []
   },
@@ -517,7 +522,7 @@
   {
    "nome": "Santamarea",
    "spotify": "https://open.spotify.com/artist/016AD2neE2X7e0ChuREr4o",
-   "notizie": "06/12: in finale a Sarà Sanremo, l'11/12 su Rai1 (La Gazzetta dello Sport) · 02/12: singolo “Tutto questo mare dentro” (Recensiamo Musica)",
+   "notizie": "12/12: vincono Sarà Sanremo, saranno tra i Big di Sanremo 2027 (PalermoToday) · 02/12: singolo “Tutto questo mare dentro” (Recensiamo Musica)",
    "date": "",
    "etichette": []
   }
