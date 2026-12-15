@@ -173,32 +173,84 @@
   .evento__descr {
     font-size: 18px;
   }
+
+  /* su telefono data e luogo prendono il posto del sottotitolo (e non si ripetono sopra) */
+  .evento__quando,
+  .evento__solo-pc {
+    display: none;
+  }
+}
+
+@media (min-width: 810px) {
+  .evento__solo-tel {
+    display: none;
+  }
 }
 
 /* MIX DA MIXCLOUD (home) [evento-temporaneo] -------------------------------------------
-   Ultimi mix letti da sorgente/mixcloud.py: copertine nel sito, ascolto su Mixcloud. */
+   Subito sotto l'evento, fondo bianco: mix a sinistra, testo a destra. */
 .mixes {
   position: relative;
   z-index: 1;
-  padding: 120px var(--gutter) 40px;
-  background: var(--bg);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  padding: 24px var(--gutter) 120px;
+  background: #fff;
+  color: #000;
+  border-top: 1px solid #000;
 }
 
 .mixes__testa {
+  grid-column: 2;
+  grid-row: 1;
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 24px;
+}
+
+.mixes__titolo {
+  font-size: clamp(44px, 4.6vw, 76px);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.mixes__testo {
+  max-width: 560px;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.mixes__link {
+  font-size: 18px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mixes__link:hover {
+  color: var(--bg);
 }
 
 .mixes__lista {
+  grid-column: 1;
+  grid-row: 1;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 32px 10px;
-  margin: 0;
+  margin: 24px 0 0;
   padding: 0;
   list-style: none;
+}
+
+.mixes__lista:has(> li:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 560px;
 }
 
 .mix {
@@ -214,7 +266,7 @@
   aspect-ratio: 1;
   object-fit: cover;
   margin-bottom: 8px;
-  background: var(--bg-2);
+  background: #eee;
   transition: opacity 0.3s ease;
 }
 
@@ -230,22 +282,35 @@
 
 .mix__meta {
   font-size: 16px;
-  color: var(--fg-70);
+  color: rgba(0, 0, 0, 0.66);
+}
+
+.mix:focus-visible,
+.mixes__link:focus-visible {
+  outline: 2px solid var(--bg);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1199.98px) {
+  .mixes {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .mixes__testa,
+  .mixes__lista {
+    grid-column: 1;
+    grid-row: auto;
+  }
 }
 
 @media (max-width: 809.98px) {
   .mixes {
-    padding-top: 80px;
+    padding-bottom: 80px;
   }
 
-  .mixes__testa {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .mixes__lista {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 10px;
+  .mixes__testo {
+    font-size: 20px;
   }
 
   .mix__nome {

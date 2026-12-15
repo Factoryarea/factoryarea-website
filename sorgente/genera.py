@@ -546,8 +546,9 @@ def mixcloud_section(p):
     return f"""    <!-- MIXCLOUD: ultimi mix (copertine salvate nel sito, si ascoltano su Mixcloud) -->
     <section class="mixes" aria-labelledby="mixes-titolo">
       <div class="mixes__testa">
-        <h2 class="t-h2" id="mixes-titolo">Mix</h2>
-        <a class="link-line" href="{MIXCLOUD}" {EXT}>Tutti su Mixcloud</a>
+        <h2 class="mixes__titolo" id="mixes-titolo">Mix</h2>
+        <p class="mixes__testo">Ascolta ora la produzione a quattro mani di Fabio Nirta e Godblesscomputers, ispirata all’opera del maestro Rotella.</p>
+        <a class="mixes__link" href="{MIXCLOUD}" {EXT}>Tutti i mix su Mixcloud</a>
       </div>
       <ul class="mixes__lista">
 {chr(10).join(voci)}
@@ -579,7 +580,7 @@ def build_home():
   <main id="contenuto">
 
 {evento.sezione()}
-"""
+{mixcloud_section(p)}"""
     else:
         inizio = f"""<body class="page-home">
   <!-- Colore della fascia in alto del browser (Safari su iPhone e Mac, Chrome su Android):
@@ -631,7 +632,6 @@ def build_home():
 {chr(10).join(cards)}
     </section>
 
-{mixcloud_section(p)}
     <!-- INTRO: il testo si "accende" scorrendo -->
     <section class="intro" id="about">
       <h2 class="intro__text t-display reveal-scroll">Factory Area è il festival di Factory+ ETS, associazione senza scopo di lucro che porta arte e cultura in Calabria, accessibili a tutti.</h2>
