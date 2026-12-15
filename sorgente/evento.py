@@ -21,7 +21,6 @@ EVENTO = {
     "sottotitolo": "Percorso sonoro Mimmo Rotella",
     "testo": "Un percorso sonoro inedito, ideato da Godblesscomputers e Fabio Nirta, in dialogo con le opere del maestro Rotella all’interno del museo.",
     "quando": "28.12.26 · Complesso Monumentale del San Giovanni, Catanzaro",
-    "quando_tel": "28.12.26 · Complesso Monumentale del S. Giovanni, Catanzaro",  # al posto del sottotitolo su telefono
     "programma": [
         ("18:00", "Talk “Senza filtro”", "Ingresso libero"),
         ("19:00", "Percorso sonoro, primo turno", "Su prenotazione"),
@@ -55,7 +54,7 @@ def sezione():
         <p class="evento__quando">{esc(ev['quando'])}</p>
         <h1 class="evento__titolo" id="evento-titolo">{"<br>".join(esc(r) for r in ev['titolo_righe'])}</h1>
         <p class="evento__artisti">{esc(ev['artisti'])}</p>
-        <p class="evento__sotto"><span class="evento__solo-pc">{esc(ev['sottotitolo'])}</span><span class="evento__solo-tel">{esc(ev['quando_tel'])}</span></p>
+        <p class="evento__sotto">{esc(ev['sottotitolo'])}</p>
         <p class="evento__descr">{esc(ev['testo'])}</p>
         <a class="evento__btn" href="{ev['prenota']}" {EXT} data-fino="{ev['prenota_fino']}">Prenota su Eventbrite</a>
         <ul class="evento__programma" aria-label="Programma">
