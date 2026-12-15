@@ -1,0 +1,49 @@
+# [evento-temporaneo] Il 9 gennaio 2027 toglie l'evento "Risonanze" dalla home, la sezione
+# Mixcloud (con il link nel footer) e rimette il pulsante Tickets in tutte le pagine.
+# Annulla i commit marcati [evento-temporaneo] (questo file compreso), rigenera le pagine
+# e pubblica: il sito torna esattamente com'era. Dopo, questo flusso non esiste più.
+name: Fine evento
+
+on:
+  schedule:
+    - cron: "5 23 8 1 *"   # 8 gennaio 23:05 UTC = 9 gennaio 00:05 in Italia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  fine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Annulla l'evento temporaneo
+        run: |
+          if [ "$(TZ=Europe/Rome date +%Y%m%d)" -lt 20270109 ]; then echo "Troppo presto"; exit 0; fi
+          git config user.name "factoryarea-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          commits=$(git log --format='%H %s' | grep -F '[evento-temporaneo]' | grep -v '^[0-9a-f]* Revert' | cut -d' ' -f1)
+          [ -z "$commits" ] && { echo "Niente da annullare"; exit 0; }
+          for c in $commits; do   # dal più recente al più vecchio
+            git revert --no-commit -X theirs "$c" || true
+          done
+          # Tutto ciò che è nato col cambio temporaneo va via comunque
+          git rm -r -q -f --ignore-unmatch sorgente/evento.py sorgente/mixcloud.py sorgente/mixcloud.json \
+            assets/evento assets/img/mixcloud .github/workflows/aggiorna-home.yml .github/workflows/fine-evento.yml
+          if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+            echo "Conflitti da risolvere a mano:"; git diff --name-only --diff-filter=U; exit 1
+          fi
+          python3 sorgente/genera.py
+          git add -A
+          git commit -m "Home: torna com'era, finito l'evento Risonanze"
+          git pull --rebase -q origin main
+          git push origin HEAD:main
+      - name: Pubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pubblica.yml --ref main

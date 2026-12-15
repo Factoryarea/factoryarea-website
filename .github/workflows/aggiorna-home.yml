@@ -1,0 +1,41 @@
+# [evento-temporaneo] Ultimi mix di Mixcloud nella home, fino all'8/1/2027 (poi lo toglie "Fine evento").
+# Ogni lunedì legge gli ultimi mix (sorgente/mixcloud.py) e, solo se sono cambiati,
+# rigenera le pagine e le pubblica. Si può lanciare anche a mano dalla scheda Actions.
+name: Aggiorna home
+
+on:
+  schedule:
+    - cron: "30 6 * * 1"     # ogni lunedì, 7:30 in Italia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-home
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Ultimi mix da Mixcloud
+        run: |
+          pip install -q pillow
+          python3 sorgente/mixcloud.py
+      - name: Rigenera e salva (solo se i mix sono cambiati)
+        run: |
+          if [ -z "$(git status --porcelain -- sorgente/mixcloud.json assets/img/mixcloud)" ]; then
+            echo "Nessun mix nuovo"; exit 0
+          fi
+          python3 sorgente/genera.py
+          git config user.name "factoryarea-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Home: ultimi mix da Mixcloud ($(TZ=Europe/Rome date +%d/%m/%Y)) [evento-temporaneo]"
+          git pull --rebase -q origin main
+          git push origin HEAD:main

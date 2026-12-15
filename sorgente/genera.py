@@ -10,14 +10,18 @@ import html
 import json
 import hashlib
 import base64
+import os
 from datetime import date
 from pathlib import Path
+
+import evento  # [evento-temporaneo] fino all'8/1/2027 (evento, Mixcloud, niente Tickets): vedi sorgente/evento.py
 
 # Cartella di questo programma e cartella del sito (quella sopra), dove scrive le pagine
 SRC = Path(__file__).resolve().parent
 OUT = SRC.parent
 DOMAIN = "https://factoryarea.it"
 TICKETS = "https://xceed.me/it/organizer/factory-area-festival"
+MIXCLOUD = "https://www.mixcloud.com/factoryarea/"
 # Link esterni: nuova scheda, nessun accesso alla pagina d'origine (tabnabbing) e nessun referrer
 EXT = 'target="_blank" rel="noopener noreferrer"'
 SOCIAL = [
@@ -27,6 +31,7 @@ SOCIAL = [
     ("Spotify", "https://open.spotify.com/show/7eSPHnYkYD0GSq333V9OXO"),
     ("YouTube", "https://www.youtube.com/@factoryarea"),
     ("LinkedIn", "https://www.linkedin.com/company/factoryarea/"),
+    ("Mixcloud", MIXCLOUD),
 ]
 ORG = {
     "name": "Factory+ ETS",
@@ -407,7 +412,7 @@ def head(p, title, path, description=DESC, og_title=None, abs_assets=False, data
 {scripts}</head>"""
 
 
-def nav(p, current=None, overlay=False):
+def nav(p, current=None, overlay=False, tickets=not evento.ATTIVO, tint_color=None):
     home = p or "./"
 
     def cur(key):
@@ -416,7 +421,7 @@ def nav(p, current=None, overlay=False):
     fx = 'data-split="word" data-trigger="load" style="--ty:10px;--tb:10px;--tdur:.4s"'
     reveal = 'data-reveal data-trigger="load" style="--ry:10px;--rb:6px;--rd:.8s;--rdelay:{d}s"'
     tint = "" if overlay else f"""  <!-- Invisibile: Safari su iPhone ne usa il colore per la fascia sopra la barra -->
-  <div class="tint" aria-hidden="true" style="background-color:{BRAND_BLUE}"></div>
+  <div class="tint" aria-hidden="true" style="background-color:{tint_color or BRAND_BLUE}"></div>
 """
     return tint + f"""  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
 
@@ -431,10 +436,10 @@ def nav(p, current=None, overlay=False):
       <nav class="nav__links" aria-label="Menu principale">
         <a class="nav__link" href="{p}eventi/"{cur('eventi')} {fx} data-delay="0.1">Eventi</a>
         <a class="nav__link" href="{p}about-us/"{cur('about')} {fx} data-delay="0.1">About</a>
-        <a class="btn-primary" href="{TICKETS}" {EXT} {reveal.format(d='.2')}>Tickets</a>
+        {f'<a class="btn-primary" href="{TICKETS}" {EXT} ' + reveal.format(d='.2') + '>Tickets</a>' if tickets else ''}
       </nav>
       <div class="nav__mobile">
-        <a class="btn-primary" href="{TICKETS}" {EXT}>Tickets</a>
+        {f'<a class="btn-primary" href="{TICKETS}" {EXT}>Tickets</a>' if tickets else ''}
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-mobile">Menu</button>
       </div>
     </div>
@@ -516,6 +521,41 @@ PAUSE_ICON = '<svg class="hero__icon hero__icon--pause" viewBox="0 0 24 24" aria
 PLAY_ICON = '<svg class="hero__icon hero__icon--play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>'
 
 
+def mixcloud_section(p):
+    """Ultimi mix da Mixcloud (sorgente/mixcloud.json, aggiornato da mixcloud.py). Vuota = niente sezione."""
+    f = Path(os.environ.get("FA_MIXCLOUD_ESEMPIO") or SRC / "mixcloud.json")
+    mix = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    if not mix:
+        return ""
+    voci = []
+    for m in mix[:6]:
+        minuti = round(m.get("durata", 0) / 60)
+        durata = f"{minuti // 60} h {minuti % 60:02d} min" if minuti >= 60 else (f"{minuti} min" if minuti else "")
+        quando = date.fromisoformat(m["data"]).strftime("%d.%m.%y")
+        cop = m.get("copertina")
+        figura = (f'<picture><source type="image/webp" srcset="{p}assets/img/mixcloud/{cop}.webp">'
+                  f'<img class="mix__img" src="{p}assets/img/mixcloud/{cop}.jpg" alt="" width="640" height="640" loading="lazy" decoding="async"></picture>'
+                  if cop else '<span class="mix__img mix__img--vuota" aria-hidden="true"></span>')
+        voci.append(f"""        <li>
+          <a class="mix" href="{esc(m['url'])}" {EXT}>
+            {figura}
+            <span class="mix__nome">{esc(m['nome'])}</span>
+            <span class="mix__meta">{quando}{' · ' + durata if durata else ''}</span>
+          </a>
+        </li>""")
+    return f"""    <!-- MIXCLOUD: ultimi mix (copertine salvate nel sito, si ascoltano su Mixcloud) -->
+    <section class="mixes" aria-labelledby="mixes-titolo">
+      <div class="mixes__testa">
+        <h2 class="t-h2" id="mixes-titolo">Mix</h2>
+        <a class="link-line" href="{MIXCLOUD}" {EXT}>Tutti su Mixcloud</a>
+      </div>
+      <ul class="mixes__lista">
+{chr(10).join(voci)}
+      </ul>
+    </section>
+"""
+
+
 def build_home():
     p = ""
     cards = []
@@ -531,10 +571,17 @@ def build_home():
         </div>
       </a>""")
     preload = '  <link rel="preload" href="assets/video/hero-poster.jpg" as="image" fetchpriority="high">\n'
-    content = head(p, "Factory Area Festival | Festival di musica e arte in Calabria", "/",
-                   og_title="Factory Area Festival", data=(NGO, WEBSITE), preload=preload,
-                   theme=HERO_TINT) + f"""
-<body class="page-home">
+    theme = HERO_TINT
+    if evento.ATTIVO:  # [evento-temporaneo]
+        preload, theme = evento.HEAD, "#ffffff"
+        inizio = f"""<body class="page-home page-evento">
+{nav(p, 'home', tint_color="#ffffff")}
+  <main id="contenuto">
+
+{evento.sezione()}
+"""
+    else:
+        inizio = f"""<body class="page-home">
   <!-- Colore della fascia in alto del browser (Safari su iPhone e Mac, Chrome su Android):
        segue il colore del bordo superiore del video, finché non si scorre la pagina. -->
   <div class="tint" data-tint aria-hidden="true" style="background-color:{HERO_TINT}"></div>
@@ -575,11 +622,16 @@ def build_home():
       </button>
     </section>
 
-    <!-- EDIZIONI: le foto si fermano e si impilano scorrendo -->
+"""
+    content = head(p, "Factory Area Festival | Festival di musica e arte in Calabria", "/",
+                   og_title="Factory Area Festival", data=(NGO, WEBSITE), preload=preload,
+                   theme=theme) + f"""
+{inizio}    <!-- EDIZIONI: le foto si fermano e si impilano scorrendo -->
     <section class="stack" id="edizioni" aria-label="Le edizioni">
 {chr(10).join(cards)}
     </section>
 
+{mixcloud_section(p)}
     <!-- INTRO: il testo si "accende" scorrendo -->
     <section class="intro" id="about">
       <h2 class="intro__text t-display reveal-scroll">Factory Area è il festival di Factory+ ETS, associazione senza scopo di lucro che porta arte e cultura in Calabria, accessibili a tutti.</h2>
