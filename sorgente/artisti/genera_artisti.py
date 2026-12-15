@@ -60,6 +60,7 @@ h1{font-size:clamp(34px,6vw,64px);font-weight:500;letter-spacing:-.04em;line-hei
 .barra input,.barra select{font:inherit;color:var(--bianco);background:transparent;border:1px solid var(--linea);border-radius:999px;padding:9px 16px;min-height:42px}
 .barra input{flex:1 1 220px}
 .barra input::placeholder{color:var(--t50)}
+.barra select{-webkit-appearance:none;appearance:none;cursor:pointer;padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px 8px}
 .barra select option{color:#000}
 .barra .n{color:var(--t70);font-size:14px;margin-left:auto}
 .lista{border-top:1px solid var(--linea)}
