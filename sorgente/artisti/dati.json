@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-21",
  "artisti": [
   {
    "nome": "Ariete",
@@ -15,6 +15,10 @@
     {
      "data": "2026-12-14",
      "spotify": 999900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 981200
     }
    ]
   },
@@ -32,6 +36,10 @@
     {
      "data": "2026-12-14",
      "spotify": 305300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 314400
     }
    ]
   },
@@ -49,6 +57,10 @@
     {
      "data": "2026-12-14",
      "spotify": 67700
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 87200
     }
    ]
   },
@@ -66,6 +78,10 @@
     {
      "data": "2026-12-14",
      "spotify": 813100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 904300
     }
    ]
   },
@@ -83,6 +99,10 @@
     {
      "data": "2026-12-14",
      "spotify": 748400
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 775000
     }
    ]
   },
@@ -100,6 +120,10 @@
     {
      "data": "2026-12-14",
      "spotify": 353600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 358200
     }
    ]
   },
@@ -117,6 +141,10 @@
     {
      "data": "2026-12-14",
      "spotify": 815300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 823500
     }
    ]
   },
@@ -134,6 +162,10 @@
     {
      "data": "2026-12-14",
      "spotify": 344000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 328800
     }
    ]
   },
@@ -151,6 +183,10 @@
     {
      "data": "2026-12-14",
      "spotify": 743100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 809100
     }
    ]
   },
@@ -168,6 +204,10 @@
     {
      "data": "2026-12-14",
      "spotify": 282600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 281800
     }
    ]
   },
@@ -187,6 +227,10 @@
     {
      "data": "2026-12-14",
      "spotify": 218300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 196000
     }
    ]
   },
@@ -204,6 +248,10 @@
     {
      "data": "2026-12-14",
      "spotify": 941300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 902200
     }
    ]
   },
@@ -221,6 +269,10 @@
     {
      "data": "2026-12-14",
      "spotify": 304000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 295000
     }
    ]
   },
@@ -238,6 +290,10 @@
     {
      "data": "2026-12-14",
      "spotify": 622900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 639000
     }
    ]
   },
@@ -255,6 +311,10 @@
     {
      "data": "2026-12-14",
      "spotify": 633600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 634500
     }
    ]
   },
@@ -272,6 +332,10 @@
     {
      "data": "2026-12-14",
      "spotify": 204300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 198900
     }
    ]
   },
@@ -289,6 +353,10 @@
     {
      "data": "2026-12-14",
      "spotify": 598900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 620700
     }
    ]
   },
@@ -306,6 +374,10 @@
     {
      "data": "2026-12-14",
      "spotify": 21900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 22500
     }
    ]
   },
@@ -325,6 +397,10 @@
     {
      "data": "2026-12-14",
      "spotify": 217000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 212200
     }
    ]
   },
@@ -342,6 +418,10 @@
     {
      "data": "2026-12-14",
      "spotify": 57800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 59900
     }
    ]
   },
@@ -359,6 +439,10 @@
     {
      "data": "2026-12-14",
      "spotify": 1200000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 1300000
     }
    ]
   },
@@ -379,6 +463,10 @@
     {
      "data": "2026-12-14",
      "spotify": 472300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 467300
     }
    ]
   },
@@ -396,6 +484,10 @@
     {
      "data": "2026-12-14",
      "spotify": 143700
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 173000
     }
    ]
   },
@@ -413,6 +505,10 @@
     {
      "data": "2026-12-14",
      "spotify": 42600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 42200
     }
    ]
   },
@@ -430,6 +526,10 @@
     {
      "data": "2026-12-14",
      "spotify": 827700
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 836500
     }
    ]
   },
@@ -447,6 +547,10 @@
     {
      "data": "2026-12-14",
      "spotify": 1100000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 1000000
     }
    ]
   },
@@ -464,6 +568,10 @@
     {
      "data": "2026-12-14",
      "spotify": 463300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 472000
     }
    ]
   },
@@ -481,6 +589,10 @@
     {
      "data": "2026-12-14",
      "spotify": 649400
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 630900
     }
    ]
   },
@@ -498,6 +610,10 @@
     {
      "data": "2026-12-14",
      "spotify": 367500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 358900
     }
    ]
   },
@@ -517,6 +633,10 @@
     {
      "data": "2026-12-14",
      "spotify": 446400
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 450800
     }
    ]
   },
@@ -534,6 +654,10 @@
     {
      "data": "2026-12-14",
      "spotify": 464800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 505100
     }
    ]
   },
@@ -551,6 +675,10 @@
     {
      "data": "2026-12-14",
      "spotify": 2800000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 2900000
     }
    ]
   },
@@ -568,6 +696,10 @@
     {
      "data": "2026-12-14",
      "spotify": 782
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 1200
     }
    ]
   },
@@ -585,6 +717,10 @@
     {
      "data": "2026-12-14",
      "spotify": 6100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 6900
     }
    ]
   },
@@ -604,6 +740,10 @@
     {
      "data": "2026-12-14",
      "spotify": 76200
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 75800
     }
    ]
   },
@@ -621,6 +761,10 @@
     {
      "data": "2026-12-14",
      "spotify": 18300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 17700
     }
    ]
   },
@@ -638,6 +782,10 @@
     {
      "data": "2026-12-14",
      "spotify": 119300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 115100
     }
    ]
   },
@@ -655,6 +803,10 @@
     {
      "data": "2026-12-14",
      "spotify": 154000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 148600
     }
    ]
   },
@@ -672,6 +824,10 @@
     {
      "data": "2026-12-14",
      "spotify": 52300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 57800
     }
    ]
   },
@@ -689,6 +845,10 @@
     {
      "data": "2026-12-14",
      "spotify": 523000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 509000
     }
    ]
   },
@@ -706,6 +866,10 @@
     {
      "data": "2026-12-14",
      "spotify": 32100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 32500
     }
    ]
   },
@@ -723,6 +887,10 @@
     {
      "data": "2026-12-14",
      "spotify": 119500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 113900
     }
    ]
   },
@@ -740,6 +908,10 @@
     {
      "data": "2026-12-14",
      "spotify": 26700
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 23900
     }
    ]
   },
@@ -757,6 +929,10 @@
     {
      "data": "2026-12-14",
      "spotify": 201400
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 200300
     }
    ]
   },
@@ -774,6 +950,10 @@
     {
      "data": "2026-12-14",
      "spotify": 41600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 54600
     }
    ]
   },
@@ -791,6 +971,10 @@
     {
      "data": "2026-12-14",
      "spotify": 96300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 95000
     }
    ]
   },
@@ -808,6 +992,10 @@
     {
      "data": "2026-12-14",
      "spotify": 815800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 810500
     }
    ]
   },
@@ -825,6 +1013,10 @@
     {
      "data": "2026-12-14",
      "spotify": 81400
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 79600
     }
    ]
   },
@@ -842,6 +1034,10 @@
     {
      "data": "2026-12-14",
      "spotify": 32900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 34400
     }
    ]
   },
@@ -859,6 +1055,10 @@
     {
      "data": "2026-12-14",
      "spotify": 97600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 118400
     }
    ]
   },
@@ -876,6 +1076,10 @@
     {
      "data": "2026-12-14",
      "spotify": 15800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 16500
     }
    ]
   },
@@ -893,6 +1097,10 @@
     {
      "data": "2026-12-14",
      "spotify": 110000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 119100
     }
    ]
   },
@@ -910,6 +1118,10 @@
     {
      "data": "2026-12-14",
      "spotify": 170900
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 168200
     }
    ]
   },
@@ -927,6 +1139,10 @@
     {
      "data": "2026-12-14",
      "spotify": 133600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 142800
     }
    ]
   },
@@ -944,6 +1160,10 @@
     {
      "data": "2026-12-14",
      "spotify": 18100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 16000
     }
    ]
   },
@@ -961,6 +1181,10 @@
     {
      "data": "2026-12-14",
      "spotify": 11500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 10000
     }
    ]
   },
@@ -978,6 +1202,10 @@
     {
      "data": "2026-12-14",
      "spotify": 21800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 18500
     }
    ]
   },
@@ -995,6 +1223,10 @@
     {
      "data": "2026-12-14",
      "spotify": 725
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 642
     }
    ]
   },
@@ -1012,6 +1244,10 @@
     {
      "data": "2026-12-14",
      "spotify": 49000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 52200
     }
    ]
   },
@@ -1029,6 +1265,10 @@
     {
      "data": "2026-12-14",
      "spotify": 24300
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 24200
     }
    ]
   },
@@ -1046,6 +1286,10 @@
     {
      "data": "2026-12-14",
      "spotify": 27500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 33400
     }
    ]
   },
@@ -1063,6 +1307,10 @@
     {
      "data": "2026-12-14",
      "spotify": 8500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 11000
     }
    ]
   },
@@ -1080,6 +1328,10 @@
     {
      "data": "2026-12-14",
      "spotify": 21600
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 21500
     }
    ]
   },
@@ -1097,6 +1349,10 @@
     {
      "data": "2026-12-14",
      "spotify": 63500
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 63300
     }
    ]
   },
@@ -1114,6 +1370,10 @@
     {
      "data": "2026-12-14",
      "spotify": 49200
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 45900
     }
    ]
   },
@@ -1130,6 +1390,10 @@
     },
     {
      "data": "2026-12-14",
+     "spotify": 2900000
+    },
+    {
+     "data": "2026-12-21",
      "spotify": 2900000
     }
    ]
@@ -1148,6 +1412,10 @@
     {
      "data": "2026-12-14",
      "spotify": 129000
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 127000
     }
    ]
   },
@@ -1165,6 +1433,10 @@
     {
      "data": "2026-12-14",
      "spotify": 226200
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 219500
     }
    ]
   },
@@ -1182,6 +1454,10 @@
     {
      "data": "2026-12-14",
      "spotify": 105700
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 103400
     }
    ]
   },
@@ -1199,6 +1475,10 @@
     {
      "data": "2026-12-14",
      "spotify": 48800
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 40600
     }
    ]
   },
@@ -1215,6 +1495,10 @@
     },
     {
      "data": "2026-12-14",
+     "spotify": 1700
+    },
+    {
+     "data": "2026-12-21",
      "spotify": 1700
     }
    ]
@@ -1233,6 +1517,10 @@
     {
      "data": "2026-12-14",
      "spotify": 223100
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 237900
     }
    ]
   },
@@ -1250,6 +1538,205 @@
     {
      "data": "2026-12-14",
      "spotify": 72200
+    },
+    {
+     "data": "2026-12-21",
+     "spotify": 90000
+    }
+   ]
+  },
+  {
+   "nome": "Emma Nolde",
+   "spotify": "https://open.spotify.com/intl-it/artist/5Ti3nqsUZsSrsk3qcOADjK?si=ejCu5tnkQqS-reoZP0LDdQ",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 146700
+    }
+   ]
+  },
+  {
+   "nome": "IRBIS37",
+   "spotify": "https://open.spotify.com/intl-it/artist/2u9Wpl7T6gCu1t3ymd6aXL",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 127900
+    }
+   ]
+  },
+  {
+   "nome": "Mago del gelato",
+   "spotify": "https://open.spotify.com/artist/1HVA7XWQZ5OZgJLhSaTDXA",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 66200
+    }
+   ]
+  },
+  {
+   "nome": "Mobrici",
+   "spotify": "https://open.spotify.com/artist/3BV0pd7wPcsLQzO2rNiupd",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 251900
+    }
+   ]
+  },
+  {
+   "nome": "Delicatoni",
+   "spotify": "https://open.spotify.com/artist/1OEKoqhN34tIGOjgCdp2gq",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 25800
+    }
+   ]
+  },
+  {
+   "nome": "Nico Arezzo",
+   "spotify": "https://open.spotify.com/intl-it/artist/58NJMW79swpy2lbC6BM35V",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 21800
+    }
+   ]
+  },
+  {
+   "nome": "Paola Pizzino",
+   "spotify": "https://open.spotify.com/intl-it/artist/6qZnOElnoaba63XsIts7ug",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 733
+    }
+   ]
+  },
+  {
+   "nome": "Noona",
+   "spotify": "https://open.spotify.com/intl-it/artist/0zurIFW6MH8DdPiQ6K1VMn",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 22
+    }
+   ]
+  },
+  {
+   "nome": "Francoblu",
+   "spotify": "https://open.spotify.com/artist/7iN8euamheNCKE8Tm58T1F",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 319
+    }
+   ]
+  },
+  {
+   "nome": "Assurdité",
+   "spotify": "https://open.spotify.com/artist/2vDluwryVXelZfng6DxjnC",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 20500
+    }
+   ]
+  },
+  {
+   "nome": "Post nebbia",
+   "spotify": "https://open.spotify.com/artist/0BdiTIT0f1quCjphcLrwKZ",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 37000
+    }
+   ]
+  },
+  {
+   "nome": "Tutti fenomeni",
+   "spotify": "https://open.spotify.com/intl-it/artist/13jvLDXME7yplEwCweRivE",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 743000
+    }
+   ]
+  },
+  {
+   "nome": "Angelica Bove",
+   "spotify": "https://open.spotify.com/intl-it/artist/0T2LdB8gO5vgY4Ku8bYYx8",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 681700
+    }
+   ]
+  },
+  {
+   "nome": "Sissi",
+   "spotify": "https://open.spotify.com/intl-it/artist/6P7jNZ4DCs766yu5td601i",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 85700
+    }
+   ]
+  },
+  {
+   "nome": "Tresca y tigre",
+   "spotify": "https://open.spotify.com/intl-it/artist/1r7GQ0zepoXMlmYOzCaF6K",
+   "notizie": "",
+   "date": "",
+   "etichette": [],
+   "storico": [
+    {
+     "data": "2026-12-21",
+     "spotify": 781
     }
    ]
   }
