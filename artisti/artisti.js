@@ -52,7 +52,9 @@ var lista=document.getElementById("lista"), q=document.getElementById("q"), ord=
 var tutte=[]; L.forEach(function(a){ (a.etichette||[]).forEach(function(x){ if(tutte.indexOf(x)<0) tutte.push(x); }); });
 tutte.sort().forEach(function(x){ var o=document.createElement("option"); o.value=x; o.textContent=x; fil.appendChild(o); });
 function chiave(a,k){ if(k==="nome") return a.nome.toLowerCase(); var v=k.indexOf("var-")===0?varia(a,k.slice(4)):null;
-  if(k.indexOf("var-")===0) return v&&v.pc!=null?v.pc:-Infinity; var u=ultimo(a,k); return u?u.v:-Infinity; }
+  if(k.indexOf("var-")===0) return v&&v.pc!=null?v.pc:-Infinity;
+  if(k.indexOf("num-")===0){ var w=varia(a,k.slice(4)); return w?w.d:-Infinity; }
+  var u=ultimo(a,k); return u?u.v:-Infinity; }
 function disegna(){
   var t=q.value.trim().toLowerCase(), k=ord.value, f=fil.value;
   var vis=L.map(function(a,i){return {a:a,i:i};}).filter(function(o){return (!t||o.a.nome.toLowerCase().indexOf(t)>=0)&&(!f||(o.a.etichette||[]).indexOf(f)>=0);});
