@@ -86,7 +86,7 @@
 
 .evento__programma li {
   display: grid;
-  grid-template-columns: 64px 1fr;
+  grid-template-columns: 120px 1fr;
   gap: 12px;
   padding: 10px 0;
   border-bottom: 1px solid #000;
@@ -96,6 +96,7 @@
 
 .evento__ora {
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .evento__nota {

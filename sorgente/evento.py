@@ -23,8 +23,10 @@ EVENTO = {
     "quando": "28.12.26 · Complesso Monumentale del San Giovanni, Catanzaro",
     "programma": [
         ("18:00", "Talk “Senza filtro”", "Ingresso libero"),
-        ("19:00", "Percorso sonoro, primo turno", "Su prenotazione"),
-        ("20:00", "Percorso sonoro, secondo turno", "Su prenotazione"),
+        ("19:00–19:30", "Percorso sonoro, slot 1", "Su prenotazione"),
+        ("19:30–20:00", "Percorso sonoro, slot 2", "Su prenotazione"),
+        ("20:00–20:30", "Percorso sonoro, slot 3", "Su prenotazione"),
+        ("20:30–21:00", "Percorso sonoro, slot 4", "Su prenotazione"),
         ("22:00", "DJ set nel chiostro", ""),
     ],
     "info": ["Ingresso gratuito. Accesso alla mostra su prenotazione.", "Corso Giuseppe Mazzini 4, 88100 Catanzaro"],
