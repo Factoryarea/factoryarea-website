@@ -820,14 +820,14 @@
      "data": "2026-12-10"
     },
     {
-     "titolo": "Dardust in concerto per l’Opera San Francesco - RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUy1NUWFVZm9EbmpKNW45RVk1Z0p5YnQ1SmJaNTZQcjA4bU5VYi1aNm9xNGg2cnpqdHYwcG56QTljVU50NE5IdXZRYnExd0RjZm5BbXlYVDVzQmh5X0N2TUQ5V2dwTHNtZFZIb3JBZ3JKSzZOT2loZEZpQ3ZLOElGY2RqV3ltU2Y2bnFyY25yWG00WWl6ZjdlSUttaWh5R1Q2eTBJMkNkamFZb01kV1pvZjJWSjY1c2I0b3pKdUwyaEtBR09MZ0FlSlVoYXRCUUJzbVBV0gHYAUFVX3lxTE15Q3Ixa0ljbTZna1JINHRKc0s4YWQ3MlJNeGFyd1NBN3ZYZGM2TmpFMzMzRFlRRnN0TzBxeUhySkFmNnlSU1hQYXBnYmxjMGMzRzdvTDJZNHlDVV9CMlZEYlE3X3BMd1NVaXhpNFBRSE0wMzhsWEw4ZmZxSURLV1g0NUJuWURVMWJiUTFTOWpIUWR2c3gyWm5SMjh4NHF2MGxiZDdJVkxWQUMxaTRndFRXTmREZjVKRXVPNUNjVWZ1V21MRVZ3M05NLWJwZHhZRDVZMHhTbHlqUA?oc=5",
-     "data": "2026-12-11"
-    },
-    {
      "titolo": "Il Concerto di Natale di Dardust per l’Opera San Francesco per i Poveri - vivimilano.corriere.it",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjM4elVqX2Fhck55cEJKbmZMZkpOR2l2WkJBalR2ODVQRi1rMV83NmVfQnFwXzlzZjZpZ1o1V0htRFZuaVpTNXRMeTFobXZQMWppOW5IcGtJSE1pSU9XaHhYSUhwLXBkQnowQXBXeWR5Si1oSnNtN2hzc0N1VVhNTlRxcERXazdzYlI2Tk03UVh6NmFqY1djUmlMNmhhSU04cU95UWlPNnh5clZQQ3VPb2Z0YWRPdG5hY3JndXFoRFhmZw?oc=5",
      "data": "2026-12-10"
+    },
+    {
+     "titolo": "Dardust in concerto per l’Opera San Francesco - RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUy1NUWFVZm9EbmpKNW45RVk1Z0p5YnQ1SmJaNTZQcjA4bU5VYi1aNm9xNGg2cnpqdHYwcG56QTljVU50NE5IdXZRYnExd0RjZm5BbXlYVDVzQmh5X0N2TUQ5V2dwTHNtZFZIb3JBZ3JKSzZOT2loZEZpQ3ZLOElGY2RqV3ltU2Y2bnFyY25yWG00WWl6ZjdlSUttaWh5R1Q2eTBJMkNkamFZb01kV1pvZjJWSjY1c2I0b3pKdUwyaEtBR09MZ0FlSlVoYXRCUUJzbVBV0gHYAUFVX3lxTE15Q3Ixa0ljbTZna1JINHRKc0s4YWQ3MlJNeGFyd1NBN3ZYZGM2TmpFMzMzRFlRRnN0TzBxeUhySkFmNnlSU1hQYXBnYmxjMGMzRzdvTDJZNHlDVV9CMlZEYlE3X3BMd1NVaXhpNFBRSE0wMzhsWEw4ZmZxSURLV1g0NUJuWURVMWJiUTFTOWpIUWR2c3gyWm5SMjh4NHF2MGxiZDdJVkxWQUMxaTRndFRXTmREZjVKRXVPNUNjVWZ1V21MRVZ3M05NLWJwZHhZRDVZMHhTbHlqUA?oc=5",
+     "data": "2026-12-11"
     },
     {
      "titolo": "Concerto di Natale di Opera San Francesco: Dardust protagonista al Conservatorio di Milano - Il Giorno",
@@ -1057,6 +1057,7 @@
   "Galeffi": {
    "spotify": 139900,
    "notizie": [],
+   "notizie_errore": "HTTP Error 429: Too Many Requests",
    "tour": []
   },
   "Gioia Lucia": {
@@ -1290,9 +1291,9 @@
      "data": "2026-12-26"
     },
     {
-     "titolo": "Federico Pellegrino - Radio RTL 102.5",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLThQMG9MbFRNdXFHSkt0a2I2TUVaeVdsZm9EWGtCQ3hOWmtTQ0UtMUpQdEw1cVA4SUM0QzhCajFtZUt2M3MwX242M1N5SF9qWmppeF9pQ1ktTm9HbDdyY1FRRDZHc2ZJc1ZlajUwTUNJLUVMWDQzU2xrS3Y0c1loeks0ZlN3Q1V6VF9nd0pkX2ZhQQ?oc=5",
-     "data": "2026-12-27"
+     "titolo": "E' il carpigiano Pellegrino De Gisi la vittima dell'incidente di sabato sera in viale Muratori - VOCE.IT",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS2JTeExWTFFfS3F2NGI5OTF6ZThmRWNxbTFRRDNwSGk0WVg0QWJmSFY1aDBsOHhRMUwzdzc1SUxhZ0NjRmJuT2FuUzhWbWRQNEtrR0FYNzlnbkxtbjA1R2p5RnB4UktWVmhwaUxzUzdWbFZUS3B0c3JwMG5SZzRKZHhQX1ZYY3ZNTndsUkZHMFktS2REUnVuMHRoWWJFWFFSTElobmttaXlndi1McU1UMVMxc3d2SVNvX3pxY0RwUlNGYXJ2RlZPdVhsT2ZQRWJtY3c?oc=5",
+     "data": "2026-12-21"
     }
    ],
    "tour": [
@@ -1490,13 +1491,13 @@
      "data": "2026-11-20"
     },
     {
-     "titolo": "Ugo Borghetti presenta l'album Bebbo & Friends - Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFJxVEMydExQcDJHbFBFdWxGc2dtYk9laEVmNEFmcDh2ZnpmNEVRM1cwLUxuSW1UWjNZcmw0dUJnNlNGbWJieWFpdU04ZDBNNHh4VGU3N2QzZm5fZUc5Zmo3VWMxck8xQUxVeVRCRGZvVHBXdlkwb3hTbWhyZ1gtZURZTnU3ZHlmVHo0?oc=5",
+     "titolo": "Ugo Borghetti è l’ultima vera rockstar del rap italiano - Billboard Italia",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHU5RmFxVl9VS3prLThSQjJiTkNleWU1cU95cWVyeE02OTEtS1lPRmNDaVIxZHZHaC1ONkhuVVJUYjJVLWZpQ3FxWDRQMndFYi0tVFlZUjh6X3RoZFJNVzlUcDVoYS0yWm9CamtnbTJUSGtLdVZ5WlBnX2VVdGY4c2s4aFBFUDhIQXdFVTFRVGJBQQ?oc=5",
      "data": "2026-12-10"
     },
     {
-     "titolo": "Ugo Borghetti è l’ultima vera rockstar del rap italiano - Billboard Italia",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHU5RmFxVl9VS3prLThSQjJiTkNleWU1cU95cWVyeE02OTEtS1lPRmNDaVIxZHZHaC1ONkhuVVJUYjJVLWZpQ3FxWDRQMndFYi0tVFlZUjh6X3RoZFJNVzlUcDVoYS0yWm9CamtnbTJUSGtLdVZ5WlBnX2VVdGY4c2s4aFBFUDhIQXdFVTFRVGJBQQ?oc=5",
+     "titolo": "Ugo Borghetti presenta l'album Bebbo & Friends - Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFJxVEMydExQcDJHbFBFdWxGc2dtYk9laEVmNEFmcDh2ZnpmNEVRM1cwLUxuSW1UWjNZcmw0dUJnNlNGbWJieWFpdU04ZDBNNHh4VGU3N2QzZm5fZUc5Zmo3VWMxck8xQUxVeVRCRGZvVHBXdlkwb3hTbWhyZ1gtZURZTnU3ZHlmVHo0?oc=5",
      "data": "2026-12-10"
     }
    ]
@@ -1614,9 +1615,9 @@
      "data": "2026-12-27"
     },
     {
-     "titolo": "L'Aquilotti non si presenta: alla Spes Mundial non si gioca - Gazzetta Regionale",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmRRbUZGYW5BWGxXbjM1VW9ZZTVldnh1ak9Rb3hZYm9RUlQ0QUhpM2ZPb0dDbzIwV044UHQ3ZmFtZFJyYlpySTM1VE5lSnBxU0Q3UW5EUDVrSzhDX2Fuci1yS2RLdi1QY0E1WmpEX0JGSlMtclFfVjhBQnZTUnNBYS1lRGlQbGJxS1hRT0tpWlFudjF6NnFtaUR0N3pIRFg0bjRocUFYU2dmZlNORnFwQkxPNGhyTS1ZQWU2ZzdsVXhoaGY0VVl3?oc=5",
-     "data": "2026-12-22"
+     "titolo": "Por que esse palmeirense não troca o Brasileirão pelo Mundial? - OneFootball",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkNZWUV3dWV4M20wbVRybXluZnU5bXJyZVd0a21kdUpjUFJKQnRQbW44dVVYT05XcFgya0cxNDh1YUtMV0FWQTJ4WHg0S3MxaEl5S2ZWUGRQeVhGMkRxNFdWaWt3c1VFcHZDTE5SLVJIUFpQWm9vdmF5Rm56UGR5cFJiZDAtV05yUm0xSjVBOHlsX2xEbHZGaWpYWkItNmpuMlpIMmxn?oc=5",
+     "data": "2026-12-25"
     }
    ],
    "tour": [
@@ -2246,13 +2247,7 @@
      "data": "2026-12-26"
     }
    ],
-   "tour": [
-    {
-     "titolo": "Salmo – VERDENA (testo) - Rapologia.it",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPckxiaEtDYTBDQWhjdjNQUERrX1ZHVzFJdDBkOVdMb1Y2UGxDNmZ3akhRWjdkcDkxX0hVeTZvZTJGZmVUYkttMkxYTXdLamxKVlZRUWVkTU9CNnItZlhTa2t5Unc5d1JZYkNDMWFXOTJQZw?oc=5",
-     "data": "2026-12-18"
-    }
-   ]
+   "tour": []
   },
   "Angelica": {
    "spotify": 19500,
