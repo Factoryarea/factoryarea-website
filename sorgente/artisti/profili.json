@@ -1,13 +1,13 @@
 {
   "settimana": "2026-12-28",
   "registra": true,
-  "mantieni_numeri": false,
+  "mantieni_numeri": true,
   "nota": "Scritto dall'attività settimanale di Claude a partire dal foglio Google. Vedi sorgente/artisti/aggiorna.py.",
   "artisti": [
     {
       "nome": "Ariete",
       "spotify": "https://open.spotify.com/artist/2T4kh33TYdnDesvlQyRst8",
-      "notizie": "",
+      "notizie": "23/12: tra gli ospiti di Roma Capodarte il 1° gennaio (Spettacolo.eu) · 18/12: Capodanno gratuito a Brindisi con Franco126 in largo Gianni D'Errico (Brindisi Libera)",
       "date": "",
       "etichette": []
     },
@@ -28,21 +28,21 @@
     {
       "nome": "Centomilacarie",
       "spotify": "https://open.spotify.com/artist/0SqAMjiB62nTuKn7DHctSa",
-      "notizie": "11/12: tra i Big di Sanremo 2027 con “Felici con poco” (RaiNews) · 04/12: nel singolo di MACE “Splendida follia” con Gianna Nannini (Sky TG24)",
+      "notizie": "22/12: raddoppia a Roma con una nuova data del “Benedetto Live 2027” (La Prealpina) · 11/12: tra i Big di Sanremo 2027 con “Felici con poco” (RaiNews)",
       "date": "02/04 Padova (Hall)",
       "etichette": []
     },
     {
       "nome": "Colapesce",
       "spotify": "https://open.spotify.com/artist/2KX2VLr3Eu6sn6EtxzCtvf",
-      "notizie": "17/12: intervista su “Musica per alberghi” (Rolling Stone Italia) · 13/12: con Dimartino canterà in Messico (la Repubblica)",
+      "notizie": "27/12: porta a Catania le fotografie dei suoi viaggi (inITALY) · 17/12: intervista su “Musica per alberghi” (Rolling Stone Italia)",
       "date": "",
       "etichette": []
     },
     {
       "nome": "Dimartino",
       "spotify": "https://open.spotify.com/artist/1k3zqz5SgrYCE0wpcfJX3g",
-      "notizie": "20/12: live a Matera nella serata finale dell'Open Sound Festival (Radiomusik) · 19/12: concerto al Teatro Golden di Palermo (Radiomusik)",
+      "notizie": "26/12: al Natale dei Candelai di Palermo con Thom Yorke e Santamarea (la Repubblica) · 20/12: live a Matera nella serata finale dell'Open Sound Festival (Radiomusik)",
       "date": "",
       "etichette": []
     },
@@ -114,14 +114,14 @@
     {
       "nome": "La Niña",
       "spotify": "https://open.spotify.com/artist/7F0wzg6BIXNOSrh8ixhobj",
-      "notizie": "11/12: al Capodanno di Rimini con Goran Bregović (Rockon.it) · 04/12: successo con il pubblico messicano (laprovinciacv.it)",
+      "notizie": "22/12: concerto gratuito al Teatro Trianon di Napoli il 6 e 7 gennaio (Il Mattino) · 11/12: al Capodanno di Rimini con Goran Bregović (Rockon.it)",
       "date": "30/12 Rimini (Piazza Malatesta)",
       "etichette": []
     },
     {
       "nome": "Marco Castello",
       "spotify": "https://open.spotify.com/artist/0ErDKYNv448COBCNdnqYIm",
-      "notizie": "",
+      "notizie": "21/12: live acustico a Catanzaro per l'apertura di Catanzaro Music City (ANSA) · 22/12: «Con Marco Castello, Sanremo ha perso una bella occasione» (Rockol)",
       "date": "",
       "etichette": []
     },
@@ -168,7 +168,7 @@
     {
       "nome": "Tamango",
       "spotify": "https://open.spotify.com/artist/79JhRQjYrn1UA8GY3SWVwI",
-      "notizie": "11/12: tra i Big di Sanremo 2027 con “Canzone per il festival della canzone” (Il Fatto Quotidiano)",
+      "notizie": "23/12: concerti di Natale e Capodanno all'ex bocciofila occupata da Askatasuna a Torino (La Stampa) · 11/12: tra i Big di Sanremo 2027 con “Canzone per il festival della canzone” (Il Fatto Quotidiano)",
       "date": "",
       "etichette": []
     },
@@ -204,7 +204,7 @@
       "nome": "Dardust",
       "spotify": "https://open.spotify.com/artist/6JhUHne9H09NdkTI5E9GSt",
       "notizie": "18/12: firma i brani di Achille Lauro e Sarah Toscano per Sanremo 2027 (Corriere Adriatico) · 17/12: tra gli autori di “IO E TE” di Madame con Calcutta (All Music Italia)",
-      "date": "18/04 Senigallia (Cineteatro La Fenice)",
+      "date": "07/04 Pavia (Teatro Fraschini) · 18/04 Senigallia (Cineteatro La Fenice)",
       "etichette": []
     },
     {
@@ -233,7 +233,7 @@
     {
       "nome": "Mace",
       "spotify": "https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1",
-      "notizie": "16/12: annunciati tre concerti nei palazzetti per il 2028 (Sky TG24) · 12/12: “Sangha” tra gli album italiani dell'anno (OndaRock)",
+      "notizie": "22/12: annunciate le date di “Out Of Body Experience: Part 3”, il terzo e ultimo atto (Recensiamo Musica) · 16/12: tre concerti nei palazzetti per il 2028 (Sky TG24)",
       "date": "29/01/2028 Venezia (Venice Arena)",
       "etichette": []
     },
@@ -254,7 +254,7 @@
     {
       "nome": "Anna Castiglia",
       "spotify": "https://open.spotify.com/artist/3BSckhNAabodVgd9NkHyJV",
-      "notizie": "",
+      "notizie": "22/12: in concerto a Catania il 29 dicembre (La Sicilia) · 23/12: tra i migliori album italiani del 2026 (4Quarti Magazine)",
       "date": "29/12 Catania (Teatro Metropolitan)",
       "etichette": [
         "Sud Italia"
@@ -326,7 +326,7 @@
     {
       "nome": "Lumiero",
       "spotify": "https://open.spotify.com/artist/3LzPMUrVGBa352z5KZiubQ",
-      "notizie": "19/12: verso Sanremo 2027, «un ponte tra le generazioni» (Radio Italia) · 11/12: tra i Big di Sanremo 2027 con “Ridere” (RaiNews)",
+      "notizie": "26/12: con Arisa al Capital Jam di Milano il 13 gennaio (Radio Capital) · 11/12: tra i Big di Sanremo 2027 con “Ridere” (RaiNews)",
       "date": "",
       "etichette": []
     },
@@ -340,7 +340,7 @@
     {
       "nome": "Nada",
       "spotify": "https://open.spotify.com/artist/37x1MqNXlCtuLLYSXYX7jA",
-      "notizie": "04/12: nuovo singolo inedito “Un viaggio nuovo” (Fourzine)",
+      "notizie": "23/12: tra gli ospiti di Roma Capodarte il 1° gennaio (Spettacolo.eu) · 04/12: nuovo singolo inedito “Un viaggio nuovo” (Fourzine)",
       "date": "",
       "etichette": []
     },
@@ -466,7 +466,7 @@
     {
       "nome": "Clap! Clap!",
       "spotify": "https://open.spotify.com/artist/4o6gglPeg2GgT0FYDtzFeF",
-      "notizie": "",
+      "notizie": "24/12: a Monopoli con Parbleu e Red Red Flamingo (il Tacco di Bacco)",
       "date": "",
       "etichette": []
     },
@@ -522,14 +522,14 @@
     {
       "nome": "Santamarea",
       "spotify": "https://open.spotify.com/artist/016AD2neE2X7e0ChuREr4o",
-      "notizie": "12/12: vincono Sarà Sanremo, saranno tra i Big di Sanremo 2027 (PalermoToday) · 02/12: singolo “Tutto questo mare dentro” (Recensiamo Musica)",
+      "notizie": "26/12: al Natale dei Candelai di Palermo con Thom Yorke e Dimartino (la Repubblica) · 12/12: vincono Sarà Sanremo, saranno tra i Big di Sanremo 2027 (PalermoToday)",
       "date": "",
       "etichette": []
     },
     {
       "nome": "Emma Nolde",
       "spotify": "https://open.spotify.com/intl-it/artist/5Ti3nqsUZsSrsk3qcOADjK?si=ejCu5tnkQqS-reoZP0LDdQ",
-      "notizie": "14/12: tra i Big di Sanremo 2027 (Controradio.it)",
+      "notizie": "25/12: tra le 16 canzoni che raccontano il 2026 (Sky TG24) · 14/12: tra i Big di Sanremo 2027 (Controradio.it)",
       "date": "28/05 Segrate (Idroscalo, MI AMI) · 29/05 Segrate (Idroscalo, MI AMI)",
       "etichette": []
     },
@@ -552,7 +552,7 @@
     {
       "nome": "Mobrici",
       "spotify": "https://open.spotify.com/artist/3BV0pd7wPcsLQzO2rNiupd",
-      "notizie": "",
+      "notizie": "22/12: il videoclip di “Clash” con le immagini dei tre sold out per i dieci anni dei Canova (All Music Italia)",
       "date": "",
       "etichette": []
     },
@@ -566,7 +566,7 @@
     {
       "nome": "Nico Arezzo",
       "spotify": "https://open.spotify.com/intl-it/artist/58NJMW79swpy2lbC6BM35V",
-      "notizie": "14/12: in concerto al Capodanno di Rimini con La Niña (RiminiToday)",
+      "notizie": "10/12: all'Estragon di Bologna il 19 marzo con “Non c'è live” (TRAKS) · 14/12: in concerto al Capodanno di Rimini con La Niña (RiminiToday)",
       "date": "",
       "etichette": []
     },
@@ -601,8 +601,8 @@
     {
       "nome": "Post nebbia",
       "spotify": "https://open.spotify.com/artist/0BdiTIT0f1quCjphcLrwKZ",
-      "notizie": "19/12: annunciato il club tour 2027 “Il braccio destro” (Le Rane)",
-      "date": "",
+      "notizie": "23/12: nuovo disco a marzo, annunciate le date live (SpazioRock) · 19/12: annunciato il club tour 2027 “Il braccio destro” (Le Rane)",
+      "date": "08/04 Milano (Alcatraz)",
       "etichette": []
     },
     {
@@ -622,7 +622,7 @@
     {
       "nome": "Sissi",
       "spotify": "https://open.spotify.com/intl-it/artist/6P7jNZ4DCs766yu5td601i",
-      "notizie": "14/12: nuovo singolo “Se hai paura dammi un bacio” (Cosmopolitan)",
+      "notizie": "21/12: tra i cantanti rivelazione del 2026 (Vogue Italia) · 14/12: nuovo singolo “Se hai paura dammi un bacio” (Cosmopolitan)",
       "date": "",
       "etichette": []
     },
@@ -664,7 +664,7 @@
     {
       "nome": "Iosonouncane",
       "spotify": "https://open.spotify.com/intl-it/artist/1njdH9zjRnlM561mWqEocW",
-      "notizie": "",
+      "notizie": "19/12: esce la colonna sonora del film “Zustissia” (OndaRock)",
       "date": "",
       "etichette": []
     },
@@ -678,7 +678,7 @@
     {
       "nome": "@gabriele",
       "spotify": "https://open.spotify.com/intl-it/artist/6RyYnt3Q1ebcbLxYOtE9bb",
-      "notizie": "",
+      "notizie": "14/12: nuovo singolo “1 altro Lunedì” (Fourzine)",
       "date": "",
       "etichette": []
     },
@@ -686,8 +686,10 @@
       "nome": "Birthh",
       "spotify": "https://open.spotify.com/intl-it/artist/6ziYh8Enk7RYoWqEdkEvDn",
       "notizie": "",
-      "date": "",
-      "etichette": []
+      "date": "28/01 Milano (Arci Bellezza) · 05/02 Terlizzi (MAT Laboratorio Urbano)",
+      "etichette": [
+        "Sud Italia"
+      ]
     },
     {
       "nome": "Sara Gioielli",
@@ -734,7 +736,7 @@
     {
       "nome": "Laila Al Habash",
       "spotify": "https://open.spotify.com/intl-it/artist/6TlzdBQJ60fuenBUtDARlg",
-      "notizie": "",
+      "notizie": "21/12: con Cosmo e Coca Puma alla notte di San Silvestro a Perugia (ANSA)",
       "date": "",
       "etichette": []
     },
